@@ -1,12 +1,12 @@
 {
   "lang": "hi",
-  "generated": "2026-11-30T02:15:14.004Z",
-  "total_datasets": 537,
-  "total_records": 2018359,
+  "generated": "2026-11-30T02:15:26.155Z",
+  "total_datasets": 538,
+  "total_records": 2018365,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -277,6 +277,33 @@
         "xlsx": {
           "name": "hi-kharif-utpadan-pratham-agrim-anuman-2026-27_HI.xlsx",
           "size": 7703
+        }
+      }
+    },
+    {
+      "id": "hi-rabi-faslon-ka-msp-2026-27",
+      "name": "रबी फसलों का न्यूनतम समर्थन मूल्य (एमएसपी) 2026-27",
+      "category": "agriculture",
+      "record_count": 6,
+      "columns": [
+        "crop",
+        "msp_2026_27",
+        "cost_of_production_2026_27",
+        "margin_over_cost_pct",
+        "msp_2025_26",
+        "increase_over_2025_26"
+      ],
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2177238&lang=2&reg=3",
+      "updated": "2026-11",
+      "size": 4296,
+      "files": {
+        "csv": {
+          "name": "hi-rabi-faslon-ka-msp-2026-27_HI.csv",
+          "size": 422
+        },
+        "xlsx": {
+          "name": "hi-rabi-faslon-ka-msp-2026-27_HI.xlsx",
+          "size": 7085
         }
       }
     },

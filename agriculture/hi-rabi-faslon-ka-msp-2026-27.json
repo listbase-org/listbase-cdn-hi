@@ -1,0 +1,104 @@
+{
+  "id": "hi-rabi-faslon-ka-msp-2026-27",
+  "name": "रबी फसलों का न्यूनतम समर्थन मूल्य (एमएसपी) 2026-27",
+  "title": "रबी फसलों का न्यूनतम समर्थन मूल्य (एमएसपी) 2026-27",
+  "description": "रबी विपणन सीजन 2026-27 के लिए छह अधिदेशित रबी फसलों का न्यूनतम समर्थन मूल्य (रुपये प्रति क्विंटल), उत्पादन लागत, लागत पर मार्जिन तथा 2025-26 की तुलना में वृद्धि (मंत्रिमंडल निर्णय, 1 अक्टूबर 2025)।",
+  "category": "agriculture",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2177238&lang=2&reg=3",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2177238&lang=2&reg=3",
+  "updated": "2026-11",
+  "record_count": 6,
+  "columns": [
+    {
+      "key": "crop",
+      "label": "Crop",
+      "type": "string"
+    },
+    {
+      "key": "msp_2026_27",
+      "label": "Msp 2026 27",
+      "type": "number"
+    },
+    {
+      "key": "cost_of_production_2026_27",
+      "label": "Cost Of Production 2026 27",
+      "type": "number"
+    },
+    {
+      "key": "margin_over_cost_pct",
+      "label": "Margin Over Cost Pct",
+      "type": "number"
+    },
+    {
+      "key": "msp_2025_26",
+      "label": "Msp 2025 26",
+      "type": "number"
+    },
+    {
+      "key": "increase_over_2025_26",
+      "label": "Increase Over 2025 26",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "crop": "गेहूं",
+      "msp_2026_27": 2585,
+      "cost_of_production_2026_27": 1239,
+      "margin_over_cost_pct": 109,
+      "msp_2025_26": 2425,
+      "increase_over_2025_26": 160
+    },
+    {
+      "crop": "जौ",
+      "msp_2026_27": 2150,
+      "cost_of_production_2026_27": 1361,
+      "margin_over_cost_pct": 58,
+      "msp_2025_26": 1980,
+      "increase_over_2025_26": 170
+    },
+    {
+      "crop": "चना",
+      "msp_2026_27": 5875,
+      "cost_of_production_2026_27": 3699,
+      "margin_over_cost_pct": 59,
+      "msp_2025_26": 5650,
+      "increase_over_2025_26": 225
+    },
+    {
+      "crop": "मसूर",
+      "msp_2026_27": 7000,
+      "cost_of_production_2026_27": 3705,
+      "margin_over_cost_pct": 89,
+      "msp_2025_26": 6700,
+      "increase_over_2025_26": 300
+    },
+    {
+      "crop": "रेपसीड और सरसों",
+      "msp_2026_27": 6200,
+      "cost_of_production_2026_27": 3210,
+      "margin_over_cost_pct": 93,
+      "msp_2025_26": 5950,
+      "increase_over_2025_26": 250
+    },
+    {
+      "crop": "कुसुम",
+      "msp_2026_27": 6540,
+      "cost_of_production_2026_27": 4360,
+      "margin_over_cost_pct": 50,
+      "msp_2025_26": 5940,
+      "increase_over_2025_26": 600
+    }
+  ],
+  "meta": {
+    "title": "रबी फसलों का न्यूनतम समर्थन मूल्य (एमएसपी) 2026-27 - Free Download",
+    "description": "रबी विपणन सीजन 2026-27 के लिए छह अधिदेशित रबी फसलों का न्यूनतम समर्थन मूल्य (रुपये प्रति क्विंटल), उत्पादन लागत, लागत पर मार्जिन तथा 2025-26 की तुलना में वृद्धि (मंत्रिमंडल निर्णय, 1 अक्टूबर 2025)। Contains 6 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "रबी फसलों का न्यूनतम समर्थन मूल्य (एमएसपी) 2026-27 | ListBase",
+    "seo_description": "Download रबी फसलों का न्यूनतम समर्थन मूल्य (एमएसपी) 2026-27 — 6 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 6 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2177238&lang=2&reg=3"
+    ]
+  }
+}

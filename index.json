@@ -1,12 +1,12 @@
 {
   "lang": "hi",
-  "generated": "2026-11-30T02:15:01.909Z",
-  "total_datasets": 536,
-  "total_records": 2018336,
+  "generated": "2026-11-30T02:15:14.004Z",
+  "total_datasets": 537,
+  "total_records": 2018359,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -251,6 +251,32 @@
         "xlsx": {
           "name": "hi-kharif-faslon-ka-msp-2026-27_HI.xlsx",
           "size": 8087
+        }
+      }
+    },
+    {
+      "id": "hi-kharif-utpadan-pratham-agrim-anuman-2026-27",
+      "name": "खरीफ 2026-27: प्रमुख फसलों के उत्पादन का प्रथम अग्रिम अनुमान",
+      "category": "agriculture",
+      "record_count": 23,
+      "columns": [
+        "crop_group",
+        "crop",
+        "production",
+        "unit",
+        "is_group_total"
+      ],
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341768&lang=1&reg=3",
+      "updated": "2026-11",
+      "size": 7671,
+      "files": {
+        "csv": {
+          "name": "hi-kharif-utpadan-pratham-agrim-anuman-2026-27_HI.csv",
+          "size": 2353
+        },
+        "xlsx": {
+          "name": "hi-kharif-utpadan-pratham-agrim-anuman-2026-27_HI.xlsx",
+          "size": 7703
         }
       }
     },

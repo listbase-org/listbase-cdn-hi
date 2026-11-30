@@ -1,0 +1,212 @@
+{
+  "id": "hi-kharif-utpadan-pratham-agrim-anuman-2026-27",
+  "name": "खरीफ 2026-27: प्रमुख फसलों के उत्पादन का प्रथम अग्रिम अनुमान",
+  "title": "खरीफ 2026-27: प्रमुख फसलों के उत्पादन का प्रथम अग्रिम अनुमान",
+  "description": "कृषि एवं किसान कल्याण मंत्रालय द्वारा 26 नवंबर 2026 को जारी खरीफ सीजन 2026-27 के प्रमुख फसलों (चावल, मोटे अनाज, दलहन, तिलहन, गन्ना, कपास, जूट) के उत्पादन के प्रथम अग्रिम अनुमान।",
+  "category": "agriculture",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341768&lang=1&reg=3",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341768&lang=1&reg=3",
+  "updated": "2026-11",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "crop_group",
+      "label": "Crop Group",
+      "type": "string"
+    },
+    {
+      "key": "crop",
+      "label": "Crop",
+      "type": "string"
+    },
+    {
+      "key": "production",
+      "label": "Production",
+      "type": "number"
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "type": "string"
+    },
+    {
+      "key": "is_group_total",
+      "label": "Is Group Total",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "crop_group": "खाद्यान्न",
+      "crop": "कुल खरीफ खाद्यान्न",
+      "production": 1671.43,
+      "unit": "लाख टन",
+      "is_group_total": "हाँ"
+    },
+    {
+      "crop_group": "चावल",
+      "crop": "खरीफ चावल",
+      "production": 1219.05,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "पोषक / मोटे अनाज",
+      "crop": "कुल पोषक / मोटे अनाज",
+      "production": 381.05,
+      "unit": "लाख टन",
+      "is_group_total": "हाँ"
+    },
+    {
+      "crop_group": "पोषक / मोटे अनाज",
+      "crop": "मक्का",
+      "production": 260.64,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "पोषक / मोटे अनाज",
+      "crop": "बाजरा",
+      "production": 89.43,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "पोषक / मोटे अनाज",
+      "crop": "ज्वार",
+      "production": 14.79,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "पोषक / मोटे अनाज",
+      "crop": "रागी",
+      "production": 12.48,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "पोषक / मोटे अनाज",
+      "crop": "छोटे मिलेट्स",
+      "production": 3.71,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "दलहन",
+      "crop": "कुल खरीफ दलहन",
+      "production": 71.32,
+      "unit": "लाख टन",
+      "is_group_total": "हाँ"
+    },
+    {
+      "crop_group": "दलहन",
+      "crop": "तुअर",
+      "production": 31.22,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "दलहन",
+      "crop": "मूंग",
+      "production": 16.59,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "दलहन",
+      "crop": "उड़द",
+      "production": 14.49,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "दलहन",
+      "crop": "अन्य दालें",
+      "production": 9.02,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "तिलहन",
+      "crop": "कुल खरीफ तिलहन",
+      "production": 239.47,
+      "unit": "लाख टन",
+      "is_group_total": "हाँ"
+    },
+    {
+      "crop_group": "तिलहन",
+      "crop": "मूंगफली",
+      "production": 111.68,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "तिलहन",
+      "crop": "सोयाबीन",
+      "production": 102.44,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "तिलहन",
+      "crop": "अरंडी",
+      "production": 18.97,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "तिलहन",
+      "crop": "तिल",
+      "production": 4.91,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "तिलहन",
+      "crop": "सूरजमुखी",
+      "production": 1.17,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "तिलहन",
+      "crop": "रामतिल",
+      "production": 0.3,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "नकदी फसलें",
+      "crop": "गन्ना",
+      "production": 4543.39,
+      "unit": "लाख टन",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "नकदी फसलें",
+      "crop": "कपास",
+      "production": 248.66,
+      "unit": "लाख गांठें (प्रत्येक 170 किलोग्राम)",
+      "is_group_total": "नहीं"
+    },
+    {
+      "crop_group": "नकदी फसलें",
+      "crop": "जूट एवं मेस्ता",
+      "production": 97.06,
+      "unit": "लाख गांठें (प्रत्येक 180 किलोग्राम)",
+      "is_group_total": "नहीं"
+    }
+  ],
+  "meta": {
+    "title": "खरीफ 2026-27: प्रमुख फसलों के उत्पादन का प्रथम अग्रिम अनुमान - Free Download",
+    "description": "कृषि एवं किसान कल्याण मंत्रालय द्वारा 26 नवंबर 2026 को जारी खरीफ सीजन 2026-27 के प्रमुख फसलों (चावल, मोटे अनाज, दलहन, तिलहन, गन्ना, कपास, जूट) के उत्पादन के प्रथम अग्रिम अनुमान। Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "खरीफ 2026-27: प्रमुख फसलों के उत्पादन का प्रथम अग्रिम अनुमान | ListBase",
+    "seo_description": "Download खरीफ 2026-27: प्रमुख फसलों के उत्पादन का प्रथम अग्रिम अनुमान — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341768&lang=1&reg=3"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "hi-kendriya-bajat-2026-27-rupaya-kahan-se-aata-kahan-jata",
+  "name": "केंद्रीय बजट 2026-27: रुपया कहां से आता है और कहां जाता है",
+  "title": "केंद्रीय बजट 2026-27: रुपया कहां से आता है और कहां जाता है",
+  "description": "केंद्रीय बजट 2026-27 (बजट अनुमान) में सरकार के प्रत्येक एक रुपये की आय के स्रोत और व्यय की मदें पैसे में — बजट का सार (वित्त मंत्रालय) के अनुसार।",
+  "category": "economy",
+  "source": "https://www.indiabudget.gov.in/doc/budget_at_glance/bag1.pdf",
+  "source_url": "https://www.indiabudget.gov.in/doc/budget_at_glance/bag1.pdf",
+  "updated": "2026-11",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "direction",
+      "label": "Direction",
+      "type": "string"
+    },
+    {
+      "key": "item",
+      "label": "Item",
+      "type": "string"
+    },
+    {
+      "key": "paise_per_rupee",
+      "label": "Paise Per Rupee",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "direction": "रुपया कहां से आता है",
+      "item": "उधार और अन्य देनदारियां",
+      "paise_per_rupee": 24
+    },
+    {
+      "direction": "रुपया कहां से आता है",
+      "item": "आयकर (प्रतिभूति संव्यवहार कर सहित)",
+      "paise_per_rupee": 21
+    },
+    {
+      "direction": "रुपया कहां से आता है",
+      "item": "निगम कर",
+      "paise_per_rupee": 18
+    },
+    {
+      "direction": "रुपया कहां से आता है",
+      "item": "माल एवं सेवा कर (जीएसटी) और अन्य कर",
+      "paise_per_rupee": 15
+    },
+    {
+      "direction": "रुपया कहां से आता है",
+      "item": "गैर-कर राजस्व",
+      "paise_per_rupee": 10
+    },
+    {
+      "direction": "रुपया कहां से आता है",
+      "item": "केंद्रीय उत्पाद शुल्क",
+      "paise_per_rupee": 6
+    },
+    {
+      "direction": "रुपया कहां से आता है",
+      "item": "सीमा शुल्क",
+      "paise_per_rupee": 4
+    },
+    {
+      "direction": "रुपया कहां से आता है",
+      "item": "गैर-ऋण पूंजी प्राप्तियां",
+      "paise_per_rupee": 2
+    },
+    {
+      "direction": "रुपया कहां जाता है",
+      "item": "करों और शुल्कों में राज्यों का हिस्सा",
+      "paise_per_rupee": 22
+    },
+    {
+      "direction": "रुपया कहां जाता है",
+      "item": "ब्याज भुगतान",
+      "paise_per_rupee": 20
+    },
+    {
+      "direction": "रुपया कहां जाता है",
+      "item": "केंद्रीय क्षेत्र की योजनाएं",
+      "paise_per_rupee": 17
+    },
+    {
+      "direction": "रुपया कहां जाता है",
+      "item": "रक्षा",
+      "paise_per_rupee": 11
+    },
+    {
+      "direction": "रुपया कहां जाता है",
+      "item": "केंद्र प्रायोजित योजनाएं",
+      "paise_per_rupee": 8
+    },
+    {
+      "direction": "रुपया कहां जाता है",
+      "item": "वित्त आयोग और अन्य हस्तांतरण",
+      "paise_per_rupee": 7
+    },
+    {
+      "direction": "रुपया कहां जाता है",
+      "item": "अन्य खर्च",
+      "paise_per_rupee": 7
+    },
+    {
+      "direction": "रुपया कहां जाता है",
+      "item": "प्रमुख सब्सिडी",
+      "paise_per_rupee": 6
+    },
+    {
+      "direction": "रुपया कहां जाता है",
+      "item": "पेंशन",
+      "paise_per_rupee": 2
+    }
+  ],
+  "meta": {
+    "title": "केंद्रीय बजट 2026-27: रुपया कहां से आता है और कहां जाता है - Free Download",
+    "description": "केंद्रीय बजट 2026-27 (बजट अनुमान) में सरकार के प्रत्येक एक रुपये की आय के स्रोत और व्यय की मदें पैसे में — बजट का सार (वित्त मंत्रालय) के अनुसार। Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "केंद्रीय बजट 2026-27: रुपया कहां से आता है और कहां जाता है | ListBase",
+    "seo_description": "Download केंद्रीय बजट 2026-27: रुपया कहां से आता है और कहां जाता है — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.indiabudget.gov.in/doc/budget_at_glance/bag1.pdf"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-11-28T02:18:31.324Z",
-  "total_datasets": 535,
-  "total_records": 2018319,
+  "generated": "2026-11-30T02:15:01.909Z",
+  "total_datasets": 536,
+  "total_records": 2018336,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -650,6 +650,30 @@
         "xlsx": {
           "name": "hi-bharatiya-kampaniyan_HI.xlsx",
           "size": 7950
+        }
+      }
+    },
+    {
+      "id": "hi-kendriya-bajat-2026-27-rupaya-kahan-se-aata-kahan-jata",
+      "name": "केंद्रीय बजट 2026-27: रुपया कहां से आता है और कहां जाता है",
+      "category": "economy",
+      "record_count": 17,
+      "columns": [
+        "direction",
+        "item",
+        "paise_per_rupee"
+      ],
+      "source": "https://www.indiabudget.gov.in/doc/budget_at_glance/bag1.pdf",
+      "updated": "2026-11",
+      "size": 5655,
+      "files": {
+        "csv": {
+          "name": "hi-kendriya-bajat-2026-27-rupaya-kahan-se-aata-kahan-jata_HI.csv",
+          "size": 1960
+        },
+        "xlsx": {
+          "name": "hi-kendriya-bajat-2026-27-rupaya-kahan-se-aata-kahan-jata_HI.xlsx",
+          "size": 7381
         }
       }
     },

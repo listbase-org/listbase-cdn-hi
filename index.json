@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-01T02:12:31.362Z",
-  "total_datasets": 539,
-  "total_records": 2018401,
+  "generated": "2026-12-01T02:12:42.775Z",
+  "total_datasets": 540,
+  "total_records": 2018425,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "society",
@@ -12388,6 +12388,31 @@
         "xlsx": {
           "name": "hi-rajya-vriksh_HI.xlsx",
           "size": 10087
+        }
+      }
+    },
+    {
+      "id": "hi-rashtriya-vigyan-puraskar-2025-vijeta",
+      "name": "राष्ट्रीय विज्ञान पुरस्कार 2025 के विजेता",
+      "category": "science",
+      "record_count": 24,
+      "columns": [
+        "award",
+        "honorific",
+        "name",
+        "field"
+      ],
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207975",
+      "updated": "2026-12",
+      "size": 9113,
+      "files": {
+        "csv": {
+          "name": "hi-rashtriya-vigyan-puraskar-2025-vijeta_HI.csv",
+          "size": 4312
+        },
+        "xlsx": {
+          "name": "hi-rashtriya-vigyan-puraskar-2025-vijeta_HI.xlsx",
+          "size": 7897
         }
       }
     },

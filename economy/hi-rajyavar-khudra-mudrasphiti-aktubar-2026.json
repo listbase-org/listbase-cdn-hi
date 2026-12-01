@@ -1,0 +1,426 @@
+{
+  "id": "hi-rajyavar-khudra-mudrasphiti-aktubar-2026",
+  "name": "राज्यवार खुदरा मुद्रास्फीति और उपभोक्ता मूल्य सूचकांक — अक्टूबर 2026",
+  "title": "राज्यवार खुदरा मुद्रास्फीति और उपभोक्ता मूल्य सूचकांक — अक्टूबर 2026",
+  "description": "अक्टूबर 2026 (अनंतिम) के लिए राज्यों/केंद्र शासित प्रदेशों का उपभोक्ता मूल्य सूचकांक (आधार वर्ष 2024=100) और वर्ष-दर-वर्ष मुद्रास्फीति दर — ग्रामीण, शहरी और संयुक्त; राष्ट्रीय सांख्यिकी कार्यालय (सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय) की प्रेस विज्ञप्ति के अनुसार।",
+  "category": "economy",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335581&lang=2&reg=48",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335581&lang=2&reg=48",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "weight",
+      "label": "Weight",
+      "type": "number"
+    },
+    {
+      "key": "cpi_rural",
+      "label": "Cpi Rural",
+      "type": "number"
+    },
+    {
+      "key": "cpi_urban",
+      "label": "Cpi Urban",
+      "type": "number"
+    },
+    {
+      "key": "cpi_combined",
+      "label": "Cpi Combined",
+      "type": "number"
+    },
+    {
+      "key": "inflation_rural_pct",
+      "label": "Inflation Rural Pct",
+      "type": "number"
+    },
+    {
+      "key": "inflation_urban_pct",
+      "label": "Inflation Urban Pct",
+      "type": "number"
+    },
+    {
+      "key": "inflation_combined_pct",
+      "label": "Inflation Combined Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "state": "अंडमान और निकोबार द्वीप समूह",
+      "weight": 0.06,
+      "cpi_rural": 111.43,
+      "cpi_urban": 108.55,
+      "cpi_combined": 110.02,
+      "inflation_rural_pct": 3.86,
+      "inflation_urban_pct": 3.03,
+      "inflation_combined_pct": 3.46
+    },
+    {
+      "state": "आंध्र प्रदेश",
+      "weight": 4.32,
+      "cpi_rural": 110.07,
+      "cpi_urban": 109.52,
+      "cpi_combined": 109.85,
+      "inflation_rural_pct": 7.81,
+      "inflation_urban_pct": 6.37,
+      "inflation_combined_pct": 7.25
+    },
+    {
+      "state": "अरुणाचल प्रदेश",
+      "weight": 0.14,
+      "cpi_rural": 107.92,
+      "cpi_urban": 106.8,
+      "cpi_combined": 107.63,
+      "inflation_rural_pct": 4.62,
+      "inflation_urban_pct": 3.5,
+      "inflation_combined_pct": 4.33
+    },
+    {
+      "state": "असम",
+      "weight": 2.07,
+      "cpi_rural": 108.9,
+      "cpi_urban": 106.42,
+      "cpi_combined": 108.39,
+      "inflation_rural_pct": 4.94,
+      "inflation_urban_pct": 3.23,
+      "inflation_combined_pct": 4.59
+    },
+    {
+      "state": "बिहार",
+      "weight": 6.37,
+      "cpi_rural": 109.69,
+      "cpi_urban": 107.67,
+      "cpi_combined": 109.4,
+      "inflation_rural_pct": 5.79,
+      "inflation_urban_pct": 5.18,
+      "inflation_combined_pct": 5.71
+    },
+    {
+      "state": "चंडीगढ़",
+      "weight": 0.23,
+      "cpi_rural": "",
+      "cpi_urban": 109.37,
+      "cpi_combined": 109.37,
+      "inflation_rural_pct": "",
+      "inflation_urban_pct": 5.23,
+      "inflation_combined_pct": 5.23
+    },
+    {
+      "state": "छत्तीसगढ",
+      "weight": 1.29,
+      "cpi_rural": 109.3,
+      "cpi_urban": 107.14,
+      "cpi_combined": 108.56,
+      "inflation_rural_pct": 6.72,
+      "inflation_urban_pct": 4.59,
+      "inflation_combined_pct": 5.99
+    },
+    {
+      "state": "गोवा",
+      "weight": 0.25,
+      "cpi_rural": 107.71,
+      "cpi_urban": 107.59,
+      "cpi_combined": 107.63,
+      "inflation_rural_pct": 4.33,
+      "inflation_urban_pct": 4.72,
+      "inflation_combined_pct": 4.58
+    },
+    {
+      "state": "गुजरात",
+      "weight": 5.31,
+      "cpi_rural": 108.94,
+      "cpi_urban": 108.55,
+      "cpi_combined": 108.71,
+      "inflation_rural_pct": 6.06,
+      "inflation_urban_pct": 5.46,
+      "inflation_combined_pct": 5.71
+    },
+    {
+      "state": "हरियाणा",
+      "weight": 3.12,
+      "cpi_rural": 110.41,
+      "cpi_urban": 108.76,
+      "cpi_combined": 109.59,
+      "inflation_rural_pct": 5.2,
+      "inflation_urban_pct": 3.56,
+      "inflation_combined_pct": 4.38
+    },
+    {
+      "state": "हिमाचल प्रदेश",
+      "weight": 0.66,
+      "cpi_rural": 109.7,
+      "cpi_urban": 109.6,
+      "cpi_combined": 109.69,
+      "inflation_rural_pct": 4.28,
+      "inflation_urban_pct": 4.21,
+      "inflation_combined_pct": 4.27
+    },
+    {
+      "state": "जम्मू और कश्मीर",
+      "weight": 1.1,
+      "cpi_rural": 109.97,
+      "cpi_urban": 108.82,
+      "cpi_combined": 109.65,
+      "inflation_rural_pct": 4.87,
+      "inflation_urban_pct": 4.91,
+      "inflation_combined_pct": 4.88
+    },
+    {
+      "state": "झारखंड",
+      "weight": 1.84,
+      "cpi_rural": 111.1,
+      "cpi_urban": 107.91,
+      "cpi_combined": 110.01,
+      "inflation_rural_pct": 6.44,
+      "inflation_urban_pct": 4.86,
+      "inflation_combined_pct": 5.9
+    },
+    {
+      "state": "कर्नाटक",
+      "weight": 6.29,
+      "cpi_rural": 111.44,
+      "cpi_urban": 110.44,
+      "cpi_combined": 110.93,
+      "inflation_rural_pct": 7.54,
+      "inflation_urban_pct": 6.6,
+      "inflation_combined_pct": 7.07
+    },
+    {
+      "state": "केरल",
+      "weight": 4.37,
+      "cpi_rural": 111.88,
+      "cpi_urban": 109.78,
+      "cpi_combined": 110.72,
+      "inflation_rural_pct": 7.01,
+      "inflation_urban_pct": 5.58,
+      "inflation_combined_pct": 6.22
+    },
+    {
+      "state": "लद्दाख",
+      "weight": 0.02,
+      "cpi_rural": 111.27,
+      "cpi_urban": 108.66,
+      "cpi_combined": 110.62,
+      "inflation_rural_pct": 6.8,
+      "inflation_urban_pct": 4.95,
+      "inflation_combined_pct": 6.34
+    },
+    {
+      "state": "लक्षद्वीप",
+      "weight": 0.01,
+      "cpi_rural": 109.05,
+      "cpi_urban": 110.07,
+      "cpi_combined": 109.79,
+      "inflation_rural_pct": 5.68,
+      "inflation_urban_pct": 4.92,
+      "inflation_combined_pct": 5.13
+    },
+    {
+      "state": "मध्य प्रदेश",
+      "weight": 4.7,
+      "cpi_rural": 111.45,
+      "cpi_urban": 109.85,
+      "cpi_combined": 110.82,
+      "inflation_rural_pct": 7.66,
+      "inflation_urban_pct": 6.46,
+      "inflation_combined_pct": 7.19
+    },
+    {
+      "state": "महाराष्ट्र",
+      "weight": 10.59,
+      "cpi_rural": 111.32,
+      "cpi_urban": 108.82,
+      "cpi_combined": 109.8,
+      "inflation_rural_pct": 6.86,
+      "inflation_urban_pct": 5.2,
+      "inflation_combined_pct": 5.85
+    },
+    {
+      "state": "मणिपुर",
+      "weight": 0.25,
+      "cpi_rural": 107.5,
+      "cpi_urban": 107.67,
+      "cpi_combined": 107.56,
+      "inflation_rural_pct": 5.51,
+      "inflation_urban_pct": 3.66,
+      "inflation_combined_pct": 4.91
+    },
+    {
+      "state": "मेघालय",
+      "weight": 0.23,
+      "cpi_rural": 108.6,
+      "cpi_urban": 106.29,
+      "cpi_combined": 107.99,
+      "inflation_rural_pct": 3.8,
+      "inflation_urban_pct": 3.16,
+      "inflation_combined_pct": 3.63
+    },
+    {
+      "state": "मिजोरम",
+      "weight": 0.11,
+      "cpi_rural": 106.46,
+      "cpi_urban": 104.61,
+      "cpi_combined": 105.4,
+      "inflation_rural_pct": 3.19,
+      "inflation_urban_pct": 2.58,
+      "inflation_combined_pct": 2.85
+    },
+    {
+      "state": "नगालैंड",
+      "weight": 0.17,
+      "cpi_rural": 108.84,
+      "cpi_urban": 106.02,
+      "cpi_combined": 107.76,
+      "inflation_rural_pct": 4,
+      "inflation_urban_pct": 3.1,
+      "inflation_combined_pct": 3.66
+    },
+    {
+      "state": "राष्ट्रीय राजधानी क्षेत्र दिल्ली",
+      "weight": 2.29,
+      "cpi_rural": 106.54,
+      "cpi_urban": 106.7,
+      "cpi_combined": 106.7,
+      "inflation_rural_pct": 5.24,
+      "inflation_urban_pct": 3.77,
+      "inflation_combined_pct": 3.8
+    },
+    {
+      "state": "ओडिशा",
+      "weight": 2.55,
+      "cpi_rural": 110.93,
+      "cpi_urban": 108.51,
+      "cpi_combined": 110.28,
+      "inflation_rural_pct": 7.74,
+      "inflation_urban_pct": 5.63,
+      "inflation_combined_pct": 7.17
+    },
+    {
+      "state": "पुदुचेरी",
+      "weight": 0.17,
+      "cpi_rural": 111.97,
+      "cpi_urban": 111.56,
+      "cpi_combined": 111.68,
+      "inflation_rural_pct": 8.03,
+      "inflation_urban_pct": 7.93,
+      "inflation_combined_pct": 7.96
+    },
+    {
+      "state": "पंजाब",
+      "weight": 2.87,
+      "cpi_rural": 111.43,
+      "cpi_urban": 110.15,
+      "cpi_combined": 110.84,
+      "inflation_rural_pct": 5.75,
+      "inflation_urban_pct": 5.42,
+      "inflation_combined_pct": 5.6
+    },
+    {
+      "state": "राजस्थान",
+      "weight": 5.84,
+      "cpi_rural": 111.12,
+      "cpi_urban": 109.31,
+      "cpi_combined": 110.48,
+      "inflation_rural_pct": 6.33,
+      "inflation_urban_pct": 5.09,
+      "inflation_combined_pct": 5.89
+    },
+    {
+      "state": "सिक्किम",
+      "weight": 0.11,
+      "cpi_rural": 110.08,
+      "cpi_urban": 109.27,
+      "cpi_combined": 109.8,
+      "inflation_rural_pct": 5.65,
+      "inflation_urban_pct": 4.48,
+      "inflation_combined_pct": 5.25
+    },
+    {
+      "state": "तमिलनाडु",
+      "weight": 8,
+      "cpi_rural": 111.37,
+      "cpi_urban": 110.73,
+      "cpi_combined": 111.01,
+      "inflation_rural_pct": 7.86,
+      "inflation_urban_pct": 6.84,
+      "inflation_combined_pct": 7.29
+    },
+    {
+      "state": "तेलंगाना",
+      "weight": 4.14,
+      "cpi_rural": 112.65,
+      "cpi_urban": 111.31,
+      "cpi_combined": 111.88,
+      "inflation_rural_pct": 8.05,
+      "inflation_urban_pct": 6.68,
+      "inflation_combined_pct": 7.26
+    },
+    {
+      "state": "दादरा और नगर हवेली तथा दमन और दीव",
+      "weight": 0.07,
+      "cpi_rural": 109.38,
+      "cpi_urban": 111.07,
+      "cpi_combined": 110.65,
+      "inflation_rural_pct": 6.61,
+      "inflation_urban_pct": 7.92,
+      "inflation_combined_pct": 7.59
+    },
+    {
+      "state": "त्रिपुरा",
+      "weight": 0.41,
+      "cpi_rural": 107.46,
+      "cpi_urban": 106.81,
+      "cpi_combined": 107.31,
+      "inflation_rural_pct": 5,
+      "inflation_urban_pct": 4.17,
+      "inflation_combined_pct": 4.8
+    },
+    {
+      "state": "उत्तर प्रदेश",
+      "weight": 12.53,
+      "cpi_rural": 111.26,
+      "cpi_urban": 109.18,
+      "cpi_combined": 110.6,
+      "inflation_rural_pct": 7.2,
+      "inflation_urban_pct": 4.88,
+      "inflation_combined_pct": 6.47
+    },
+    {
+      "state": "उत्तराखंड",
+      "weight": 1,
+      "cpi_rural": 111.28,
+      "cpi_urban": 107.96,
+      "cpi_combined": 110.07,
+      "inflation_rural_pct": 5.84,
+      "inflation_urban_pct": 4.66,
+      "inflation_combined_pct": 5.41
+    },
+    {
+      "state": "पश्चिम बंगाल",
+      "weight": 6.5,
+      "cpi_rural": 109.94,
+      "cpi_urban": 108.33,
+      "cpi_combined": 109.22,
+      "inflation_rural_pct": 5.08,
+      "inflation_urban_pct": 4.13,
+      "inflation_combined_pct": 4.66
+    }
+  ],
+  "meta": {
+    "title": "राज्यवार खुदरा मुद्रास्फीति और उपभोक्ता मूल्य सूचकांक — अक्टूबर 2026 - Free Download",
+    "description": "अक्टूबर 2026 (अनंतिम) के लिए राज्यों/केंद्र शासित प्रदेशों का उपभोक्ता मूल्य सूचकांक (आधार वर्ष 2024=100) और वर्ष-दर-वर्ष मुद्रास्फीति दर — ग्रामीण, शहरी और संयुक्त; राष्ट्रीय सांख्यिकी कार्यालय (सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय) की प्रेस विज्ञप्ति के अनुसार। Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "राज्यवार खुदरा मुद्रास्फीति और उपभोक्ता मूल्य सूचकांक — अक्टूबर 2026 | ListBase",
+    "seo_description": "Download राज्यवार खुदरा मुद्रास्फीति और उपभोक्ता मूल्य सूचकांक — अक्टूबर 2026 — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335581&lang=2&reg=48"
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "id": "hi-jharkhand-ke-vishwavidyalaya",
+  "name": "झारखण्ड के विश्वविद्यालय",
+  "title": "झारखण्ड के विश्वविद्यालय",
+  "description": "झारखण्ड राज्य के केन्द्रीय, राज्य, मानित, विधि और निजी विश्वविद्यालयों की सूची — स्थान, प्रकार, स्थापना वर्ष और विशेषज्ञता सहित।",
+  "category": "education",
+  "source": "https://hi.wikipedia.org/wiki/झारखण्ड_में_उच्च_शिक्षण_संस्थानों_की_सूची",
+  "source_url": "https://hi.wikipedia.org/wiki/झारखण्ड_में_उच्च_शिक्षण_संस्थानों_की_सूची",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "university",
+      "label": "University",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "established",
+      "label": "Established",
+      "type": "number"
+    },
+    {
+      "key": "specialization",
+      "label": "Specialization",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "university": "झारखण्ड केन्द्रीय विश्वविद्यालय",
+      "city": "रांची",
+      "type": "केन्द्रीय विश्वविद्यालय",
+      "established": "2009",
+      "specialization": "कला, विज्ञान, इंजीनियरिंग और प्रबंधन"
+    },
+    {
+      "university": "भारतीय खनि विद्यापीठ विश्वविद्यालय",
+      "city": "धनबाद",
+      "type": "केन्द्रीय",
+      "established": "1926",
+      "specialization": "विज्ञान, प्रौद्योगिकी और प्रबंधन"
+    },
+    {
+      "university": "अखिल भारतीय आयुर्विज्ञान संस्थान, देवघर",
+      "city": "देवघर",
+      "type": "केन्द्रीय",
+      "established": "2019",
+      "specialization": "चिकित्सा"
+    },
+    {
+      "university": "भारतीय सूचना प्रौद्योगिकी संस्थान, रांची",
+      "city": "रांची",
+      "type": "केन्द्रीय",
+      "established": "2016",
+      "specialization": "प्रौद्योगिकी और प्रबंधन"
+    },
+    {
+      "university": "राष्ट्रीय प्रौद्योगिकी संस्थान, जमशेदपुर",
+      "city": "जमशेदपुर",
+      "type": "केन्द्रीय",
+      "established": "1960",
+      "specialization": "विज्ञान, प्रौद्योगिकी और प्रबंधन"
+    },
+    {
+      "university": "भारतीय प्रबंध संस्थान, राँची",
+      "city": "रांची",
+      "type": "केन्द्रीय",
+      "established": "2009",
+      "specialization": "प्रबंधन"
+    },
+    {
+      "university": "राष्ट्रीय उन्नत विनिर्माण प्रौद्योगिकी संस्थान",
+      "city": "रांची",
+      "type": "केन्द्रीय",
+      "established": "1966",
+      "specialization": "विज्ञान, प्रौद्योगिकी और प्रबंधन"
+    },
+    {
+      "university": "केन्द्रीय मनश्चिकित्सा संस्थान",
+      "city": "रांची",
+      "type": "केन्द्रीय",
+      "established": "1918",
+      "specialization": "चिकित्सा"
+    },
+    {
+      "university": "नेशनल यूनिवर्सिटी ऑफ़ स्टडी एंड रिसर्च इन लॉ",
+      "city": "रांची",
+      "type": "विधि विश्वविद्यालय",
+      "established": "2010",
+      "specialization": "कानून"
+    },
+    {
+      "university": "बिरला प्रौद्योगिकी संस्थान",
+      "city": "रांची",
+      "type": "मानित",
+      "established": "1955 (1986)",
+      "specialization": "प्रौद्योगिकी"
+    },
+    {
+      "university": "बिनोद बिहारी महतो कोयलांचल विश्वविद्यालय",
+      "city": "धनबाद",
+      "type": "राज्य",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "बिरसा कृषि विश्वविद्यालय",
+      "city": "रांची",
+      "type": "राज्य",
+      "established": "1980",
+      "specialization": "कृषि"
+    },
+    {
+      "university": "डॉ॰ श्यामा प्रसाद मुखर्जी विश्वविद्यालय",
+      "city": "रांची",
+      "type": "राज्य",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "झारखण्ड रक्षा शक्ति विश्वविद्यालय",
+      "city": "रांची",
+      "type": "राज्य",
+      "established": "2016",
+      "specialization": "पुलिस विज्ञान और सुरक्षा प्रबंधन"
+    },
+    {
+      "university": "झारखण्ड प्रौद्योगिकी विश्वविद्यालय",
+      "city": "रांची",
+      "type": "राज्य",
+      "established": "2011",
+      "specialization": "प्रौद्योगिकी और प्रबंधन"
+    },
+    {
+      "university": "कोल्हान विश्वविद्यालय",
+      "city": "चाईबासा",
+      "type": "राज्य",
+      "established": "2007",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "नीलाम्बर पीताम्बर विश्वविद्यालय",
+      "city": "पलामू",
+      "type": "राज्य",
+      "established": "2007",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "रांची विश्वविद्यालय",
+      "city": "रांची",
+      "type": "राज्य",
+      "established": "1960",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "सिदो कान्हू मुर्मू विश्वविद्यालय",
+      "city": "दुमका",
+      "type": "राज्य",
+      "established": "1992",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "विनोबा भावे विश्वविद्यालय",
+      "city": "हजारीबाग",
+      "type": "राज्य",
+      "established": "1993",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "आईसेक्ट यूनिवर्सिटी, झारखण्ड",
+      "city": "हजारीबाग",
+      "type": "निजी",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "वाईबीएन विश्वविद्यालय",
+      "city": "रांची",
+      "type": "निजी",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "एमिटी विश्वविद्यालय, झारखण्ड",
+      "city": "रांची",
+      "type": "निजी",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "अरका जैन विश्वविद्यालय",
+      "city": "सराइकेला खरसावां",
+      "type": "निजी",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "कैपिटल विश्वविद्यालय, झारखण्ड",
+      "city": "कोडरमा",
+      "type": "निजी",
+      "established": "2018",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "आईसीएफएआई विश्वविद्यालय, झारखण्ड",
+      "city": "रांची",
+      "type": "निजी",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "झारखण्ड राय विश्वविद्यालय",
+      "city": "रांची",
+      "type": "निजी",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "नेताजी सुभाष विश्वविद्यालय",
+      "city": "जमशेदपुर",
+      "type": "निजी",
+      "established": "2018",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "प्रज्ञान इंटरनेशनल यूनिवर्सिटी",
+      "city": "रांची",
+      "type": "निजी",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "राधा गोविंद विश्वविद्यालय",
+      "city": "रामगढ़",
+      "type": "निजी",
+      "established": "2018",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "रामचन्द्र चंद्रवंसी विश्वविद्यालय",
+      "city": "पलामू",
+      "type": "निजी",
+      "established": "2018",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "साईं नाथ विश्वविद्यालय",
+      "city": "रांची",
+      "type": "निजी",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "सरला बिड़ला विश्वविद्यालय",
+      "city": "रांची",
+      "type": "निजी",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "उषा मार्टिन विश्वविद्यालय",
+      "city": "रांची",
+      "type": "निजी",
+      "established": "2014",
+      "specialization": "सामान्य"
+    }
+  ],
+  "meta": {
+    "title": "झारखण्ड के विश्वविद्यालय - Free Download",
+    "description": "झारखण्ड राज्य के केन्द्रीय, राज्य, मानित, विधि और निजी विश्वविद्यालयों की सूची — स्थान, प्रकार, स्थापना वर्ष और विशेषज्ञता सहित। Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "झारखण्ड के विश्वविद्यालय | ListBase",
+    "seo_description": "Download झारखण्ड के विश्वविद्यालय — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/झारखण्ड_में_उच्च_शिक्षण_संस्थानों_की_सूची"
+    ]
+  }
+}

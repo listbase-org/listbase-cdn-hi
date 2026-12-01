@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-01T02:12:42.775Z",
-  "total_datasets": 540,
-  "total_records": 2018425,
+  "generated": "2026-12-01T02:24:00.785Z",
+  "total_datasets": 541,
+  "total_records": 2018459,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "entertainment",
@@ -1020,6 +1020,32 @@
         "xlsx": {
           "name": "hi-bharatiya-vigyan-shiksha-anusandhan-sansthan_HI.xlsx",
           "size": 7262
+        }
+      }
+    },
+    {
+      "id": "hi-jharkhand-ke-vishwavidyalaya",
+      "name": "झारखण्ड के विश्वविद्यालय",
+      "category": "education",
+      "record_count": 34,
+      "columns": [
+        "university",
+        "city",
+        "type",
+        "established",
+        "specialization"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/झारखण्ड_में_उच्च_शिक्षण_संस्थानों_की_सूची",
+      "updated": "2026-12",
+      "size": 12207,
+      "files": {
+        "csv": {
+          "name": "hi-jharkhand-ke-vishwavidyalaya_HI.csv",
+          "size": 5989
+        },
+        "xlsx": {
+          "name": "hi-jharkhand-ke-vishwavidyalaya_HI.xlsx",
+          "size": 8492
         }
       }
     },

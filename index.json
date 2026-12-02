@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-02T02:18:34.313Z",
-  "total_datasets": 542,
-  "total_records": 2018510,
+  "generated": "2026-12-02T02:18:45.223Z",
+  "total_datasets": 543,
+  "total_records": 2018520,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -7569,6 +7569,33 @@
         "xlsx": {
           "name": "hi-mughal-shasak_HI.xlsx",
           "size": 9461
+        }
+      }
+    },
+    {
+      "id": "hi-sikhon-ke-das-guru",
+      "name": "सिखों के दस गुरु",
+      "category": "history",
+      "record_count": 10,
+      "columns": [
+        "number",
+        "name",
+        "birth_date",
+        "guruship_date",
+        "death_date",
+        "age"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/सिखों_के_दस_गुरू",
+      "updated": "2026-12",
+      "size": 4500,
+      "files": {
+        "csv": {
+          "name": "hi-sikhon-ke-das-guru_HI.csv",
+          "size": 1357
+        },
+        "xlsx": {
+          "name": "hi-sikhon-ke-das-guru_HI.xlsx",
+          "size": 7460
         }
       }
     },

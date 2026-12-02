@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-01T02:24:00.785Z",
-  "total_datasets": 541,
-  "total_records": 2018459,
+  "generated": "2026-12-02T02:18:34.313Z",
+  "total_datasets": 542,
+  "total_records": 2018510,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -7494,6 +7494,31 @@
         "xlsx": {
           "name": "hi-gupt-rajvansh-ke-shasak_HI.xlsx",
           "size": 7193
+        }
+      }
+    },
+    {
+      "id": "hi-magadh-ke-rajvansh-aur-shasak",
+      "name": "मगध के राजवंश और शासक (प्रद्योत से कण्व वंश तक)",
+      "category": "history",
+      "record_count": 51,
+      "columns": [
+        "dynasty",
+        "ruler",
+        "reign_bce",
+        "note"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/मगध_के_राजवंशों_और_शासकों_की_सूची",
+      "updated": "2026-12",
+      "size": 16537,
+      "files": {
+        "csv": {
+          "name": "hi-magadh-ke-rajvansh-aur-shasak_HI.csv",
+          "size": 9799
+        },
+        "xlsx": {
+          "name": "hi-magadh-ke-rajvansh-aur-shasak_HI.xlsx",
+          "size": 9082
         }
       }
     },

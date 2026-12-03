@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-03T02:17:53.442Z",
-  "total_datasets": 544,
-  "total_records": 2018528,
+  "generated": "2026-12-03T02:18:04.250Z",
+  "total_datasets": 545,
+  "total_records": 2018564,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -8073,6 +8073,37 @@
         "xlsx": {
           "name": "hi-rajya-apradh-dar_HI.xlsx",
           "size": 9377
+        }
+      }
+    },
+    {
+      "id": "hi-rajyavar-jelon-ki-sankhya-2015",
+      "name": "भारत में राज्यवार जेलों की संख्या (2015)",
+      "category": "law",
+      "record_count": 36,
+      "columns": [
+        "state_ut",
+        "central_jails",
+        "district_jails",
+        "sub_jails",
+        "women_jails",
+        "open_jails",
+        "borstal_schools",
+        "special_jails",
+        "other_jails",
+        "total"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_के_जेलों_की_सूची",
+      "updated": "2026-12",
+      "size": 13340,
+      "files": {
+        "csv": {
+          "name": "hi-rajyavar-jelon-ki-sankhya-2015_HI.csv",
+          "size": 2634
+        },
+        "xlsx": {
+          "name": "hi-rajyavar-jelon-ki-sankhya-2015_HI.xlsx",
+          "size": 8682
         }
       }
     },

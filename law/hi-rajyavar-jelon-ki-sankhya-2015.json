@@ -1,0 +1,508 @@
+{
+  "id": "hi-rajyavar-jelon-ki-sankhya-2015",
+  "name": "भारत में राज्यवार जेलों की संख्या (2015)",
+  "title": "भारत में राज्यवार जेलों की संख्या (2015)",
+  "description": "2015 के आँकड़ों के अनुसार भारत के प्रत्येक राज्य और केन्द्र-शासित प्रदेश में जेलों की संख्या – केंद्रीय, जिला, उप, महिला, खुली जेल, बोर्स्टल-शाला, विशेष तथा अन्य जेलें।",
+  "category": "law",
+  "source": "https://hi.wikipedia.org/wiki/भारत_के_जेलों_की_सूची",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_के_जेलों_की_सूची",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "state_ut",
+      "label": "State Ut",
+      "type": "string"
+    },
+    {
+      "key": "central_jails",
+      "label": "Central Jails",
+      "type": "number"
+    },
+    {
+      "key": "district_jails",
+      "label": "District Jails",
+      "type": "number"
+    },
+    {
+      "key": "sub_jails",
+      "label": "Sub Jails",
+      "type": "number"
+    },
+    {
+      "key": "women_jails",
+      "label": "Women Jails",
+      "type": "number"
+    },
+    {
+      "key": "open_jails",
+      "label": "Open Jails",
+      "type": "number"
+    },
+    {
+      "key": "borstal_schools",
+      "label": "Borstal Schools",
+      "type": "number"
+    },
+    {
+      "key": "special_jails",
+      "label": "Special Jails",
+      "type": "number"
+    },
+    {
+      "key": "other_jails",
+      "label": "Other Jails",
+      "type": "number"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "state_ut": "अण्डमान और निकोबार द्वीपसमूह",
+      "central_jails": 0,
+      "district_jails": 1,
+      "sub_jails": 3,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 1,
+      "other_jails": 0,
+      "total": 5
+    },
+    {
+      "state_ut": "अरुणाचल प्रदेश",
+      "central_jails": 0,
+      "district_jails": 2,
+      "sub_jails": 0,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 2
+    },
+    {
+      "state_ut": "असम",
+      "central_jails": 6,
+      "district_jails": 22,
+      "sub_jails": 1,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 1,
+      "special_jails": 1,
+      "other_jails": 0,
+      "total": 31
+    },
+    {
+      "state_ut": "आन्ध्र प्रदेश",
+      "central_jails": 4,
+      "district_jails": 7,
+      "sub_jails": 99,
+      "women_jails": 1,
+      "open_jails": 0,
+      "borstal_schools": 1,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 112
+    },
+    {
+      "state_ut": "उत्तर प्रदेश",
+      "central_jails": 5,
+      "district_jails": 57,
+      "sub_jails": 2,
+      "women_jails": 1,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 2,
+      "other_jails": 0,
+      "total": 67
+    },
+    {
+      "state_ut": "उत्तराखण्ड",
+      "central_jails": 1,
+      "district_jails": 7,
+      "sub_jails": 2,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 1,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 11
+    },
+    {
+      "state_ut": "ओडिशा",
+      "central_jails": 5,
+      "district_jails": 9,
+      "sub_jails": 73,
+      "women_jails": 1,
+      "open_jails": 0,
+      "borstal_schools": 1,
+      "special_jails": 2,
+      "other_jails": 0,
+      "total": 91
+    },
+    {
+      "state_ut": "कर्नाटक",
+      "central_jails": 8,
+      "district_jails": 19,
+      "sub_jails": 70,
+      "women_jails": 0,
+      "open_jails": 1,
+      "borstal_schools": 1,
+      "special_jails": 2,
+      "other_jails": 1,
+      "total": 102
+    },
+    {
+      "state_ut": "केरल",
+      "central_jails": 3,
+      "district_jails": 11,
+      "sub_jails": 16,
+      "women_jails": 3,
+      "open_jails": 1,
+      "borstal_schools": 3,
+      "special_jails": 16,
+      "other_jails": 1,
+      "total": 54
+    },
+    {
+      "state_ut": "गुजरात",
+      "central_jails": 4,
+      "district_jails": 7,
+      "sub_jails": 11,
+      "women_jails": 1,
+      "open_jails": 0,
+      "borstal_schools": 2,
+      "special_jails": 2,
+      "other_jails": 0,
+      "total": 27
+    },
+    {
+      "state_ut": "गोवा",
+      "central_jails": 1,
+      "district_jails": 0,
+      "sub_jails": 1,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 2
+    },
+    {
+      "state_ut": "चण्डीगढ़",
+      "central_jails": 1,
+      "district_jails": 0,
+      "sub_jails": 0,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 1
+    },
+    {
+      "state_ut": "छत्तीसगढ़",
+      "central_jails": 5,
+      "district_jails": 11,
+      "sub_jails": 12,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 28
+    },
+    {
+      "state_ut": "जम्मू और कश्मीर",
+      "central_jails": 2,
+      "district_jails": 10,
+      "sub_jails": 2,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 14
+    },
+    {
+      "state_ut": "झारखण्ड",
+      "central_jails": 5,
+      "district_jails": 17,
+      "sub_jails": 5,
+      "women_jails": 0,
+      "open_jails": 1,
+      "borstal_schools": 1,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 29
+    },
+    {
+      "state_ut": "तमिल नाडु",
+      "central_jails": 9,
+      "district_jails": 9,
+      "sub_jails": 96,
+      "women_jails": 3,
+      "open_jails": 12,
+      "borstal_schools": 3,
+      "special_jails": 5,
+      "other_jails": 0,
+      "total": 137
+    },
+    {
+      "state_ut": "तेलंगाना",
+      "central_jails": 3,
+      "district_jails": 7,
+      "sub_jails": 33,
+      "women_jails": 1,
+      "open_jails": 1,
+      "borstal_schools": 1,
+      "special_jails": 4,
+      "other_jails": 0,
+      "total": 50
+    },
+    {
+      "state_ut": "त्रिपुरा",
+      "central_jails": 1,
+      "district_jails": 2,
+      "sub_jails": 10,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 13
+    },
+    {
+      "state_ut": "दमन और दीव",
+      "central_jails": 0,
+      "district_jails": 0,
+      "sub_jails": 2,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 2
+    },
+    {
+      "state_ut": "दादरा और नगर हवेली",
+      "central_jails": 0,
+      "district_jails": 0,
+      "sub_jails": 1,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 1
+    },
+    {
+      "state_ut": "नागालैण्ड",
+      "central_jails": 1,
+      "district_jails": 10,
+      "sub_jails": 0,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 11
+    },
+    {
+      "state_ut": "पंजाब",
+      "central_jails": 9,
+      "district_jails": 7,
+      "sub_jails": 7,
+      "women_jails": 1,
+      "open_jails": 1,
+      "borstal_schools": 1,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 26
+    },
+    {
+      "state_ut": "पश्चिम बंगाल",
+      "central_jails": 7,
+      "district_jails": 12,
+      "sub_jails": 33,
+      "women_jails": 1,
+      "open_jails": 0,
+      "borstal_schools": 2,
+      "special_jails": 3,
+      "other_jails": 0,
+      "total": 58
+    },
+    {
+      "state_ut": "पुदुच्चेरी",
+      "central_jails": 1,
+      "district_jails": 0,
+      "sub_jails": 1,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 2,
+      "other_jails": 0,
+      "total": 4
+    },
+    {
+      "state_ut": "बिहार",
+      "central_jails": 7,
+      "district_jails": 31,
+      "sub_jails": 17,
+      "women_jails": 1,
+      "open_jails": 0,
+      "borstal_schools": 1,
+      "special_jails": 1,
+      "other_jails": 0,
+      "total": 58
+    },
+    {
+      "state_ut": "मणिपुर",
+      "central_jails": 2,
+      "district_jails": 0,
+      "sub_jails": 0,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 2
+    },
+    {
+      "state_ut": "मध्य प्रदेश",
+      "central_jails": 11,
+      "district_jails": 39,
+      "sub_jails": 72,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 1,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 123
+    },
+    {
+      "state_ut": "महाराष्ट्र",
+      "central_jails": 9,
+      "district_jails": 28,
+      "sub_jails": 100,
+      "women_jails": 1,
+      "open_jails": 1,
+      "borstal_schools": 13,
+      "special_jails": 1,
+      "other_jails": 1,
+      "total": 154
+    },
+    {
+      "state_ut": "मिज़ोरम",
+      "central_jails": 1,
+      "district_jails": 6,
+      "sub_jails": 0,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 7
+    },
+    {
+      "state_ut": "मेघालय",
+      "central_jails": 0,
+      "district_jails": 4,
+      "sub_jails": 0,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 4
+    },
+    {
+      "state_ut": "राजस्थान",
+      "central_jails": 9,
+      "district_jails": 24,
+      "sub_jails": 60,
+      "women_jails": 2,
+      "open_jails": 1,
+      "borstal_schools": 29,
+      "special_jails": 1,
+      "other_jails": 0,
+      "total": 126
+    },
+    {
+      "state_ut": "राष्ट्रीय राजधानी क्षेत्र दिल्ली",
+      "central_jails": 8,
+      "district_jails": 1,
+      "sub_jails": 0,
+      "women_jails": 1,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 10
+    },
+    {
+      "state_ut": "लक्षद्वीप",
+      "central_jails": 0,
+      "district_jails": 0,
+      "sub_jails": 4,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 4
+    },
+    {
+      "state_ut": "सिक्किम",
+      "central_jails": 1,
+      "district_jails": 1,
+      "sub_jails": 0,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 2
+    },
+    {
+      "state_ut": "हरियाणा",
+      "central_jails": 3,
+      "district_jails": 16,
+      "sub_jails": 0,
+      "women_jails": 0,
+      "open_jails": 0,
+      "borstal_schools": 0,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 19
+    },
+    {
+      "state_ut": "हिमाचल प्रदेश",
+      "central_jails": 2,
+      "district_jails": 2,
+      "sub_jails": 8,
+      "women_jails": 0,
+      "open_jails": 1,
+      "borstal_schools": 1,
+      "special_jails": 0,
+      "other_jails": 0,
+      "total": 14
+    }
+  ],
+  "meta": {
+    "title": "भारत में राज्यवार जेलों की संख्या (2015) - Free Download",
+    "description": "2015 के आँकड़ों के अनुसार भारत के प्रत्येक राज्य और केन्द्र-शासित प्रदेश में जेलों की संख्या – केंद्रीय, जिला, उप, महिला, खुली जेल, बोर्स्टल-शाला, विशेष तथा अन्य जेलें। Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में राज्यवार जेलों की संख्या (2015) | ListBase",
+    "seo_description": "Download भारत में राज्यवार जेलों की संख्या (2015) — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_के_जेलों_की_सूची"
+    ]
+  }
+}

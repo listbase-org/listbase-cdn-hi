@@ -1,0 +1,146 @@
+{
+  "id": "hi-janganana-anusar-dharmik-jansankhya-pratishat",
+  "name": "भारत की जनगणना के अनुसार धार्मिक समूहों का जनसंख्या प्रतिशत (1951–2011)",
+  "title": "भारत की जनगणना के अनुसार धार्मिक समूहों का जनसंख्या प्रतिशत (1951–2011)",
+  "description": "1951 से 2011 तक की भारतीय जनगणनाओं के अनुसार प्रमुख धार्मिक समूहों (हिन्दू, मुस्लिम, ईसाई, सिख, बौद्ध, जैन, पारसी आदि) का कुल जनसंख्या में प्रतिशत हिस्सा।",
+  "category": "society",
+  "source": "https://hi.wikipedia.org/wiki/भारत_में_धर्म",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_में_धर्म",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "religion",
+      "label": "Religion",
+      "type": "string"
+    },
+    {
+      "key": "pct_1951",
+      "label": "Pct 1951",
+      "type": "number"
+    },
+    {
+      "key": "pct_1961",
+      "label": "Pct 1961",
+      "type": "number"
+    },
+    {
+      "key": "pct_1971",
+      "label": "Pct 1971",
+      "type": "number"
+    },
+    {
+      "key": "pct_1981",
+      "label": "Pct 1981",
+      "type": "number"
+    },
+    {
+      "key": "pct_1991",
+      "label": "Pct 1991",
+      "type": "number"
+    },
+    {
+      "key": "pct_2001",
+      "label": "Pct 2001",
+      "type": "number"
+    },
+    {
+      "key": "pct_2011",
+      "label": "Pct 2011",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "religion": "हिन्दू धर्म",
+      "pct_1951": 84.1,
+      "pct_1961": 83.45,
+      "pct_1971": 82.73,
+      "pct_1981": 82.3,
+      "pct_1991": 81.53,
+      "pct_2001": 80.46,
+      "pct_2011": 79.8
+    },
+    {
+      "religion": "इस्लाम",
+      "pct_1951": 9.8,
+      "pct_1961": 10.69,
+      "pct_1971": 11.21,
+      "pct_1981": 11.75,
+      "pct_1991": 12.61,
+      "pct_2001": 13.43,
+      "pct_2011": 14.23
+    },
+    {
+      "religion": "ईसाई धर्म",
+      "pct_1951": 2.3,
+      "pct_1961": 2.44,
+      "pct_1971": 2.6,
+      "pct_1981": 2.44,
+      "pct_1991": 2.32,
+      "pct_2001": 2.34,
+      "pct_2011": 2.3
+    },
+    {
+      "religion": "सिख धर्म",
+      "pct_1951": 1.79,
+      "pct_1961": 1.79,
+      "pct_1971": 1.89,
+      "pct_1981": 1.92,
+      "pct_1991": 1.94,
+      "pct_2001": 1.87,
+      "pct_2011": 1.72
+    },
+    {
+      "religion": "बौद्ध धर्म",
+      "pct_1951": 0.74,
+      "pct_1961": 0.74,
+      "pct_1971": 0.7,
+      "pct_1981": 0.7,
+      "pct_1991": 0.77,
+      "pct_2001": 0.77,
+      "pct_2011": 0.7
+    },
+    {
+      "religion": "जैन धर्म",
+      "pct_1951": 0.46,
+      "pct_1961": 0.46,
+      "pct_1971": 0.48,
+      "pct_1981": 0.47,
+      "pct_1991": 0.4,
+      "pct_2001": 0.41,
+      "pct_2011": 0.37
+    },
+    {
+      "religion": "पारसी धर्म",
+      "pct_1951": 0.13,
+      "pct_1961": 0.09,
+      "pct_1971": 0.09,
+      "pct_1981": 0.09,
+      "pct_1991": 0.08,
+      "pct_2001": 0.06,
+      "pct_2011": ""
+    },
+    {
+      "religion": "अन्य धर्म / कोई धर्म नहीं",
+      "pct_1951": 0.8,
+      "pct_1961": 0.8,
+      "pct_1971": 0.41,
+      "pct_1981": 0.42,
+      "pct_1991": 0.44,
+      "pct_2001": 0.8,
+      "pct_2011": 0.9
+    }
+  ],
+  "meta": {
+    "title": "भारत की जनगणना के अनुसार धार्मिक समूहों का जनसंख्या प्रतिशत (1951–2011) - Free Download",
+    "description": "1951 से 2011 तक की भारतीय जनगणनाओं के अनुसार प्रमुख धार्मिक समूहों (हिन्दू, मुस्लिम, ईसाई, सिख, बौद्ध, जैन, पारसी आदि) का कुल जनसंख्या में प्रतिशत हिस्सा। Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत की जनगणना के अनुसार धार्मिक समूहों का जनसंख्या प्रतिशत (1951–2011) | ListBase",
+    "seo_description": "Download भारत की जनगणना के अनुसार धार्मिक समूहों का जनसंख्या प्रतिशत (1951–2011) — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_में_धर्म"
+    ]
+  }
+}

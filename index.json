@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-03T02:18:04.250Z",
-  "total_datasets": 545,
-  "total_records": 2018564,
+  "generated": "2026-12-04T02:14:49.862Z",
+  "total_datasets": 546,
+  "total_records": 2018791,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -12783,6 +12783,31 @@
         "xlsx": {
           "name": "hi-rajya-shishu-linganupat_HI.xlsx",
           "size": 8383
+        }
+      }
+    },
+    {
+      "id": "hi-arjun-puraskar-vijeta",
+      "name": "अर्जुन पुरस्कार विजेता खिलाड़ी (विकिडेटा में दर्ज, 1961–2024)",
+      "category": "sports",
+      "record_count": 227,
+      "columns": [
+        "year",
+        "name",
+        "sport",
+        "wikidata_id"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q671622",
+      "updated": "2026-12",
+      "size": 39938,
+      "files": {
+        "csv": {
+          "name": "hi-arjun-puraskar-vijeta_HI.csv",
+          "size": 19551
+        },
+        "xlsx": {
+          "name": "hi-arjun-puraskar-vijeta_HI.xlsx",
+          "size": 15935
         }
       }
     },

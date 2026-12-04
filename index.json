@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-04T02:14:49.862Z",
-  "total_datasets": 546,
-  "total_records": 2018791,
+  "generated": "2026-12-04T02:15:02.756Z",
+  "total_datasets": 547,
+  "total_records": 2018943,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -5324,6 +5324,41 @@
         "xlsx": {
           "name": "hi-bharatiya-vyanjan_HI.xlsx",
           "size": 64619
+        }
+      }
+    },
+    {
+      "id": "hi-dakshin-asiyai-pak-pranali-ke-padap-bahubhashi-nam",
+      "name": "दक्षिण एशियाई पाक-प्रणाली में प्रयुक्त पादप — विभिन्न भारतीय भाषाओं में नाम",
+      "category": "food",
+      "record_count": 152,
+      "columns": [
+        "group",
+        "hindi",
+        "english",
+        "botanical_name",
+        "assamese",
+        "bengali",
+        "gujarati",
+        "kannada",
+        "malayalam",
+        "marathi",
+        "odia",
+        "tamil",
+        "telugu",
+        "urdu"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/दक्षिण_एशिया_की_पाक-प्रणाली_में_प्रयुक्त_पादपों_की_सूची",
+      "updated": "2026-12",
+      "size": 94893,
+      "files": {
+        "csv": {
+          "name": "hi-dakshin-asiyai-pak-pranali-ke-padap-bahubhashi-nam_HI.csv",
+          "size": 50946
+        },
+        "xlsx": {
+          "name": "hi-dakshin-asiyai-pak-pranali-ke-padap-bahubhashi-nam_HI.xlsx",
+          "size": 35439
         }
       }
     },

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-05T02:16:31.747Z",
-  "total_datasets": 548,
-  "total_records": 2019014,
+  "generated": "2026-12-05T02:16:42.564Z",
+  "total_datasets": 549,
+  "total_records": 2019035,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "history",
@@ -7260,6 +7260,33 @@
         "xlsx": {
           "name": "hi-rajya-jeevan-pratyasha_HI.xlsx",
           "size": 7949
+        }
+      }
+    },
+    {
+      "id": "hi-rajyavar-matri-mrityu-anupat-srs",
+      "name": "भारत में राज्यवार मातृ मृत्यु अनुपात (2004-06 से 2014-16)",
+      "category": "health",
+      "record_count": 21,
+      "columns": [
+        "region",
+        "mmr_2004_06",
+        "mmr_2007_09",
+        "mmr_2010_12",
+        "mmr_2011_13",
+        "mmr_2014_16"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_में_मातृ_मृत्यु_दर",
+      "updated": "2026-12",
+      "size": 7081,
+      "files": {
+        "csv": {
+          "name": "hi-rajyavar-matri-mrityu-anupat-srs_HI.csv",
+          "size": 1417
+        },
+        "xlsx": {
+          "name": "hi-rajyavar-matri-mrityu-anupat-srs_HI.xlsx",
+          "size": 7767
         }
       }
     },

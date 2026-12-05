@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-04T02:15:02.756Z",
-  "total_datasets": 547,
-  "total_records": 2018943,
+  "generated": "2026-12-05T02:16:31.747Z",
+  "total_datasets": 548,
+  "total_records": 2019014,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -12423,6 +12423,31 @@
         "xlsx": {
           "name": "hi-bharatiya-khagoliya-granth_HI.xlsx",
           "size": 7395
+        }
+      }
+    },
+    {
+      "id": "hi-bharatiya-upgrahon-ki-suchi-1975-2013",
+      "name": "भारतीय उपग्रहों की सूची (1975–2013)",
+      "category": "science",
+      "record_count": 71,
+      "columns": [
+        "satellite",
+        "launch_date",
+        "launch_vehicle",
+        "notes"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारतीय_उपग्रहों_की_सूची",
+      "updated": "2026-12",
+      "size": 22955,
+      "files": {
+        "csv": {
+          "name": "hi-bharatiya-upgrahon-ki-suchi-1975-2013_HI.csv",
+          "size": 13835
+        },
+        "xlsx": {
+          "name": "hi-bharatiya-upgrahon-ki-suchi-1975-2013_HI.xlsx",
+          "size": 12963
         }
       }
     },

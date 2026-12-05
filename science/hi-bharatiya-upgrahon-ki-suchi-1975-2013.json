@@ -1,0 +1,472 @@
+{
+  "id": "hi-bharatiya-upgrahon-ki-suchi-1975-2013",
+  "name": "भारतीय उपग्रहों की सूची (1975–2013)",
+  "title": "भारतीय उपग्रहों की सूची (1975–2013)",
+  "description": "आर्यभट्ट (1975) से लेकर 2013 तक प्रक्षेपित भारतीय उपग्रहों की सूची — प्रक्षेपण तिथि, प्रक्षेपण यान और संक्षिप्त टिप्पणी सहित (हिन्दी विकिपीडिया)।",
+  "category": "science",
+  "source": "https://hi.wikipedia.org/wiki/भारतीय_उपग्रहों_की_सूची",
+  "source_url": "https://hi.wikipedia.org/wiki/भारतीय_उपग्रहों_की_सूची",
+  "updated": "2026-12",
+  "record_count": 71,
+  "columns": [
+    {
+      "key": "satellite",
+      "label": "Satellite",
+      "type": "string"
+    },
+    {
+      "key": "launch_date",
+      "label": "Launch Date",
+      "type": "string"
+    },
+    {
+      "key": "launch_vehicle",
+      "label": "Launch Vehicle",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "satellite": "आर्यभट्ट",
+      "launch_date": "19 अप्रैल 1975",
+      "launch_vehicle": "इंटरकॉसमॉस",
+      "notes": "उपग्रह प्रणाली निर्माण और संचालन में तकनीकी अनुभव प्रदान किया"
+    },
+    {
+      "satellite": "भास्कर - १",
+      "launch_date": "07 जून 1979",
+      "launch_vehicle": "इंटरकॉसमॉस",
+      "notes": "प्रथम प्रायोगिक सुदूर संवेदी उपग्रह । यह अपने साथ टीवी तथा माइक्रोवेव कैमरा ले गया।"
+    },
+    {
+      "satellite": "रोहिणी प्रौद्योगिकी पेलोड",
+      "launch_date": "10 अगस्त 1979",
+      "launch_vehicle": "Satellite Launch Vehicle (SLV)",
+      "notes": "पहली प्रायोगिक उड़ान एसएलवी-3 के प्रदर्शन को मापने के उद्देश्य से, जो भारत का पहला प्रक्षेपण वाहन था। यह कक्षा में प्रवेश नहीं कर पाया।"
+    },
+    {
+      "satellite": "रोहिणी आर एस - १",
+      "launch_date": "18 जुलाई 1981",
+      "launch_vehicle": "SLV-3",
+      "notes": "एसएलवी-3 के दूसरी प्रायोगिक प्रक्षेपण के दौरान उड़ान प्रदर्शन को मापने के लिए।"
+    },
+    {
+      "satellite": "रोहिणी आर एस - डी १",
+      "launch_date": "31 मई 1981",
+      "launch_vehicle": "SLV-3",
+      "notes": "पहचान चिह्न संवेदक पेलोड का उपयोग करके कुछ सुदूरसंवेदी प्रौद्योगिकी अध्ययनों के संचालन के लिए। एसएलवी-3 के पहले विकासात्मक प्रक्षेपण द्वारा प्रक्षेपित।"
+    },
+    {
+      "satellite": "Ariane Passenger Payload Experiment",
+      "launch_date": "19 जून 1981",
+      "launch_vehicle": "Ariane",
+      "notes": "प्रथम प्रायोगिक संचार उपग्रह। तीन-अक्ष स्थिरित संचार उपग्रह के पेलोड प्रयोग को बनाने और संचालित करने का अनुभव प्रदान किया।"
+    },
+    {
+      "satellite": "भास्कर - २",
+      "launch_date": "20 नवम्बर 1981",
+      "launch_vehicle": "इंटरकॉसमॉस",
+      "notes": "Second experimental remote sensing satellite; similar to Bhaskara-1. Provided experience in building and operating a remote sensing satellite system on an end-to-end basis."
+    },
+    {
+      "satellite": "INSAT-1A",
+      "launch_date": "10 अप्रैल 1982",
+      "launch_vehicle": "Delta launch vehicle",
+      "notes": "First operational multipurpose communication and meteorology satellite. Procured from USA. Worked for only six months."
+    },
+    {
+      "satellite": "रोहिणी आर एस - डी २",
+      "launch_date": "17 अप्रैल 1983",
+      "launch_vehicle": "SLV-3",
+      "notes": "Identical to RS-D1. Launched by the second developmental launch of SLV-3."
+    },
+    {
+      "satellite": "INSAT-1B",
+      "launch_date": "30 अगस्त 1983",
+      "launch_vehicle": "Shuttle [PAM-D]",
+      "notes": "Identical to INSAT-1A. Served for more than design life of seven years."
+    },
+    {
+      "satellite": "Stretched Rohini Satellite Series (SROSS-1)",
+      "launch_date": "24 मार्च 1987",
+      "launch_vehicle": "ASLV",
+      "notes": "Carried payload for launch vehicle performance monitoring and for gamma ray astronomy. Did not achieve orbit."
+    },
+    {
+      "satellite": "IRS-1A",
+      "launch_date": "17 मार्च 1988",
+      "launch_vehicle": "Vostok",
+      "notes": "Earth observation satellite. First operational remote sensing satellite."
+    },
+    {
+      "satellite": "Stretched Rohini Satellite Series (SROSS-2)",
+      "launch_date": "13 जुलाई 1988",
+      "launch_vehicle": "ASLV",
+      "notes": "Carried remote sensing payload of German space agency in addition to Gamma Ray astronomy payload. Did not achieve orbit."
+    },
+    {
+      "satellite": "INSAT-1C",
+      "launch_date": "21 जुलाई 1988",
+      "launch_vehicle": "Ariane-3",
+      "notes": "Same as INSAT-1A. Served for only one-and-a-half years."
+    },
+    {
+      "satellite": "INSAT-1D",
+      "launch_date": "12 जून 1990",
+      "launch_vehicle": "Delta 4925",
+      "notes": "Identical to INSAT-1A. Still in service. A third stage motor landed from its launch, landed in Australia in 2008."
+    },
+    {
+      "satellite": "IRS-1B",
+      "launch_date": "29 अगस्त 1991",
+      "launch_vehicle": "Vostok",
+      "notes": "Earth observation satellite. Improved version of IRS-1A."
+    },
+    {
+      "satellite": "INSAT-2DT",
+      "launch_date": "26 फ़रवरी 1992",
+      "launch_vehicle": "Ariane-44L H10",
+      "notes": "Launched as Arabsat 1C. Procured in orbit from Arabsat in January 1998."
+    },
+    {
+      "satellite": "Stretched Rohini Satellite Series (SROSS-C)",
+      "launch_date": "20 मई 1992",
+      "launch_vehicle": "ASLV",
+      "notes": "Carried gamma ray astronomy and aeronomy payload."
+    },
+    {
+      "satellite": "INSAT-2A",
+      "launch_date": "10 जुलाई 1992",
+      "launch_vehicle": "Ariane-44L H10",
+      "notes": "First satellite in the second-generation Indian-built INSAT-2 series. Has enhanced capability over INSAT-1 series. Still in service."
+    },
+    {
+      "satellite": "INSAT-2B",
+      "launch_date": "23 जुलाई 1993",
+      "launch_vehicle": "Ariane-44L H10+",
+      "notes": "Second satellite in INSAT-2 series. Identical to INSAT-2A. Still in service."
+    },
+    {
+      "satellite": "IRS-1E",
+      "launch_date": "20 सितंबर 1993",
+      "launch_vehicle": "PSLV- D1",
+      "notes": "Earth observation satellite. Did not achieve orbit."
+    },
+    {
+      "satellite": "Stretched Rohini Satellite Series (SROSS-C2)",
+      "launch_date": "4 मई 1994",
+      "launch_vehicle": "ASLV",
+      "notes": "Identical to SROSS-C. Still in service."
+    },
+    {
+      "satellite": "IRS-P2",
+      "launch_date": "15 अक्टूबर 1994",
+      "launch_vehicle": "PSLV- D2",
+      "notes": "Earth observation satellite. Launched by second developmental flight of PSLV.Mission accomplished after 3 years of service in 1997."
+    },
+    {
+      "satellite": "INSAT-2C",
+      "launch_date": "7 दिसम्बर 1995",
+      "launch_vehicle": "Ariane-44L H10-3",
+      "notes": "Has additional capabilities such as mobile satellite service, business communication and television outreach beyond Indian boundaries. Still in service."
+    },
+    {
+      "satellite": "IRS-1C",
+      "launch_date": "29 दिसम्बर 1995",
+      "launch_vehicle": "Molniya",
+      "notes": "Earth observation satellite. Launched from Baikonur Cosmodrome."
+    },
+    {
+      "satellite": "IRS-P3",
+      "launch_date": "21 मार्च 1996",
+      "launch_vehicle": "PSLV- D3",
+      "notes": "Earth observation satellite. Carries remote sensing payload and an X-ray astronomy payload. Launched by third developmental flight of PSLV."
+    },
+    {
+      "satellite": "INSAT-2D",
+      "launch_date": "4 जून 1997",
+      "launch_vehicle": "Ariane-44L H10-3",
+      "notes": "Same as INSAT-2C. Inoperable since 4 अक्टूबर 1997 due to power bus anomaly."
+    },
+    {
+      "satellite": "IRS-1D",
+      "launch_date": "29 सितंबर 1997",
+      "launch_vehicle": "PSLV- C1",
+      "notes": "Earth observation satellite. Same as IRS-1C."
+    },
+    {
+      "satellite": "INSAT-2E",
+      "launch_date": "3 अप्रैल 1999",
+      "launch_vehicle": "Ariane-42P H10-3",
+      "notes": "Multipurpose communication and meteorological satellite."
+    },
+    {
+      "satellite": "Oceansat-1 (IRS-P4)",
+      "launch_date": "26 मई 1999",
+      "launch_vehicle": "PSLV- C2",
+      "notes": "Earth observation satellite. Carries an Ocean Colour Monitor (OCM) and a Multifrequency Scanning Microwave Radiometer (MSMR)."
+    },
+    {
+      "satellite": "INSAT-3B",
+      "launch_date": "22 मार्च 2000",
+      "launch_vehicle": "Ariane-5G",
+      "notes": "Multipurpose communication: business communication, developmental communication, and mobile communication."
+    },
+    {
+      "satellite": "GSAT-1",
+      "launch_date": "18 अप्रैल 2001",
+      "launch_vehicle": "GSLV- D1",
+      "notes": "Experimental satellite for the first developmental flight of Geosynchronous Satellite Launch Vehicle, GSLV-D1."
+    },
+    {
+      "satellite": "Technology Experiment Satellite (TES)",
+      "launch_date": "22 अक्टूबर 2001",
+      "launch_vehicle": "PSLV- C3",
+      "notes": "Experimental satellite to test technologies such as attitude and orbit control system, high-torque reaction wheels, new reaction control system, etc."
+    },
+    {
+      "satellite": "INSAT-3C",
+      "launch_date": "24 जनवरी 2002",
+      "launch_vehicle": "Ariane-42L H10-3",
+      "notes": "Designed to augment the existing INSAT capacity for communication and broadcasting and provide continuity of the services of INSAT-2C."
+    },
+    {
+      "satellite": "Kalpana-1 (METSAT)",
+      "launch_date": "12 सितंबर 2002",
+      "launch_vehicle": "PSLV- C4",
+      "notes": "First meteorological satellite built by ISRO. Originally named METSAT. Renamed after Kalpana Chawla who perished in the Space Shuttle Columbia."
+    },
+    {
+      "satellite": "INSAT-3A",
+      "launch_date": "10 अप्रैल 2003",
+      "launch_vehicle": "Ariane-5G",
+      "notes": "Multipurpose satellite for communication, broadcasting, and meteorological services along with INSAT-2E and Kalpana-1."
+    },
+    {
+      "satellite": "GSAT-2",
+      "launch_date": "8 मई 2003",
+      "launch_vehicle": "GSLV- D2",
+      "notes": "Experimental satellite for the second developmental test flight of Geosynchronous Satellite Launch Vehicle (GSLV)"
+    },
+    {
+      "satellite": "INSAT-3E",
+      "launch_date": "28 सितंबर 2003",
+      "launch_vehicle": "Ariane-5G",
+      "notes": "Communication satellite to augment the existing INSAT System."
+    },
+    {
+      "satellite": "RESOURCESAT-1 (IRS-P6)",
+      "launch_date": "17 अक्टूबर 2003",
+      "launch_vehicle": "PSLV- C5",
+      "notes": "Earth observation/remote sensing satellite. Intended to supplement and replace IRS-1C and IRS-1D."
+    },
+    {
+      "satellite": "EDUSAT",
+      "launch_date": "20 अक्टूबर 2004",
+      "launch_vehicle": "GSLV- F01",
+      "notes": "Also designated GSAT-3. India’s first exclusive educational satellite."
+    },
+    {
+      "satellite": "HAMSAT",
+      "launch_date": "5 मई 2005",
+      "launch_vehicle": "PSLV- C6",
+      "notes": "Microsatellite (42.5 kilograms) for providing satellite-based amateur radio services to the national as well as the international community."
+    },
+    {
+      "satellite": "CARTOSAT-1",
+      "launch_date": "5 मई 2005",
+      "launch_vehicle": "PSLV- C6",
+      "notes": "Earth observation satellite. Provides stereographic in-orbit images with a 2.5-meter resolution."
+    },
+    {
+      "satellite": "INSAT-4A",
+      "launch_date": "22 दिसम्बर 2005",
+      "launch_vehicle": "Ariane-5GS",
+      "notes": "Advanced satellite for direct-to-home television broadcasting services."
+    },
+    {
+      "satellite": "INSAT-4C",
+      "launch_date": "10 जुलाई 2006",
+      "launch_vehicle": "GSLV- F02",
+      "notes": "Geosynchronous communications satellite. Did not achieve orbit."
+    },
+    {
+      "satellite": "CARTOSAT-2",
+      "launch_date": "10 जनवरी 2007",
+      "launch_vehicle": "PSLV- C7",
+      "notes": "Advanced remote sensing satellite carrying a panchromatic camera capable of providing scene-specific spot images."
+    },
+    {
+      "satellite": "Space Capsule Recovery Experiment (SRE-1)",
+      "launch_date": "10 जनवरी 2007",
+      "launch_vehicle": "PSLV- C7",
+      "notes": "Experimental satellite intended to demonstrate the technology of an orbiting platform for performing experiments in microgravity conditions. Launched as a co-passenger with CARTOSAT-2. SRE-1 was de-orbited and recovered successfully after 12 days over Bay of Bengal."
+    },
+    {
+      "satellite": "INSAT-4B",
+      "launch_date": "12 मार्च 2007",
+      "launch_vehicle": "Ariane-5ECA",
+      "notes": "Identical to INSAT-4A. Further augments the INSAT capacity for direct-to-home (DTH) television services and other communications. On the night of 7 जुलाई INSAT-4B experienced a power supply glitch which led to switching 'off' of 50 per cent of the transponder capacity (6 Ku and 6 C-Band transponders)."
+    },
+    {
+      "satellite": "INSAT-4CR",
+      "launch_date": "2 सितंबर 2007",
+      "launch_vehicle": "GSLV- F04",
+      "notes": "Identical to INSAT-4C. It carried 12 high-power Ku-band transponders designed to provide direct-to-home (DTH) television services, Digital Satellite News Gathering etc."
+    },
+    {
+      "satellite": "CARTOSAT-2A",
+      "launch_date": "28 अप्रैल 2008",
+      "launch_vehicle": "PSLV- C9",
+      "notes": "Earth observation/remote sensing satellite. Identical to CARTOSAT-2."
+    },
+    {
+      "satellite": "IMS-1 (Third World Satellite – TWsat)",
+      "launch_date": "28 अप्रैल 2008",
+      "launch_vehicle": "PSLV- C9",
+      "notes": "Low-cost microsatellite imaging mission. Launched as co-passenger with CARTOSAT-2A."
+    },
+    {
+      "satellite": "Chandrayaan-1",
+      "launch_date": "22 अक्टूबर 2008",
+      "launch_vehicle": "PSLV- C11",
+      "notes": "Unmanned lunar probe. Carries 11 scientific instruments built in India, USA, UK, Germany, Sweden and Bulgaria."
+    },
+    {
+      "satellite": "RISAT-2",
+      "launch_date": "20 अप्रैल 2009",
+      "launch_vehicle": "PSLV- C12",
+      "notes": "Radar imaging satellite used to monitor India's borders and as part of anti-infiltration and anti-terrorist operations. Launched as a co-passenger with ANUSAT."
+    },
+    {
+      "satellite": "ANUSAT",
+      "launch_date": "20 अप्रैल 2009",
+      "launch_vehicle": "PSLV- C12",
+      "notes": "Research microsatellite designed at Anna University. Carries an amateur radio and technology demonstration experiments."
+    },
+    {
+      "satellite": "Oceansat-2 (IRS-P4)",
+      "launch_date": "23 सितंबर 2009",
+      "launch_vehicle": "PSLV- C14",
+      "notes": "Gathers data for oceanographic, coastal and atmospheric applications. Continues mission of Oceansat-1."
+    },
+    {
+      "satellite": "GSAT-4",
+      "launch_date": "15 अप्रैल 2010",
+      "launch_vehicle": "GSLV- D3",
+      "notes": "Communications satellite technology demonstrator. Failed to reach orbit due to GSLV-D3 failure."
+    },
+    {
+      "satellite": "CARTOSAT-2B",
+      "launch_date": "12 जुलाई 2010",
+      "launch_vehicle": "PSLV- C15",
+      "notes": "Earth observation/remote sensing satellite. Identical to CARTOSAT-2A."
+    },
+    {
+      "satellite": "StudSat",
+      "launch_date": "12 जुलाई 2010",
+      "launch_vehicle": "PSLV- C15",
+      "notes": "First Indian pico-satellite (weighing less than 1 kg). Developed by a team from seven engineering colleges from Karnataka and Andhra Pradesh."
+    },
+    {
+      "satellite": "GSAT-5P / INSAT-4D",
+      "launch_date": "25 दिसम्बर 2010",
+      "launch_vehicle": "GSLV- F06",
+      "notes": "C-band communication satellite, failed to reach orbit due to GSLV-F06 failure."
+    },
+    {
+      "satellite": "RESOURCESAT-2",
+      "launch_date": "20 अप्रैल 2011",
+      "launch_vehicle": "PSLV- C16",
+      "notes": "RESOURCESAT-2, ISRO's eighteenth remote-sensing satellite, followed RESOURCESAT-1. PSLV-C16 placed three satellites with a total payload mass of 1404 kg - RESOURCESAT-2 weighing 1206 kg, the Indo-Russian YOUTHSAT weighing 92 kg and Singapore's X-SAT weighing 106 kg – into an 822 km polar Sun Synchronous Orbit (SSO)."
+    },
+    {
+      "satellite": "Youthsat",
+      "launch_date": "20 अप्रैल 2011",
+      "launch_vehicle": "PSLV- C16",
+      "notes": "Indo-Russian stellar and atmospheric satellite with the participation of university students. It weighed 92 kg"
+    },
+    {
+      "satellite": "GSAT-8 / INSAT-4G",
+      "launch_date": "21 मई 2011",
+      "launch_vehicle": "Ariane-5 VA-202",
+      "notes": "Communications satellite carries 24 Ku-band transponders and 2 channel GAGAN payload operating in L1 and L5 band."
+    },
+    {
+      "satellite": "GSAT-12",
+      "launch_date": "15 जुलाई 2011",
+      "launch_vehicle": "PSLV- C17",
+      "notes": "GSAT-12 communication satellite built by ISRO, weighs about 1410 kg at lift-off. GSAT-12 is configured to carry 12 Extended C-band transponders to meet the country's growing demand for transponders in a short turn-around-time.The 12 Extended C-band transponders of GSAT-12 will augment the capacity in the INSAT system for various communication services like Tele-education, Telemedicine and for Village Resource Centres (VRC).Mission life About 8 Years."
+    },
+    {
+      "satellite": "Megha-Tropiques",
+      "launch_date": "12 अक्टूबर 2011",
+      "launch_vehicle": "PSLV- C18",
+      "notes": "Megha-Tropiques weighs about 1000 kg Lift-off Mass, developed jointly by ISRO and the French Centre National d'Études Spatiales (CNES). PSLV-C18 is configured to carry four satellites in which, one satellite, developed by India and France, will track the weather, two were developed by educational institutions, and the fourth is from Luxembourg."
+    },
+    {
+      "satellite": "Jugnu",
+      "launch_date": "12 अक्टूबर 2011",
+      "launch_vehicle": "PSLV- C18",
+      "notes": "Nano-satellite weighing 3 kg developed by IIT Kanpur"
+    },
+    {
+      "satellite": "RISAT-1",
+      "launch_date": "26 अप्रैल 2012",
+      "launch_vehicle": "PSLV- C19",
+      "notes": "RISAT-1, first indigenous all-weather Radar Imaging Satellite (RISAT-1), whose images will facilitate agriculture and disaster management weighs about 1858 kg."
+    },
+    {
+      "satellite": "SRMSAT",
+      "launch_date": "26 अप्रैल 2012",
+      "launch_vehicle": "PSLV- C19",
+      "notes": "Nano-satellite weighing 10.9 kg developed by SRM University."
+    },
+    {
+      "satellite": "GSAT-10",
+      "launch_date": "29 सितंबर 2012",
+      "launch_vehicle": "Ariane-5 VA-209",
+      "notes": "GSAT-10, भारत’s advanced communication satellite, is a high power satellite being inducted into the INSAT system. Weighing 3400 kg at lift-off."
+    },
+    {
+      "satellite": "SARAL",
+      "launch_date": "25 फ़रवरी 2013",
+      "launch_vehicle": "PSLV- C20",
+      "notes": "SARAL, The S atellite with AR GOS and AL TIKA (SARAL) is a joint Indo-French satellite mission for oceanographic studies."
+    },
+    {
+      "satellite": "IRNSS-1A",
+      "launch_date": "1 जुलाई 2013",
+      "launch_vehicle": "PSLV- C22",
+      "notes": "IRNSS-1A is the first satellite in the Indian Regional Navigation Satellite System (IRNSS). It is one of the seven satellites constituting the IRNSS space segment."
+    },
+    {
+      "satellite": "INSAT-3D",
+      "launch_date": "26 जुलाई 2013",
+      "launch_vehicle": "Ariane-5",
+      "notes": "INSAT-3D is the meteorological Satellite with advanced weather monitoring payloads."
+    },
+    {
+      "satellite": "GSAT-7",
+      "launch_date": "30 अगस्त 2013",
+      "launch_vehicle": "Ariane-5",
+      "notes": "GSAT-7 is the advanced multi-band communication satellite dedicated for military use."
+    }
+  ],
+  "meta": {
+    "title": "भारतीय उपग्रहों की सूची (1975–2013) - Free Download",
+    "description": "आर्यभट्ट (1975) से लेकर 2013 तक प्रक्षेपित भारतीय उपग्रहों की सूची — प्रक्षेपण तिथि, प्रक्षेपण यान और संक्षिप्त टिप्पणी सहित (हिन्दी विकिपीडिया)। Contains 71 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारतीय उपग्रहों की सूची (1975–2013) | ListBase",
+    "seo_description": "Download भारतीय उपग्रहों की सूची (1975–2013) — 71 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 71 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारतीय_उपग्रहों_की_सूची"
+    ]
+  }
+}

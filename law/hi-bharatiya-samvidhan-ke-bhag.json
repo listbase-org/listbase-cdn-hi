@@ -1,0 +1,166 @@
+{
+  "id": "hi-bharatiya-samvidhan-ke-bhag",
+  "name": "भारतीय संविधान के भाग और अनुच्छेद",
+  "title": "भारतीय संविधान के भाग और अनुच्छेद",
+  "description": "भारत के संविधान के सभी भाग (भाग 1 से 22), उनके विषय और प्रत्येक भाग में आने वाले अनुच्छेदों की सीमा, हिन्दी विकिपीडिया से।",
+  "category": "law",
+  "source": "https://hi.wikipedia.org/wiki/भारत_का_संविधान",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_का_संविधान",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "part",
+      "label": "Part",
+      "type": "string"
+    },
+    {
+      "key": "subject",
+      "label": "Subject",
+      "type": "string"
+    },
+    {
+      "key": "articles",
+      "label": "Articles",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "part": "भाग 1",
+      "subject": "संघ और उसके क्षेत्र",
+      "articles": "1–4"
+    },
+    {
+      "part": "भाग 2",
+      "subject": "नागरिकता",
+      "articles": "5–11"
+    },
+    {
+      "part": "भाग 3",
+      "subject": "मूलभूत अधिकार",
+      "articles": "12–35"
+    },
+    {
+      "part": "भाग 4",
+      "subject": "राज्य के नीति निदेशक तत्त्व",
+      "articles": "36–51"
+    },
+    {
+      "part": "भाग 4A",
+      "subject": "मूल कर्तव्य",
+      "articles": "51A"
+    },
+    {
+      "part": "भाग 5",
+      "subject": "संघ",
+      "articles": "52–151"
+    },
+    {
+      "part": "भाग 6",
+      "subject": "राज्य",
+      "articles": "152–237"
+    },
+    {
+      "part": "भाग 7",
+      "subject": "संविधान (सातवाँ संशोधन) अधिनियम, 1956 द्वारा निरसित",
+      "articles": "238"
+    },
+    {
+      "part": "भाग 8",
+      "subject": "संघ राज्य क्षेत्र",
+      "articles": "239–242"
+    },
+    {
+      "part": "भाग 9",
+      "subject": "पंचायत",
+      "articles": "243–243O"
+    },
+    {
+      "part": "भाग 9A",
+      "subject": "नगरपालिकाएँ",
+      "articles": "243P–243ZG"
+    },
+    {
+      "part": "भाग 10",
+      "subject": "अनुसूचित और जनजाति क्षेत्र",
+      "articles": "244–244A"
+    },
+    {
+      "part": "भाग 11",
+      "subject": "संघ और राज्यों के बीच सम्बन्ध",
+      "articles": "245–263"
+    },
+    {
+      "part": "भाग 12",
+      "subject": "वित्त, सम्पत्ति, संविदाएँ और वाद",
+      "articles": "264–300A"
+    },
+    {
+      "part": "भाग 13",
+      "subject": "भारत के राज्य क्षेत्र के भीतर व्यापार, वाणिज्य और समागम",
+      "articles": "301–307"
+    },
+    {
+      "part": "भाग 14",
+      "subject": "संघ और राज्यों के अधीन सेवाएँ",
+      "articles": "308–323"
+    },
+    {
+      "part": "भाग 14A",
+      "subject": "अधिकरण",
+      "articles": "323A–323B"
+    },
+    {
+      "part": "भाग 15",
+      "subject": "निर्वाचन",
+      "articles": "324–329A"
+    },
+    {
+      "part": "भाग 16",
+      "subject": "कुछ वर्गों के लिए विशेष उपबन्ध सम्बन्ध",
+      "articles": "330–342"
+    },
+    {
+      "part": "भाग 17",
+      "subject": "राजभाषा",
+      "articles": "343–351"
+    },
+    {
+      "part": "भाग 18",
+      "subject": "आपात उपबन्ध",
+      "articles": "352–360"
+    },
+    {
+      "part": "भाग 19",
+      "subject": "प्रकीर्ण",
+      "articles": "361–367"
+    },
+    {
+      "part": "भाग 20",
+      "subject": "संविधान के संशोधन",
+      "articles": "368"
+    },
+    {
+      "part": "भाग 21",
+      "subject": "अस्थाई संक्रमणकालीन और विशेष उपबन्ध",
+      "articles": "369–392"
+    },
+    {
+      "part": "भाग 22",
+      "subject": "संक्षिप्त नाम, प्रारम्भ, हिन्दी में प्राधिकृत पाठ और निरसन",
+      "articles": "393–395"
+    }
+  ],
+  "meta": {
+    "title": "भारतीय संविधान के भाग और अनुच्छेद - Free Download",
+    "description": "भारत के संविधान के सभी भाग (भाग 1 से 22), उनके विषय और प्रत्येक भाग में आने वाले अनुच्छेदों की सीमा, हिन्दी विकिपीडिया से। Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारतीय संविधान के भाग और अनुच्छेद | ListBase",
+    "seo_description": "Download भारतीय संविधान के भाग और अनुच्छेद — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_का_संविधान"
+    ]
+  }
+}

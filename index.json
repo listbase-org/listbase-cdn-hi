@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-05T02:16:42.564Z",
-  "total_datasets": 549,
-  "total_records": 2019035,
+  "generated": "2026-12-06T02:26:51.738Z",
+  "total_datasets": 550,
+  "total_records": 2019098,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 39
+      "dataset_count": 40
     },
     {
       "id": "reference",
@@ -8603,6 +8603,33 @@
         "xlsx": {
           "name": "hi-assam-vidhan-sabha-elections_HI.xlsx",
           "size": 578139
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ke-manyata-prapt-rajnitik-dal",
+      "name": "भारत के मान्यता प्राप्त राजनीतिक दल (राष्ट्रीय और राज्य स्तरीय)",
+      "category": "politics",
+      "record_count": 63,
+      "columns": [
+        "party",
+        "recognition",
+        "founded",
+        "founders",
+        "states",
+        "headquarters"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_के_राजनीतिक_दलों_की_सूची",
+      "updated": "2026-12",
+      "size": 30570,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ke-manyata-prapt-rajnitik-dal_HI.csv",
+          "size": 19412
+        },
+        "xlsx": {
+          "name": "hi-bharat-ke-manyata-prapt-rajnitik-dal_HI.xlsx",
+          "size": 12523
         }
       }
     },

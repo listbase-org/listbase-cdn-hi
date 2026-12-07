@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-07T02:24:56.036Z",
-  "total_datasets": 552,
-  "total_records": 2019148,
+  "generated": "2026-12-07T02:25:08.493Z",
+  "total_datasets": 553,
+  "total_records": 2019161,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -7462,6 +7462,34 @@
         "xlsx": {
           "name": "hi-aitihasik-rajvansh_HI.xlsx",
           "size": 26092
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ke-sabse-bade-samrajya",
+      "name": "भारत के इतिहास के सबसे बड़े साम्राज्य (अधिकतम क्षेत्रफल अनुसार)",
+      "category": "history",
+      "record_count": 13,
+      "columns": [
+        "empire",
+        "max_area_sq_km",
+        "pct_of_present_india_area",
+        "year_of_max_extent",
+        "ruler_at_max_extent",
+        "capital_at_max_extent",
+        "estimate_source"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_में_सबसे_बड़े_साम्राज्यों_की_सूची",
+      "updated": "2026-12",
+      "size": 8898,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ke-sabse-bade-samrajya_HI.csv",
+          "size": 2575
+        },
+        "xlsx": {
+          "name": "hi-bharat-ke-sabse-bade-samrajya_HI.xlsx",
+          "size": 7982
         }
       }
     },

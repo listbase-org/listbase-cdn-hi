@@ -1,0 +1,178 @@
+{
+  "id": "hi-bharat-ke-sabse-bade-samrajya",
+  "name": "भारत के इतिहास के सबसे बड़े साम्राज्य (अधिकतम क्षेत्रफल अनुसार)",
+  "title": "भारत के इतिहास के सबसे बड़े साम्राज्य (अधिकतम क्षेत्रफल अनुसार)",
+  "description": "भारतीय उपमहाद्वीप के सबसे बड़े ऐतिहासिक साम्राज्यों और राजवंशों की सूची — अधिकतम क्षेत्रफल (वर्ग किमी), वर्तमान भारत की तुलना में प्रतिशत, अधिकतम विस्तार का वर्ष, तत्कालीन शासक और राजधानी सहित, हिन्दी विकिपीडिया के अनुसार।",
+  "category": "history",
+  "source": "https://hi.wikipedia.org/wiki/भारत_में_सबसे_बड़े_साम्राज्यों_की_सूची",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_में_सबसे_बड़े_साम्राज्यों_की_सूची",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "empire",
+      "label": "Empire",
+      "type": "string"
+    },
+    {
+      "key": "max_area_sq_km",
+      "label": "Max Area Sq Km",
+      "type": "number"
+    },
+    {
+      "key": "pct_of_present_india_area",
+      "label": "Pct Of Present India Area",
+      "type": "string"
+    },
+    {
+      "key": "year_of_max_extent",
+      "label": "Year Of Max Extent",
+      "type": "string"
+    },
+    {
+      "key": "ruler_at_max_extent",
+      "label": "Ruler At Max Extent",
+      "type": "string"
+    },
+    {
+      "key": "capital_at_max_extent",
+      "label": "Capital At Max Extent",
+      "type": "string"
+    },
+    {
+      "key": "estimate_source",
+      "label": "Estimate Source",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "empire": "मौर्य साम्राज्य",
+      "max_area_sq_km": 5000000,
+      "pct_of_present_india_area": "152%",
+      "year_of_max_extent": "250 ई.पू.",
+      "ruler_at_max_extent": "सम्राट अशोक (चक्रवर्ती, सम्राट)",
+      "capital_at_max_extent": "पाटलिपुत्र",
+      "estimate_source": "Peter Turchin et al."
+    },
+    {
+      "empire": "मुगल साम्राज्य",
+      "max_area_sq_km": 4000000,
+      "pct_of_present_india_area": "122%",
+      "year_of_max_extent": "1690",
+      "ruler_at_max_extent": "औरंगजेब (सम्राट)",
+      "capital_at_max_extent": "शहाजहानबाद (दिल्ली)",
+      "estimate_source": "Peter Turchin et al."
+    },
+    {
+      "empire": "गुप्त राजवंश",
+      "max_area_sq_km": 3500000,
+      "pct_of_present_india_area": "106%",
+      "year_of_max_extent": "400",
+      "ruler_at_max_extent": "चन्द्रगुप्त विक्रमादित्य (सम्राट)",
+      "capital_at_max_extent": "पाटलिपुत्र",
+      "estimate_source": "Peter Turchin et al."
+    },
+    {
+      "empire": "दिल्ली सल्तनत (तुगलक)",
+      "max_area_sq_km": 3200000,
+      "pct_of_present_india_area": "97%",
+      "year_of_max_extent": "1312",
+      "ruler_at_max_extent": "मुहम्मद बिन तुगलक (सुल्तान)",
+      "capital_at_max_extent": "दिल्ली",
+      "estimate_source": "Peter Turchin et al."
+    },
+    {
+      "empire": "मराठा साम्राज्य",
+      "max_area_sq_km": 2500000,
+      "pct_of_present_india_area": "76%",
+      "year_of_max_extent": "1760",
+      "ruler_at_max_extent": "छत्रपती शाहू महाराज (सम्राट) बाळाजी बाजीराव (पेशवा)",
+      "capital_at_max_extent": "रायगड",
+      "estimate_source": "Peter Turchin et al."
+    },
+    {
+      "empire": "कुषाण राजवंश",
+      "max_area_sq_km": 2000000,
+      "pct_of_present_india_area": "61%",
+      "year_of_max_extent": "200",
+      "ruler_at_max_extent": "कनिष्क (सम्राट)",
+      "capital_at_max_extent": "कापीसी पुरुषापुर तक्षशिला मथुरा",
+      "estimate_source": "Peter Turchin et al."
+    },
+    {
+      "empire": "गुर्जर-प्रतिहार राजवंश",
+      "max_area_sq_km": 1800000,
+      "pct_of_present_india_area": "55%",
+      "year_of_max_extent": "860",
+      "ruler_at_max_extent": "भोज 1 (महाराजा)",
+      "capital_at_max_extent": "कन्नौज",
+      "estimate_source": ""
+    },
+    {
+      "empire": "राष्ट्रकूट राजवंश",
+      "max_area_sq_km": 1700000,
+      "pct_of_present_india_area": "52%",
+      "year_of_max_extent": "805",
+      "ruler_at_max_extent": "गोविन्द ३ (सम्राट)",
+      "capital_at_max_extent": "मान्यखेट",
+      "estimate_source": ""
+    },
+    {
+      "empire": "नंद साम्राज्य",
+      "max_area_sq_km": 1500000,
+      "pct_of_present_india_area": "46%",
+      "year_of_max_extent": "350 ई.पू.",
+      "ruler_at_max_extent": "धनानंद (सम्राट)",
+      "capital_at_max_extent": "पाटलिपुत्र",
+      "estimate_source": ""
+    },
+    {
+      "empire": "इंडो-सिथीएंस साम्राज्य",
+      "max_area_sq_km": 1500000,
+      "pct_of_present_india_area": "46%",
+      "year_of_max_extent": "100 ई.पू.",
+      "ruler_at_max_extent": "माउस (राजा)",
+      "capital_at_max_extent": "सिगल तक्षशिला मथुरा",
+      "estimate_source": ""
+    },
+    {
+      "empire": "शुंग राजवंश",
+      "max_area_sq_km": 1200000,
+      "pct_of_present_india_area": "37%",
+      "year_of_max_extent": "150 ई.पू.",
+      "ruler_at_max_extent": "पुष्यमित्र शुंग (सम्राट)",
+      "capital_at_max_extent": "पाटलिपुत्र",
+      "estimate_source": ""
+    },
+    {
+      "empire": "चालुक्य राजवंश",
+      "max_area_sq_km": 1100000,
+      "pct_of_present_india_area": "33%",
+      "year_of_max_extent": "636",
+      "ruler_at_max_extent": "पुलकैशिन द्वितीय (महाराजा)",
+      "capital_at_max_extent": "बदामी, कर्नाटक",
+      "estimate_source": ""
+    },
+    {
+      "empire": "हर्ष साम्राज्य",
+      "max_area_sq_km": 1000000,
+      "pct_of_present_india_area": "30%",
+      "year_of_max_extent": "648",
+      "ruler_at_max_extent": "हर्षवर्धन (सम्राट)",
+      "capital_at_max_extent": "कन्नौज",
+      "estimate_source": "Peter Turchin et al."
+    }
+  ],
+  "meta": {
+    "title": "भारत के इतिहास के सबसे बड़े साम्राज्य (अधिकतम क्षेत्रफल अनुसार) - Free Download",
+    "description": "भारतीय उपमहाद्वीप के सबसे बड़े ऐतिहासिक साम्राज्यों और राजवंशों की सूची — अधिकतम क्षेत्रफल (वर्ग किमी), वर्तमान भारत की तुलना में प्रतिशत, अधिकतम विस्तार का वर्ष, तत्कालीन शासक और राजधानी सहित, हिन्दी विकिपीडिया के अनुसार। Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत के इतिहास के सबसे बड़े साम्राज्य (अधिकतम क्षेत्रफल अनुसार) | ListBase",
+    "seo_description": "Download भारत के इतिहास के सबसे बड़े साम्राज्य (अधिकतम क्षेत्रफल अनुसार) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_में_सबसे_बड़े_साम्राज्यों_की_सूची"
+    ]
+  }
+}

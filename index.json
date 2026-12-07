@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-06T02:27:03.125Z",
-  "total_datasets": 551,
-  "total_records": 2019123,
+  "generated": "2026-12-07T02:24:56.036Z",
+  "total_datasets": 552,
+  "total_records": 2019148,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -630,6 +630,33 @@
         "xlsx": {
           "name": "hi-upanishad-suchi_HI.xlsx",
           "size": 10043
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ke-mukt-vyapar-samjhaute",
+      "name": "भारत के मुक्त व्यापार समझौते (FTA, CEPA, CECA, PTA)",
+      "category": "economy",
+      "record_count": 25,
+      "columns": [
+        "partner",
+        "agreement",
+        "type",
+        "signed",
+        "in_force",
+        "scope"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_के_मुक्त_व्यापार_समझौते",
+      "updated": "2026-12",
+      "size": 11678,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ke-mukt-vyapar-samjhaute_HI.csv",
+          "size": 5621
+        },
+        "xlsx": {
+          "name": "hi-bharat-ke-mukt-vyapar-samjhaute_HI.xlsx",
+          "size": 8609
         }
       }
     },

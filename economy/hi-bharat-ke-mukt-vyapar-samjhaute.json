@@ -1,0 +1,256 @@
+{
+  "id": "hi-bharat-ke-mukt-vyapar-samjhaute",
+  "name": "भारत के मुक्त व्यापार समझौते (FTA, CEPA, CECA, PTA)",
+  "title": "भारत के मुक्त व्यापार समझौते (FTA, CEPA, CECA, PTA)",
+  "description": "भारत के द्विपक्षीय और बहुपक्षीय मुक्त व्यापार, व्यापक आर्थिक साझेदारी/सहयोग और वरीयतापूर्ण व्यापार समझौतों की सूची — साझेदार देश या समूह, समझौते का नाम, प्रकार, हस्ताक्षर और प्रभावी होने की तिथि सहित, हिन्दी विकिपीडिया के अनुसार।",
+  "category": "economy",
+  "source": "https://hi.wikipedia.org/wiki/भारत_के_मुक्त_व्यापार_समझौते",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_के_मुक्त_व्यापार_समझौते",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "partner",
+      "label": "Partner",
+      "type": "string"
+    },
+    {
+      "key": "agreement",
+      "label": "Agreement",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "signed",
+      "label": "Signed",
+      "type": "string"
+    },
+    {
+      "key": "in_force",
+      "label": "In Force",
+      "type": "string"
+    },
+    {
+      "key": "scope",
+      "label": "Scope",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "partner": "Afghanistan",
+      "agreement": "अफ़गानिस्तान–भारत वरीयतापूर्ण व्यापार समझौता",
+      "type": "PTA",
+      "signed": "6 मार्च 2003",
+      "in_force": "13 मई 2003",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Australia",
+      "agreement": "ऑस्ट्रेलिया–भारत व्यापक आर्थिक सहयोग समझौता",
+      "type": "CECA",
+      "signed": "2 अप्रैल 2022",
+      "in_force": "29 दिसंबर 2022",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Chile",
+      "agreement": "चिली–भारत वरीयतापूर्ण व्यापार समझौता",
+      "type": "PTA",
+      "signed": "8 मार्च 2006",
+      "in_force": "11 सितंबर 2007",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Japan",
+      "agreement": "भारत–जापान व्यापक आर्थिक साझेदारी समझौता",
+      "type": "CEPA",
+      "signed": "16 फ़रवरी 2011",
+      "in_force": "1 अगस्त 2011",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Malaysia",
+      "agreement": "भारत–मलेशिया व्यापक आर्थिक सहयोग समझौता",
+      "type": "CECA",
+      "signed": "8 फ़रवरी 2011",
+      "in_force": "1 जुलाई 2011",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Mauritius",
+      "agreement": "भारत–मॉरीशस व्यापक आर्थिक सहयोग एवं साझेदारी समझौता",
+      "type": "CECPA",
+      "signed": "22 फ़रवरी 2021",
+      "in_force": "1 अप्रैल 2021",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "New Zealand",
+      "agreement": "भारत–न्यूज़ीलैंड मुक्त व्यापार समझौता",
+      "type": "FTA",
+      "signed": "27 अप्रैल 2026",
+      "in_force": "",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Oman",
+      "agreement": "भारत–ओमान व्यापक आर्थिक साझेदारी समझौता",
+      "type": "CEPA",
+      "signed": "18 दिसंबर 2025",
+      "in_force": "1 जून 2026",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Singapore",
+      "agreement": "भारत–सिंगापुर व्यापक आर्थिक सहयोग समझौता",
+      "type": "CECA",
+      "signed": "29 जून 2005",
+      "in_force": "1 अगस्त 2005",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "South Korea",
+      "agreement": "भारत–दक्षिण कोरिया व्यापक आर्थिक साझेदारी समझौता",
+      "type": "CEPA",
+      "signed": "7 अगस्त 2009",
+      "in_force": "1 जनवरी 2010",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Sri Lanka",
+      "agreement": "भारत–श्रीलंका मुक्त व्यापार समझौता",
+      "type": "FTA",
+      "signed": "28 दिसंबर 1998",
+      "in_force": "1 मार्च 2000",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Thailand",
+      "agreement": "भारत–थाईलैंड मुक्त व्यापार समझौता",
+      "type": "FTA",
+      "signed": "9 अक्टूबर 2003",
+      "in_force": "1 सितंबर 2006",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "United Arab Emirates",
+      "agreement": "भारत–संयुक्त अरब अमीरात व्यापक आर्थिक साझेदारी समझौता",
+      "type": "CEPA",
+      "signed": "18 फ़रवरी 2022",
+      "in_force": "1 मई 2022",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "United Kingdom",
+      "agreement": "भारत–यूनाइटेड किंगडम व्यापक आर्थिक एवं व्यापार समझौता",
+      "type": "CETA",
+      "signed": "24 जुलाई 2025",
+      "in_force": "",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "United States",
+      "agreement": "भारत–संयुक्त राज्य अमेरिका द्विपक्षीय व्यापार समझौता",
+      "type": "BTA",
+      "signed": "निर्धारित किया जाना शेष",
+      "in_force": "",
+      "scope": "द्विपक्षीय"
+    },
+    {
+      "partner": "Bangladesh China Laos Mongolia South Korea Sri Lanka",
+      "agreement": "एशिया-प्रशांत व्यापार समझौता",
+      "type": "PTA",
+      "signed": "1975 (संशोधित: नवंबर 2005)",
+      "in_force": "17 जुलाई 1976 (संशोधित: 1 सितंबर 2006)",
+      "scope": "बहुपक्षीय"
+    },
+    {
+      "partner": "ASEAN",
+      "agreement": "आसियान–भारत वस्तु व्यापार समझौता",
+      "type": "CECA",
+      "signed": "13 अगस्त 2009",
+      "in_force": "1 जनवरी 2010",
+      "scope": "बहुपक्षीय"
+    },
+    {
+      "partner": "ASEAN",
+      "agreement": "आसियान–भारत सेवा व्यापार समझौता",
+      "type": "CECA",
+      "signed": "नवंबर 2014",
+      "in_force": "1 जुलाई 2015",
+      "scope": "बहुपक्षीय"
+    },
+    {
+      "partner": "ASEAN",
+      "agreement": "आसियान–भारत निवेश समझौता",
+      "type": "CECA",
+      "signed": "नवंबर 2014",
+      "in_force": "1 जुलाई 2015",
+      "scope": "बहुपक्षीय"
+    },
+    {
+      "partner": "41 देश",
+      "agreement": "विकासशील देशों के बीच वैश्विक व्यापार वरीयता प्रणाली",
+      "type": "PTA",
+      "signed": "13 अप्रैल 1988",
+      "in_force": "19 अप्रैल 1989",
+      "scope": "बहुपक्षीय"
+    },
+    {
+      "partner": "Mercosur",
+      "agreement": "भारत–मर्कोसुर वरीयतापूर्ण व्यापार समझौता",
+      "type": "PTA",
+      "signed": "25 जनवरी 2004",
+      "in_force": "1 जून 2009",
+      "scope": "बहुपक्षीय"
+    },
+    {
+      "partner": "सार्क",
+      "agreement": "दक्षिण एशियाई मुक्त व्यापार क्षेत्र",
+      "type": "FTA",
+      "signed": "6 जनवरी 2004",
+      "in_force": "1 जनवरी 2006",
+      "scope": "बहुपक्षीय"
+    },
+    {
+      "partner": "यूरोपीय मुक्त व्यापार संघ",
+      "agreement": "भारत–EFTA व्यापार एवं आर्थिक साझेदारी समझौता",
+      "type": "TEPA",
+      "signed": "10 मार्च 2024",
+      "in_force": "1 अक्टूबर 2025",
+      "scope": "बहुपक्षीय"
+    },
+    {
+      "partner": "European Union",
+      "agreement": "भारत–यूरोपीय संघ मुक्त व्यापार समझौता",
+      "type": "FTA",
+      "signed": "27 जनवरी 2026",
+      "in_force": "",
+      "scope": "बहुपक्षीय"
+    },
+    {
+      "partner": "GCC",
+      "agreement": "भारत–खाड़ी सहयोग परिषद मुक्त व्यापार समझौता",
+      "type": "FTA",
+      "signed": "2026 (प्रस्तावित)",
+      "in_force": "",
+      "scope": "बहुपक्षीय"
+    }
+  ],
+  "meta": {
+    "title": "भारत के मुक्त व्यापार समझौते (FTA, CEPA, CECA, PTA) - Free Download",
+    "description": "भारत के द्विपक्षीय और बहुपक्षीय मुक्त व्यापार, व्यापक आर्थिक साझेदारी/सहयोग और वरीयतापूर्ण व्यापार समझौतों की सूची — साझेदार देश या समूह, समझौते का नाम, प्रकार, हस्ताक्षर और प्रभावी होने की तिथि सहित, हिन्दी विकिपीडिया के अनुसार। Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत के मुक्त व्यापार समझौते (FTA, CEPA, CECA, PTA) | ListBase",
+    "seo_description": "Download भारत के मुक्त व्यापार समझौते (FTA, CEPA, CECA, PTA) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_के_मुक्त_व्यापार_समझौते"
+    ]
+  }
+}

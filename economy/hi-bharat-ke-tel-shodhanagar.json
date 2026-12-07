@@ -1,0 +1,256 @@
+{
+  "id": "hi-bharat-ke-tel-shodhanagar",
+  "name": "भारत के तेल शोधनागार (रिफाइनरियाँ) और उनकी क्षमता",
+  "title": "भारत के तेल शोधनागार (रिफाइनरियाँ) और उनकी क्षमता",
+  "description": "भारत के कार्यरत और योजनाबद्ध तेल शोधनागारों (रिफाइनरियों) की सूची — तेल कम्पनी, राज्य, स्थान और शोधन क्षमता (मिलियन मीट्रिक टन प्रति वर्ष) सहित, हिन्दी विकिपीडिया के अनुसार।",
+  "category": "economy",
+  "source": "https://hi.wikipedia.org/wiki/भारत_के_तेल_शोधनागारों_की_सूची",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_के_तेल_शोधनागारों_की_सूची",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "refinery",
+      "label": "Refinery",
+      "type": "string"
+    },
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "capacity_mmtpa",
+      "label": "Capacity Mmtpa",
+      "type": "number"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "refinery": "बरौनी तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड",
+      "state": "बिहार",
+      "location": "बेगूसराय",
+      "capacity_mmtpa": "",
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "गुजरात तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड",
+      "state": "गुजरात",
+      "location": "कोयाली",
+      "capacity_mmtpa": 13.7,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "हल्दिया तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड",
+      "state": "पश्चिम बंगाल",
+      "location": "हल्दिया",
+      "capacity_mmtpa": 7.5,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "मथुरा तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड",
+      "state": "उत्तर प्रदेश",
+      "location": "मथुरा",
+      "capacity_mmtpa": 8,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "पानीपत तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड",
+      "state": "हरियाणा",
+      "location": "पानीपत",
+      "capacity_mmtpa": 15,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "डिगबोई तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड",
+      "state": "असम",
+      "location": "डिगबोई",
+      "capacity_mmtpa": 0.65,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "बंगाईगाँव तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड",
+      "state": "असम",
+      "location": "बंगाईगाँव",
+      "capacity_mmtpa": 2.35,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "गुवाहाटी तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड",
+      "state": "असम",
+      "location": "गुवाहाटी",
+      "capacity_mmtpa": 1,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "पारादीप तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड",
+      "state": "ओडिशा",
+      "location": "पारादीप",
+      "capacity_mmtpa": 15,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "मुंबई तेल शोधनागार",
+      "company": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड",
+      "state": "महाराष्ट्र",
+      "location": "मुंबई",
+      "capacity_mmtpa": 7.5,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "विशाखपट्नम तेल शोधनागार",
+      "company": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड",
+      "state": "आन्ध्र प्रदेश",
+      "location": "विशाखपट्नम",
+      "capacity_mmtpa": 8.33,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "गुरु गोबिंद सिंह रिफाइनरी",
+      "company": "एचपीसीएल-मित्तल एनर्जी लिमिटेड",
+      "state": "पंजाब",
+      "location": "बठिंडा",
+      "capacity_mmtpa": 11.3,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "मुंबई माहुल तेल शोधनागार",
+      "company": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड",
+      "state": "महाराष्ट्र",
+      "location": "मुंबई",
+      "capacity_mmtpa": 12,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "कोच्चि तेल शोधनागार",
+      "company": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड",
+      "state": "केरल",
+      "location": "कोच्चि",
+      "capacity_mmtpa": 15.5,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "बिना तेल शोधनागार",
+      "company": "भारत ओमान रिफईनरीज् लिमिटेड",
+      "state": "मध्य प्रदेश",
+      "location": "बिना",
+      "capacity_mmtpa": 6,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "मनाली तेल शोधनागार",
+      "company": "चेन्नई पेट्रोलियम कॉर्पोरेशन लिमिटेड",
+      "state": "तमिल नाडु",
+      "location": "चेन्नई",
+      "capacity_mmtpa": 10.5,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "नागपट्टनम तेल शोधनागार",
+      "company": "चेन्नई पेट्रोलियम कॉर्पोरेशन लिमिटेड",
+      "state": "तमिल नाडु",
+      "location": "नागपट्टनम",
+      "capacity_mmtpa": 1,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "नुमलीगढ़ तेल शोधनागार",
+      "company": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड, ऑयल इंडिया, और असम सरकार",
+      "state": "असम",
+      "location": "नुमलीगढ़",
+      "capacity_mmtpa": 3,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "तातीपाक तेल शोधनागार",
+      "company": "तेल एवं प्राकृतिक गैस निगम लिमिटेड",
+      "state": "आन्ध्र प्रदेश",
+      "location": "तातीपाक",
+      "capacity_mmtpa": 0.07,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "मैंगलोर रिफाइनरी एंड पेट्रोकैमिकल्स लिमिटेड",
+      "company": "मैंगलोर रिफाइनरी एंड पेट्रोकैमिकल्स लिमिटेड",
+      "state": "कर्नाटक",
+      "location": "मैंगलुरु",
+      "capacity_mmtpa": 15,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "जामनगर तेल शोधनागार (घरेलू टैरिफ क्षेत्र)",
+      "company": "रिलायन्स इण्डस्ट्रीज",
+      "state": "गुजरात",
+      "location": "जामनगर",
+      "capacity_mmtpa": 33,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "जामनगर तेल शोधनागार (विशेष आर्थिक क्षेत्र)",
+      "company": "रिलायन्स इण्डस्ट्रीज",
+      "state": "गुजरात",
+      "location": "जामनगर",
+      "capacity_mmtpa": 35.2,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "एस्सार रिफाइनरी",
+      "company": "एस्सार ऑयल",
+      "state": "गुजरात",
+      "location": "वाडिनार",
+      "capacity_mmtpa": 20,
+      "status": "कार्यरत"
+    },
+    {
+      "refinery": "बाड़मेर तेल शोधनागार",
+      "company": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड और राजस्थान सरकार",
+      "state": "राजस्थान",
+      "location": "बाड़मेर",
+      "capacity_mmtpa": 9,
+      "status": "योजनाबद्ध"
+    },
+    {
+      "refinery": "रत्नागिरि तेल शोधनागार",
+      "company": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड, भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड, और हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड",
+      "state": "महाराष्ट्र",
+      "location": "रत्नागिरि",
+      "capacity_mmtpa": 60,
+      "status": "योजनाबद्ध"
+    }
+  ],
+  "meta": {
+    "title": "भारत के तेल शोधनागार (रिफाइनरियाँ) और उनकी क्षमता - Free Download",
+    "description": "भारत के कार्यरत और योजनाबद्ध तेल शोधनागारों (रिफाइनरियों) की सूची — तेल कम्पनी, राज्य, स्थान और शोधन क्षमता (मिलियन मीट्रिक टन प्रति वर्ष) सहित, हिन्दी विकिपीडिया के अनुसार। Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत के तेल शोधनागार (रिफाइनरियाँ) और उनकी क्षमता | ListBase",
+    "seo_description": "Download भारत के तेल शोधनागार (रिफाइनरियाँ) और उनकी क्षमता — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_के_तेल_शोधनागारों_की_सूची"
+    ]
+  }
+}

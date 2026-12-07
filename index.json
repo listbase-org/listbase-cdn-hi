@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-07T02:25:08.493Z",
-  "total_datasets": 553,
-  "total_records": 2019161,
+  "generated": "2026-12-07T02:25:21.312Z",
+  "total_datasets": 554,
+  "total_records": 2019186,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -657,6 +657,33 @@
         "xlsx": {
           "name": "hi-bharat-ke-mukt-vyapar-samjhaute_HI.xlsx",
           "size": 8609
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ke-tel-shodhanagar",
+      "name": "भारत के तेल शोधनागार (रिफाइनरियाँ) और उनकी क्षमता",
+      "category": "economy",
+      "record_count": 25,
+      "columns": [
+        "refinery",
+        "company",
+        "state",
+        "location",
+        "capacity_mmtpa",
+        "status"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_के_तेल_शोधनागारों_की_सूची",
+      "updated": "2026-12",
+      "size": 12360,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ke-tel-shodhanagar_HI.csv",
+          "size": 6269
+        },
+        "xlsx": {
+          "name": "hi-bharat-ke-tel-shodhanagar_HI.xlsx",
+          "size": 8377
         }
       }
     },

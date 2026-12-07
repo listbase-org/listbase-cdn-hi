@@ -1,0 +1,246 @@
+{
+  "id": "hi-bharatiya-rajya-geet",
+  "name": "भारतीय राज्यों के राज्यगीत",
+  "title": "भारतीय राज्यों के राज्यगीत",
+  "description": "भारत के राज्यों और केंद्र-शासित प्रदेशों के आधिकारिक तथा अनौपचारिक/लोकप्रिय राज्यगीतों की सूची — गीत का नाम, हिन्दी अनुवादित नाम, भाषा, गीतकार, संगीतकार और अंगीकृत होने का वर्ष, हिन्दी विकिपीडिया के अनुसार।",
+  "category": "music",
+  "source": "https://hi.wikipedia.org/wiki/भारतीय_राज्यगीत_की_सूची",
+  "source_url": "https://hi.wikipedia.org/wiki/भारतीय_राज्यगीत_की_सूची",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "translated_title",
+      "label": "Translated Title",
+      "type": "string"
+    },
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    },
+    {
+      "key": "lyricist",
+      "label": "Lyricist",
+      "type": "string"
+    },
+    {
+      "key": "composer",
+      "label": "Composer",
+      "type": "string"
+    },
+    {
+      "key": "adopted",
+      "label": "Adopted",
+      "type": "number"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "state": "अन्ध्रा प्रदेश",
+      "song": "మా తెలుగు తల్లికి (मा तेलुगू तल्लिकि)",
+      "translated_title": "हमारी माँ तेलुगु को",
+      "language": "तेलुगू",
+      "lyricist": "शंकरंबाडि सुंदराचारि",
+      "composer": "अनजान",
+      "adopted": 1956,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "असम",
+      "song": "অ' মোৰ আপোনাৰ দেশ (ओ' मुर अपुनर देश)",
+      "translated_title": "ओ' मेरे प्यारे देश",
+      "language": "असमिया",
+      "lyricist": "लक्ष्मीनाथ बेजबरुवा",
+      "composer": "कमला प्रसाद अग्रवाल",
+      "adopted": 1927,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "बिहार",
+      "song": "मेरे भारत के कंठ हार",
+      "translated_title": "मेरे भारत के कंठ हार",
+      "language": "हिन्दी",
+      "lyricist": "सत्य नारायण",
+      "composer": "हरि प्रसाद चौरसिया और शिवकुमार शर्मा",
+      "adopted": 2012,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "छत्तीसगढ",
+      "song": "अरपा पैरी के धार",
+      "translated_title": "अरपा और पैरी की धाराएँ",
+      "language": "छत्तीसगढ़ी",
+      "lyricist": "नरेंद्र देव वर्मा",
+      "composer": "नरेंद्र देव वर्मा",
+      "adopted": 2019,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "ग्गुजरत",
+      "song": "જય જય ગરવી ગુજરાત (जय जय गरवी गुजरात)",
+      "translated_title": "जय जय गर्वी गुजरात",
+      "language": "गुजराति",
+      "lyricist": "नर्मद",
+      "composer": "अनजान",
+      "adopted": 2011,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "कर्नाटक",
+      "song": "ಜಯ ಭಾರತ ಜನಾನಿಯಾ ತನುಜಾತೆ (जय भारत जनानिया तनुजाते)",
+      "translated_title": "विजयी भारत माता कि बेटि",
+      "language": "कन्नड़",
+      "lyricist": "कुपल्ली वेंकटप्पागौड़ा पुटप्पा",
+      "composer": "मैसूर अनंतस्वामी",
+      "adopted": 2004,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "मध्य प्रदेश",
+      "song": "मेरा मध्य प्रदेश",
+      "translated_title": "मेरा मध्य प्रदेश",
+      "language": "हिन्दी",
+      "lyricist": "महेश श्रीवास्तव",
+      "composer": "महेश श्रीवास्तव",
+      "adopted": 2010,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "मणिपुर",
+      "song": "সনা লৈবাক মণিপুর (साना लेइबाक मणिपुर)",
+      "translated_title": "सोने की भूमि मणिपुर",
+      "language": "मणिपुरी",
+      "lyricist": "बछस्पतिमयुम जयंतकुमार शर्मा",
+      "composer": "अरीबम श्याम शर्मा",
+      "adopted": 2021,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "ओड़िशा",
+      "song": "ବନ୍ଦେ ଉତ୍କଳ ଜନନୀ (वन्दे उत्कल जननी)",
+      "translated_title": "वन्दे उत्कल जननी",
+      "language": "ओड़िया",
+      "lyricist": "लक्ष्मीकान्त महापात्र",
+      "composer": "लक्ष्मीकान्त महापात्र",
+      "adopted": 2020,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "पुदुच्चेरी",
+      "song": "தமிழ்த்தாய் வாழ்த்து (तमिल्ताइ वल्त्तु)",
+      "translated_title": "माँ तमिल का अभिवादन",
+      "language": "तमिल्",
+      "lyricist": "भारतीदासन",
+      "composer": "एल. कृष्णन",
+      "adopted": 2007,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "तमिल नडु",
+      "song": "தமிழ்த்தாய் வாழ்த்து (तमिल्ताइ वल्त्तु)",
+      "translated_title": "माँ तमिल का अभिवादन",
+      "language": "तमिल्",
+      "lyricist": "मनोनामियम सुंदरम पिल्लई",
+      "composer": "मनयानत सुब्रमण्यम विश्वनाथन",
+      "adopted": 1970,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "उत्तरखण्ड",
+      "song": "उत्तराखण्ड देवभूमि मातृभूमि",
+      "translated_title": "उत्तराखण्ड देवभूमि मातृभूमि",
+      "language": "हिन्दी, गढ़वाली और कुमाऊँनी",
+      "lyricist": "हेमन्त बिष्ट",
+      "composer": "नरेन्द्र सिंह नेगी",
+      "adopted": 2016,
+      "status": "आधिकारिक"
+    },
+    {
+      "state": "अरुणाचल प्रदेश्",
+      "song": "अरुणाचल हमारा",
+      "translated_title": "अरुणाचल हमारा",
+      "language": "हिन्दी",
+      "lyricist": "भुपेन हज़रिका",
+      "composer": "भुपेन हज़रिका",
+      "adopted": "",
+      "status": "अनौपचारिक / पारंपरिक / लोकप्रिय"
+    },
+    {
+      "state": "महाराष्ट्र",
+      "song": "जय जय महाराष्ट्र माझा",
+      "translated_title": "जय जय मेरा महाराष्ट्र",
+      "language": "मराठी",
+      "lyricist": "राजा बढे",
+      "composer": "श्रीनिवास विनायक खळे",
+      "adopted": "",
+      "status": "अनौपचारिक / पारंपरिक / लोकप्रिय"
+    },
+    {
+      "state": "मेघालय",
+      "song": "मेघलय गीत",
+      "translated_title": "मेघलय गीत",
+      "language": "अंग्रेज़, गारो, प्नार",
+      "lyricist": "",
+      "composer": "",
+      "adopted": "",
+      "status": "अनौपचारिक / पारंपरिक / लोकप्रिय"
+    },
+    {
+      "state": "सिक्किम",
+      "song": "जहाँ बग्छ टीस्टा रंगीत",
+      "translated_title": "जहां तीस्ता और रंगीत बहते हैं",
+      "language": "नेपाली",
+      "lyricist": "सानु लामा",
+      "composer": "दुष्यंत लामा",
+      "adopted": "",
+      "status": "अनौपचारिक / पारंपरिक / लोकप्रिय"
+    },
+    {
+      "state": "तेलंगाना",
+      "song": "జయ జయహే తెలంగాణ (जय जयहे तेलंगाणा)",
+      "translated_title": "जय जय हे तेलंगाना",
+      "language": "तेलुगू",
+      "lyricist": "अंदे श्री",
+      "composer": "अंदे श्री",
+      "adopted": "",
+      "status": "अनौपचारिक / पारंपरिक / लोकप्रिय"
+    },
+    {
+      "state": "उत्तर प्रदेश",
+      "song": "उत्तर प्रदेश समेटता खुद को इतिहास के पन्नों में",
+      "translated_title": "उत्तर प्रदेश समेटता खुद को इतिहास के पन्नों में",
+      "language": "हिन्दि",
+      "lyricist": "",
+      "composer": "",
+      "adopted": "",
+      "status": "अनौपचारिक / पारंपरिक / लोकप्रिय"
+    }
+  ],
+  "meta": {
+    "title": "भारतीय राज्यों के राज्यगीत - Free Download",
+    "description": "भारत के राज्यों और केंद्र-शासित प्रदेशों के आधिकारिक तथा अनौपचारिक/लोकप्रिय राज्यगीतों की सूची — गीत का नाम, हिन्दी अनुवादित नाम, भाषा, गीतकार, संगीतकार और अंगीकृत होने का वर्ष, हिन्दी विकिपीडिया के अनुसार। Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारतीय राज्यों के राज्यगीत | ListBase",
+    "seo_description": "Download भारतीय राज्यों के राज्यगीत — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारतीय_राज्यगीत_की_सूची"
+    ]
+  }
+}

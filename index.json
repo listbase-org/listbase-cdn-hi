@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-07T02:25:21.312Z",
-  "total_datasets": 554,
-  "total_records": 2019186,
+  "generated": "2026-12-07T02:25:32.249Z",
+  "total_datasets": 555,
+  "total_records": 2019204,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -8380,6 +8380,35 @@
         "xlsx": {
           "name": "hi-arijit-singh-ke-geet_HI.xlsx",
           "size": 19558
+        }
+      }
+    },
+    {
+      "id": "hi-bharatiya-rajya-geet",
+      "name": "भारतीय राज्यों के राज्यगीत",
+      "category": "music",
+      "record_count": 18,
+      "columns": [
+        "state",
+        "song",
+        "translated_title",
+        "language",
+        "lyricist",
+        "composer",
+        "adopted",
+        "status"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारतीय_राज्यगीत_की_सूची",
+      "updated": "2026-12",
+      "size": 11937,
+      "files": {
+        "csv": {
+          "name": "hi-bharatiya-rajya-geet_HI.csv",
+          "size": 6065
+        },
+        "xlsx": {
+          "name": "hi-bharatiya-rajya-geet_HI.xlsx",
+          "size": 8935
         }
       }
     },

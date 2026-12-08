@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-08T02:15:56.453Z",
-  "total_datasets": 557,
-  "total_records": 2019303,
+  "generated": "2026-12-08T02:16:08.107Z",
+  "total_datasets": 558,
+  "total_records": 2019329,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -1023,6 +1023,32 @@
         "xlsx": {
           "name": "hi-ayurvigyan-mahavidyalaya_HI.xlsx",
           "size": 32360
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-mein-shiksha-namankan-dar-varshvar",
+      "name": "भारत में शिक्षा नामांकन दर — वर्षवार (1995–2025)",
+      "category": "education",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "primary_gross_enrolment_pct",
+        "secondary_gross_enrolment_pct",
+        "tertiary_gross_enrolment_pct",
+        "primary_completion_rate_pct"
+      ],
+      "source": "https://data.worldbank.org/indicator/SE.PRM.ENRR?locations=IN",
+      "updated": "2026-12",
+      "size": 8434,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-mein-shiksha-namankan-dar-varshvar_HI.csv",
+          "size": 1115
+        },
+        "xlsx": {
+          "name": "hi-bharat-mein-shiksha-namankan-dar-varshvar_HI.xlsx",
+          "size": 7648
         }
       }
     },

@@ -1,0 +1,233 @@
+{
+  "id": "hi-bharat-mein-shiksha-namankan-dar-varshvar",
+  "name": "भारत में शिक्षा नामांकन दर — वर्षवार (1995–2025)",
+  "title": "भारत में शिक्षा नामांकन दर — वर्षवार (1995–2025)",
+  "description": "भारत में प्राथमिक, माध्यमिक और उच्च (तृतीयक) शिक्षा का सकल नामांकन अनुपात (%) तथा प्राथमिक शिक्षा पूर्णता दर, वर्ष के अनुसार — विश्व बैंक (यूनेस्को सांख्यिकी संस्थान) के आँकड़ों पर आधारित।",
+  "category": "education",
+  "source": "https://data.worldbank.org/indicator/SE.PRM.ENRR?locations=IN",
+  "source_url": "https://data.worldbank.org/indicator/SE.PRM.ENRR?locations=IN",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "primary_gross_enrolment_pct",
+      "label": "Primary Gross Enrolment Pct",
+      "type": "number"
+    },
+    {
+      "key": "secondary_gross_enrolment_pct",
+      "label": "Secondary Gross Enrolment Pct",
+      "type": "number"
+    },
+    {
+      "key": "tertiary_gross_enrolment_pct",
+      "label": "Tertiary Gross Enrolment Pct",
+      "type": "number"
+    },
+    {
+      "key": "primary_completion_rate_pct",
+      "label": "Primary Completion Rate Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1995,
+      "primary_gross_enrolment_pct": 92.49,
+      "secondary_gross_enrolment_pct": 44.96,
+      "tertiary_gross_enrolment_pct": 5.48,
+      "primary_completion_rate_pct": 70.78
+    },
+    {
+      "year": 1996,
+      "primary_gross_enrolment_pct": 91.93,
+      "secondary_gross_enrolment_pct": 44.88,
+      "tertiary_gross_enrolment_pct": 6.2,
+      "primary_completion_rate_pct": ""
+    },
+    {
+      "year": 1997,
+      "primary_gross_enrolment_pct": 91.52,
+      "secondary_gross_enrolment_pct": 45.36,
+      "tertiary_gross_enrolment_pct": 6.47,
+      "primary_completion_rate_pct": ""
+    },
+    {
+      "year": 2000,
+      "primary_gross_enrolment_pct": 98.81,
+      "secondary_gross_enrolment_pct": 47.17,
+      "tertiary_gross_enrolment_pct": 9.94,
+      "primary_completion_rate_pct": 75.28
+    },
+    {
+      "year": 2001,
+      "primary_gross_enrolment_pct": 96.9,
+      "secondary_gross_enrolment_pct": 46.82,
+      "tertiary_gross_enrolment_pct": 10.03,
+      "primary_completion_rate_pct": 74.77
+    },
+    {
+      "year": 2002,
+      "primary_gross_enrolment_pct": 97.45,
+      "secondary_gross_enrolment_pct": 48.81,
+      "tertiary_gross_enrolment_pct": 10.56,
+      "primary_completion_rate_pct": 77.94
+    },
+    {
+      "year": 2003,
+      "primary_gross_enrolment_pct": 105.66,
+      "secondary_gross_enrolment_pct": 51.43,
+      "tertiary_gross_enrolment_pct": 11.06,
+      "primary_completion_rate_pct": 82.53
+    },
+    {
+      "year": 2007,
+      "primary_gross_enrolment_pct": 113.33,
+      "secondary_gross_enrolment_pct": 59.15,
+      "tertiary_gross_enrolment_pct": 13.66,
+      "primary_completion_rate_pct": ""
+    },
+    {
+      "year": 2008,
+      "primary_gross_enrolment_pct": 113.83,
+      "secondary_gross_enrolment_pct": 62.21,
+      "tertiary_gross_enrolment_pct": 15.65,
+      "primary_completion_rate_pct": 97.73
+    },
+    {
+      "year": 2009,
+      "primary_gross_enrolment_pct": 112.49,
+      "secondary_gross_enrolment_pct": 61.36,
+      "tertiary_gross_enrolment_pct": 16.68,
+      "primary_completion_rate_pct": 98.85
+    },
+    {
+      "year": 2010,
+      "primary_gross_enrolment_pct": 112.22,
+      "secondary_gross_enrolment_pct": 64.95,
+      "tertiary_gross_enrolment_pct": 18.7,
+      "primary_completion_rate_pct": ""
+    },
+    {
+      "year": 2011,
+      "primary_gross_enrolment_pct": 109.71,
+      "secondary_gross_enrolment_pct": 67.13,
+      "tertiary_gross_enrolment_pct": 23.83,
+      "primary_completion_rate_pct": 95.89
+    },
+    {
+      "year": 2012,
+      "primary_gross_enrolment_pct": 112.38,
+      "secondary_gross_enrolment_pct": 69.81,
+      "tertiary_gross_enrolment_pct": 24.94,
+      "primary_completion_rate_pct": ""
+    },
+    {
+      "year": 2013,
+      "primary_gross_enrolment_pct": 106.1,
+      "secondary_gross_enrolment_pct": 69.48,
+      "tertiary_gross_enrolment_pct": 24.39,
+      "primary_completion_rate_pct": 96.97
+    },
+    {
+      "year": 2014,
+      "primary_gross_enrolment_pct": 103.56,
+      "secondary_gross_enrolment_pct": 74.89,
+      "tertiary_gross_enrolment_pct": 25.99,
+      "primary_completion_rate_pct": 99.03
+    },
+    {
+      "year": 2015,
+      "primary_gross_enrolment_pct": 104.22,
+      "secondary_gross_enrolment_pct": 74.61,
+      "tertiary_gross_enrolment_pct": 27.28,
+      "primary_completion_rate_pct": 99.9
+    },
+    {
+      "year": 2016,
+      "primary_gross_enrolment_pct": 103.74,
+      "secondary_gross_enrolment_pct": 75.94,
+      "tertiary_gross_enrolment_pct": 27.3,
+      "primary_completion_rate_pct": 99.31
+    },
+    {
+      "year": 2017,
+      "primary_gross_enrolment_pct": 101.89,
+      "secondary_gross_enrolment_pct": 74.67,
+      "tertiary_gross_enrolment_pct": 27.91,
+      "primary_completion_rate_pct": 98.59
+    },
+    {
+      "year": 2018,
+      "primary_gross_enrolment_pct": 101.1,
+      "secondary_gross_enrolment_pct": 76,
+      "tertiary_gross_enrolment_pct": 28.53,
+      "primary_completion_rate_pct": ""
+    },
+    {
+      "year": 2019,
+      "primary_gross_enrolment_pct": 99.5,
+      "secondary_gross_enrolment_pct": 75.87,
+      "tertiary_gross_enrolment_pct": 29.02,
+      "primary_completion_rate_pct": 96.21
+    },
+    {
+      "year": 2020,
+      "primary_gross_enrolment_pct": 101.29,
+      "secondary_gross_enrolment_pct": 77.63,
+      "tertiary_gross_enrolment_pct": 29.82,
+      "primary_completion_rate_pct": 98.15
+    },
+    {
+      "year": 2021,
+      "primary_gross_enrolment_pct": 102.32,
+      "secondary_gross_enrolment_pct": 80.62,
+      "tertiary_gross_enrolment_pct": 31.57,
+      "primary_completion_rate_pct": 99.09
+    },
+    {
+      "year": 2022,
+      "primary_gross_enrolment_pct": 111.08,
+      "secondary_gross_enrolment_pct": 81.18,
+      "tertiary_gross_enrolment_pct": 32.67,
+      "primary_completion_rate_pct": ""
+    },
+    {
+      "year": 2023,
+      "primary_gross_enrolment_pct": 112.03,
+      "secondary_gross_enrolment_pct": 78.86,
+      "tertiary_gross_enrolment_pct": 34.24,
+      "primary_completion_rate_pct": 93.49
+    },
+    {
+      "year": 2024,
+      "primary_gross_enrolment_pct": 120.52,
+      "secondary_gross_enrolment_pct": 78.11,
+      "tertiary_gross_enrolment_pct": 34.42,
+      "primary_completion_rate_pct": 94.49
+    },
+    {
+      "year": 2025,
+      "primary_gross_enrolment_pct": 111.03,
+      "secondary_gross_enrolment_pct": 79.59,
+      "tertiary_gross_enrolment_pct": 34.45,
+      "primary_completion_rate_pct": 90.26
+    }
+  ],
+  "meta": {
+    "title": "भारत में शिक्षा नामांकन दर — वर्षवार (1995–2025) - Free Download",
+    "description": "भारत में प्राथमिक, माध्यमिक और उच्च (तृतीयक) शिक्षा का सकल नामांकन अनुपात (%) तथा प्राथमिक शिक्षा पूर्णता दर, वर्ष के अनुसार — विश्व बैंक (यूनेस्को सांख्यिकी संस्थान) के आँकड़ों पर आधारित। Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में शिक्षा नामांकन दर — वर्षवार (1995–2025) | ListBase",
+    "seo_description": "Download भारत में शिक्षा नामांकन दर — वर्षवार (1995–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/SE.PRM.ENRR?locations=IN"
+    ]
+  }
+}

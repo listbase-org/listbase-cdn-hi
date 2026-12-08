@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-07T02:25:32.249Z",
-  "total_datasets": 555,
-  "total_records": 2019204,
+  "generated": "2026-12-08T02:15:44.901Z",
+  "total_datasets": 556,
+  "total_records": 2019269,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -12820,6 +12820,36 @@
         "xlsx": {
           "name": "hi-bharat-ke-ghotale_HI.xlsx",
           "size": 7370
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ke-janasankhyikiy-sanketak-varshvar",
+      "name": "भारत के जनसांख्यिकीय संकेतक — वर्षवार (1960–2024)",
+      "category": "society",
+      "record_count": 65,
+      "columns": [
+        "year",
+        "population",
+        "urban_population_pct",
+        "fertility_rate_births_per_woman",
+        "life_expectancy_years",
+        "infant_mortality_per_1000",
+        "birth_rate_per_1000",
+        "death_rate_per_1000",
+        "population_65plus_pct"
+      ],
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IN",
+      "updated": "2026-12",
+      "size": 25208,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ke-janasankhyikiy-sanketak-varshvar_HI.csv",
+          "size": 4827
+        },
+        "xlsx": {
+          "name": "hi-bharat-ke-janasankhyikiy-sanketak-varshvar_HI.xlsx",
+          "size": 10578
         }
       }
     },

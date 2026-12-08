@@ -1,0 +1,406 @@
+{
+  "id": "hi-bharat-mein-anaj-utpadan-aur-krishi-sanketak-varshvar",
+  "name": "भारत में अनाज उत्पादन और कृषि संकेतक — वर्षवार (1991–2024)",
+  "title": "भारत में अनाज उत्पादन और कृषि संकेतक — वर्षवार (1991–2024)",
+  "description": "भारत में कुल अनाज उत्पादन (टन), अनाज की प्रति हेक्टेयर उपज, अनाज का रकबा, उर्वरक खपत (किग्रा प्रति हेक्टेयर कृषि योग्य भूमि), कृषि योग्य भूमि का प्रतिशत, सकल घरेलू उत्पाद में कृषि का हिस्सा और कृषि में रोज़गार का प्रतिशत, वर्ष के अनुसार — विश्व बैंक (एफ़एओ) के आँकड़े।",
+  "category": "agriculture",
+  "source": "https://data.worldbank.org/indicator/AG.PRD.CREL.MT?locations=IN",
+  "source_url": "https://data.worldbank.org/indicator/AG.PRD.CREL.MT?locations=IN",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "cereal_production_tonnes",
+      "label": "Cereal Production Tonnes",
+      "type": "number"
+    },
+    {
+      "key": "cereal_yield_kg_per_ha",
+      "label": "Cereal Yield Kg Per Ha",
+      "type": "number"
+    },
+    {
+      "key": "cereal_land_hectares",
+      "label": "Cereal Land Hectares",
+      "type": "number"
+    },
+    {
+      "key": "fertilizer_kg_per_ha_arable",
+      "label": "Fertilizer Kg Per Ha Arable",
+      "type": "number"
+    },
+    {
+      "key": "arable_land_pct",
+      "label": "Arable Land Pct",
+      "type": "number"
+    },
+    {
+      "key": "agriculture_value_added_pct_gdp",
+      "label": "Agriculture Value Added Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "employment_in_agriculture_pct",
+      "label": "Employment In Agriculture Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1991,
+      "cereal_production_tonnes": 193537846,
+      "cereal_yield_kg_per_ha": 1913.9,
+      "cereal_land_hectares": 101122704,
+      "fertilizer_kg_per_ha_arable": 77.95,
+      "arable_land_pct": 54.92,
+      "agriculture_value_added_pct_gdp": 27.66,
+      "employment_in_agriculture_pct": 63.13
+    },
+    {
+      "year": 1992,
+      "cereal_production_tonnes": 200710204,
+      "cereal_yield_kg_per_ha": 2035,
+      "cereal_land_hectares": 98628804,
+      "fertilizer_kg_per_ha_arable": 74.55,
+      "arable_land_pct": 54.84,
+      "agriculture_value_added_pct_gdp": 26.9,
+      "employment_in_agriculture_pct": 62.9
+    },
+    {
+      "year": 1993,
+      "cereal_production_tonnes": 205022000,
+      "cereal_yield_kg_per_ha": 2060.8,
+      "cereal_land_hectares": 99489000,
+      "fertilizer_kg_per_ha_arable": 76.13,
+      "arable_land_pct": 54.72,
+      "agriculture_value_added_pct_gdp": 27.05,
+      "employment_in_agriculture_pct": 62.66
+    },
+    {
+      "year": 1994,
+      "cereal_production_tonnes": 213439700,
+      "cereal_yield_kg_per_ha": 2127.9,
+      "cereal_land_hectares": 100305100,
+      "fertilizer_kg_per_ha_arable": 83.37,
+      "arable_land_pct": 54.72,
+      "agriculture_value_added_pct_gdp": 26.52,
+      "employment_in_agriculture_pct": 62.37
+    },
+    {
+      "year": 1995,
+      "cereal_production_tonnes": 209620950,
+      "cereal_yield_kg_per_ha": 2105.6,
+      "cereal_land_hectares": 99552300,
+      "fertilizer_kg_per_ha_arable": 85.61,
+      "arable_land_pct": 54.52,
+      "agriculture_value_added_pct_gdp": 24.46,
+      "employment_in_agriculture_pct": 61.97
+    },
+    {
+      "year": 1996,
+      "cereal_production_tonnes": 204181398,
+      "cereal_yield_kg_per_ha": 2046.9,
+      "cereal_land_hectares": 99750700,
+      "fertilizer_kg_per_ha_arable": 88.85,
+      "arable_land_pct": 54.28,
+      "agriculture_value_added_pct_gdp": 25.2,
+      "employment_in_agriculture_pct": 61.51
+    },
+    {
+      "year": 1997,
+      "cereal_production_tonnes": 223945717,
+      "cereal_yield_kg_per_ha": 2231.5,
+      "cereal_land_hectares": 100356000,
+      "fertilizer_kg_per_ha_arable": 100.15,
+      "arable_land_pct": 54.37,
+      "agriculture_value_added_pct_gdp": 24.25,
+      "employment_in_agriculture_pct": 61.16
+    },
+    {
+      "year": 1998,
+      "cereal_production_tonnes": 221085350,
+      "cereal_yield_kg_per_ha": 2189.7,
+      "cereal_land_hectares": 100966100,
+      "fertilizer_kg_per_ha_arable": 104.02,
+      "arable_land_pct": 54.31,
+      "agriculture_value_added_pct_gdp": 24.18,
+      "employment_in_agriculture_pct": 60.65
+    },
+    {
+      "year": 1999,
+      "cereal_production_tonnes": 237080554,
+      "cereal_yield_kg_per_ha": 2336.8,
+      "cereal_land_hectares": 101453200,
+      "fertilizer_kg_per_ha_arable": 111.82,
+      "arable_land_pct": 54.31,
+      "agriculture_value_added_pct_gdp": 22.97,
+      "employment_in_agriculture_pct": 59.88
+    },
+    {
+      "year": 2000,
+      "cereal_production_tonnes": 235956546,
+      "cereal_yield_kg_per_ha": 2287,
+      "cereal_land_hectares": 103172000,
+      "fertilizer_kg_per_ha_arable": 103.45,
+      "arable_land_pct": 54.3,
+      "agriculture_value_added_pct_gdp": 21.61,
+      "employment_in_agriculture_pct": 59.61
+    },
+    {
+      "year": 2001,
+      "cereal_production_tonnes": 241697796,
+      "cereal_yield_kg_per_ha": 2425.7,
+      "cereal_land_hectares": 99639400,
+      "fertilizer_kg_per_ha_arable": 107.82,
+      "arable_land_pct": 54.11,
+      "agriculture_value_added_pct_gdp": 21.62,
+      "employment_in_agriculture_pct": 58.89
+    },
+    {
+      "year": 2002,
+      "cereal_production_tonnes": 213289454,
+      "cereal_yield_kg_per_ha": 2225.6,
+      "cereal_land_hectares": 95832900,
+      "fertilizer_kg_per_ha_arable": 99.97,
+      "arable_land_pct": 54.15,
+      "agriculture_value_added_pct_gdp": 19.53,
+      "employment_in_agriculture_pct": 58.21
+    },
+    {
+      "year": 2003,
+      "cereal_production_tonnes": 234990800,
+      "cereal_yield_kg_per_ha": 2386.1,
+      "cereal_land_hectares": 98482200,
+      "fertilizer_kg_per_ha_arable": 104.68,
+      "arable_land_pct": 54,
+      "agriculture_value_added_pct_gdp": 19.59,
+      "employment_in_agriculture_pct": 57.16
+    },
+    {
+      "year": 2004,
+      "cereal_production_tonnes": 227157170,
+      "cereal_yield_kg_per_ha": 2336.7,
+      "cereal_land_hectares": 97210800,
+      "fertilizer_kg_per_ha_arable": 115.17,
+      "arable_land_pct": 53.75,
+      "agriculture_value_added_pct_gdp": 17.81,
+      "employment_in_agriculture_pct": 56
+    },
+    {
+      "year": 2005,
+      "cereal_production_tonnes": 236175796,
+      "cereal_yield_kg_per_ha": 2399.8,
+      "cereal_land_hectares": 98413000,
+      "fertilizer_kg_per_ha_arable": 127.66,
+      "arable_land_pct": 53.61,
+      "agriculture_value_added_pct_gdp": 17.62,
+      "employment_in_agriculture_pct": 55.02
+    },
+    {
+      "year": 2006,
+      "cereal_production_tonnes": 242864046,
+      "cereal_yield_kg_per_ha": 2449.4,
+      "cereal_land_hectares": 99153500,
+      "fertilizer_kg_per_ha_arable": 136.59,
+      "arable_land_pct": 53.29,
+      "agriculture_value_added_pct_gdp": 16.81,
+      "employment_in_agriculture_pct": 54.27
+    },
+    {
+      "year": 2007,
+      "cereal_production_tonnes": 259682404,
+      "cereal_yield_kg_per_ha": 2581.8,
+      "cereal_land_hectares": 100582300,
+      "fertilizer_kg_per_ha_arable": 142.96,
+      "arable_land_pct": 53.1,
+      "agriculture_value_added_pct_gdp": 16.75,
+      "employment_in_agriculture_pct": 53.37
+    },
+    {
+      "year": 2008,
+      "cereal_production_tonnes": 264426400,
+      "cereal_yield_kg_per_ha": 2644,
+      "cereal_land_hectares": 100009800,
+      "fertilizer_kg_per_ha_arable": 153.54,
+      "arable_land_pct": 53.07,
+      "agriculture_value_added_pct_gdp": 16.79,
+      "employment_in_agriculture_pct": 52.88
+    },
+    {
+      "year": 2009,
+      "cereal_production_tonnes": 251252335,
+      "cereal_yield_kg_per_ha": 2563.4,
+      "cereal_land_hectares": 98015459,
+      "fertilizer_kg_per_ha_arable": 167.55,
+      "arable_land_pct": 53.09,
+      "agriculture_value_added_pct_gdp": 16.74,
+      "employment_in_agriculture_pct": 51.94
+    },
+    {
+      "year": 2010,
+      "cereal_production_tonnes": 263964188,
+      "cereal_yield_kg_per_ha": 2666.4,
+      "cereal_land_hectares": 98998246,
+      "fertilizer_kg_per_ha_arable": 179.16,
+      "arable_land_pct": 52.77,
+      "agriculture_value_added_pct_gdp": 17.03,
+      "employment_in_agriculture_pct": 51.06
+    },
+    {
+      "year": 2011,
+      "cereal_production_tonnes": 291776685,
+      "cereal_yield_kg_per_ha": 2885.2,
+      "cereal_land_hectares": 101128621,
+      "fertilizer_kg_per_ha_arable": 180.6,
+      "arable_land_pct": 52.84,
+      "agriculture_value_added_pct_gdp": 17.19,
+      "employment_in_agriculture_pct": 49.08
+    },
+    {
+      "year": 2012,
+      "cereal_production_tonnes": 292416126,
+      "cereal_yield_kg_per_ha": 2998.1,
+      "cereal_land_hectares": 97534689,
+      "fertilizer_kg_per_ha_arable": 163.07,
+      "arable_land_pct": 52.67,
+      "agriculture_value_added_pct_gdp": 16.85,
+      "employment_in_agriculture_pct": 47.09
+    },
+    {
+      "year": 2013,
+      "cereal_production_tonnes": 291510218,
+      "cereal_yield_kg_per_ha": 2969.9,
+      "cereal_land_hectares": 98154233,
+      "fertilizer_kg_per_ha_arable": 156.45,
+      "arable_land_pct": 52.63,
+      "agriculture_value_added_pct_gdp": 17.15,
+      "employment_in_agriculture_pct": 46.24
+    },
+    {
+      "year": 2014,
+      "cereal_production_tonnes": 298698863,
+      "cereal_yield_kg_per_ha": 2990.6,
+      "cereal_land_hectares": 99879463,
+      "fertilizer_kg_per_ha_arable": 163.54,
+      "arable_land_pct": 52.61,
+      "agriculture_value_added_pct_gdp": 16.79,
+      "employment_in_agriculture_pct": 45.25
+    },
+    {
+      "year": 2015,
+      "cereal_production_tonnes": 284850922,
+      "cereal_yield_kg_per_ha": 2852.4,
+      "cereal_land_hectares": 99865257,
+      "fertilizer_kg_per_ha_arable": 170.25,
+      "arable_land_pct": 52.85,
+      "agriculture_value_added_pct_gdp": 16.17,
+      "employment_in_agriculture_pct": 44.28
+    },
+    {
+      "year": 2016,
+      "cereal_production_tonnes": 299053839,
+      "cereal_yield_kg_per_ha": 3012.9,
+      "cereal_land_hectares": 99258511,
+      "fertilizer_kg_per_ha_arable": 165.44,
+      "arable_land_pct": 52.76,
+      "agriculture_value_added_pct_gdp": 16.36,
+      "employment_in_agriculture_pct": 43.2
+    },
+    {
+      "year": 2017,
+      "cereal_production_tonnes": 309663381,
+      "cereal_yield_kg_per_ha": 3127.6,
+      "cereal_land_hectares": 99009594,
+      "fertilizer_kg_per_ha_arable": 169.69,
+      "arable_land_pct": 52.71,
+      "agriculture_value_added_pct_gdp": 16.56,
+      "employment_in_agriculture_pct": 42.27
+    },
+    {
+      "year": 2018,
+      "cereal_production_tonnes": 320692532,
+      "cereal_yield_kg_per_ha": 3301.1,
+      "cereal_land_hectares": 97146491,
+      "fertilizer_kg_per_ha_arable": 175.4,
+      "arable_land_pct": 52.49,
+      "agriculture_value_added_pct_gdp": 16.03,
+      "employment_in_agriculture_pct": 41.29
+    },
+    {
+      "year": 2019,
+      "cereal_production_tonnes": 323957438,
+      "cereal_yield_kg_per_ha": 3394.1,
+      "cereal_land_hectares": 95448166,
+      "fertilizer_kg_per_ha_arable": 186.21,
+      "arable_land_pct": 52.33,
+      "agriculture_value_added_pct_gdp": 16.76,
+      "employment_in_agriculture_pct": 40.65
+    },
+    {
+      "year": 2020,
+      "cereal_production_tonnes": 341446940,
+      "cereal_yield_kg_per_ha": 3391,
+      "cereal_land_hectares": 100691880,
+      "fertilizer_kg_per_ha_arable": 210.3,
+      "arable_land_pct": 52.04,
+      "agriculture_value_added_pct_gdp": 18.67,
+      "employment_in_agriculture_pct": 44.68
+    },
+    {
+      "year": 2021,
+      "cereal_production_tonnes": 355529809,
+      "cereal_yield_kg_per_ha": 3527.9,
+      "cereal_land_hectares": 100777969,
+      "fertilizer_kg_per_ha_arable": 192.97,
+      "arable_land_pct": 51.93,
+      "agriculture_value_added_pct_gdp": 17.37,
+      "employment_in_agriculture_pct": 44.08
+    },
+    {
+      "year": 2022,
+      "cereal_production_tonnes": 353766052,
+      "cereal_yield_kg_per_ha": 3564,
+      "cereal_land_hectares": 99261351,
+      "fertilizer_kg_per_ha_arable": 193.49,
+      "arable_land_pct": 51.88,
+      "agriculture_value_added_pct_gdp": 18.21,
+      "employment_in_agriculture_pct": 42.86
+    },
+    {
+      "year": 2023,
+      "cereal_production_tonnes": 373583927,
+      "cereal_yield_kg_per_ha": 3602,
+      "cereal_land_hectares": 103715108,
+      "fertilizer_kg_per_ha_arable": 198.77,
+      "arable_land_pct": 51.85,
+      "agriculture_value_added_pct_gdp": 17.66,
+      "employment_in_agriculture_pct": 43.51
+    },
+    {
+      "year": 2024,
+      "cereal_production_tonnes": 391123858,
+      "cereal_yield_kg_per_ha": 3632.5,
+      "cereal_land_hectares": 107673781,
+      "fertilizer_kg_per_ha_arable": 214.08,
+      "arable_land_pct": 51.73,
+      "agriculture_value_added_pct_gdp": 17.57,
+      "employment_in_agriculture_pct": 42.35
+    }
+  ],
+  "meta": {
+    "title": "भारत में अनाज उत्पादन और कृषि संकेतक — वर्षवार (1991–2024) - Free Download",
+    "description": "भारत में कुल अनाज उत्पादन (टन), अनाज की प्रति हेक्टेयर उपज, अनाज का रकबा, उर्वरक खपत (किग्रा प्रति हेक्टेयर कृषि योग्य भूमि), कृषि योग्य भूमि का प्रतिशत, सकल घरेलू उत्पाद में कृषि का हिस्सा और कृषि में रोज़गार का प्रतिशत, वर्ष के अनुसार — विश्व बैंक (एफ़एओ) के आँकड़े। Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में अनाज उत्पादन और कृषि संकेतक — वर्षवार (1991–2024) | ListBase",
+    "seo_description": "Download भारत में अनाज उत्पादन और कृषि संकेतक — वर्षवार (1991–2024) — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/AG.PRD.CREL.MT?locations=IN"
+    ]
+  }
+}

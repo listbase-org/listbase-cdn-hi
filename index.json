@@ -1,12 +1,12 @@
 {
   "lang": "hi",
-  "generated": "2026-12-08T02:15:44.901Z",
-  "total_datasets": 556,
-  "total_records": 2019269,
+  "generated": "2026-12-08T02:15:56.453Z",
+  "total_datasets": 557,
+  "total_records": 2019303,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -173,6 +173,35 @@
         "xlsx": {
           "name": "hi-bharat-ke-bandh-jalashay_HI.xlsx",
           "size": 8615
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-mein-anaj-utpadan-aur-krishi-sanketak-varshvar",
+      "name": "भारत में अनाज उत्पादन और कृषि संकेतक — वर्षवार (1991–2024)",
+      "category": "agriculture",
+      "record_count": 34,
+      "columns": [
+        "year",
+        "cereal_production_tonnes",
+        "cereal_yield_kg_per_ha",
+        "cereal_land_hectares",
+        "fertilizer_kg_per_ha_arable",
+        "arable_land_pct",
+        "agriculture_value_added_pct_gdp",
+        "employment_in_agriculture_pct"
+      ],
+      "source": "https://data.worldbank.org/indicator/AG.PRD.CREL.MT?locations=IN",
+      "updated": "2026-12",
+      "size": 14975,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-mein-anaj-utpadan-aur-krishi-sanketak-varshvar_HI.csv",
+          "size": 2625
+        },
+        "xlsx": {
+          "name": "hi-bharat-mein-anaj-utpadan-aur-krishi-sanketak-varshvar_HI.xlsx",
+          "size": 8761
         }
       }
     },

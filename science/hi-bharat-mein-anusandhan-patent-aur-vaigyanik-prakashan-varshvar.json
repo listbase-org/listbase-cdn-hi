@@ -1,0 +1,313 @@
+{
+  "id": "hi-bharat-mein-anusandhan-patent-aur-vaigyanik-prakashan-varshvar",
+  "name": "भारत में अनुसंधान एवं विकास, पेटेंट आवेदन और वैज्ञानिक प्रकाशन — वर्षवार (1996–2023)",
+  "title": "भारत में अनुसंधान एवं विकास, पेटेंट आवेदन और वैज्ञानिक प्रकाशन — वर्षवार (1996–2023)",
+  "description": "भारत में अनुसंधान एवं विकास (R&D) पर व्यय (जीडीपी का %), निवासी और अनिवासी आवेदकों द्वारा दायर पेटेंट आवेदन, कुल पेटेंट आवेदन, वैज्ञानिक एवं तकनीकी पत्रिकाओं में प्रकाशित लेखों की संख्या तथा विनिर्मित निर्यात में उच्च-प्रौद्योगिकी निर्यात का हिस्सा (%), वर्ष के अनुसार — विश्व बैंक (यूनेस्को, WIPO, NSF) के आँकड़े। जिन वर्षों के आँकड़े उपलब्ध नहीं हैं वे रिक्त हैं।",
+  "category": "science",
+  "source": "https://data.worldbank.org/indicator/IP.PAT.RESD?locations=IN",
+  "source_url": "https://data.worldbank.org/indicator/IP.PAT.RESD?locations=IN",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "rnd_expenditure_pct_gdp",
+      "label": "Rnd Expenditure Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "patent_applications_residents",
+      "label": "Patent Applications Residents",
+      "type": "number"
+    },
+    {
+      "key": "patent_applications_nonresidents",
+      "label": "Patent Applications Nonresidents",
+      "type": "number"
+    },
+    {
+      "key": "scientific_technical_articles",
+      "label": "Scientific Technical Articles",
+      "type": "number"
+    },
+    {
+      "key": "hightech_exports_pct_manufactured",
+      "label": "Hightech Exports Pct Manufactured",
+      "type": "number"
+    },
+    {
+      "key": "patent_applications_total",
+      "label": "Patent Applications Total",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1996,
+      "rnd_expenditure_pct_gdp": 0.64,
+      "patent_applications_residents": 1661,
+      "patent_applications_nonresidents": 6901,
+      "scientific_technical_articles": 18905,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 8562
+    },
+    {
+      "year": 1997,
+      "rnd_expenditure_pct_gdp": 0.69,
+      "patent_applications_residents": 1926,
+      "patent_applications_nonresidents": 8229,
+      "scientific_technical_articles": 19348,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 10155
+    },
+    {
+      "year": 1998,
+      "rnd_expenditure_pct_gdp": 0.7,
+      "patent_applications_residents": 2247,
+      "patent_applications_nonresidents": 6707,
+      "scientific_technical_articles": 19718,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 8954
+    },
+    {
+      "year": 1999,
+      "rnd_expenditure_pct_gdp": 0.72,
+      "patent_applications_residents": 2206,
+      "patent_applications_nonresidents": 2620,
+      "scientific_technical_articles": 20838,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 4826
+    },
+    {
+      "year": 2000,
+      "rnd_expenditure_pct_gdp": 0.76,
+      "patent_applications_residents": 2206,
+      "patent_applications_nonresidents": 6332,
+      "scientific_technical_articles": 21409,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 8538
+    },
+    {
+      "year": 2001,
+      "rnd_expenditure_pct_gdp": 0.74,
+      "patent_applications_residents": 2379,
+      "patent_applications_nonresidents": 8213,
+      "scientific_technical_articles": 22533,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 10592
+    },
+    {
+      "year": 2002,
+      "rnd_expenditure_pct_gdp": 0.73,
+      "patent_applications_residents": 2693,
+      "patent_applications_nonresidents": 8772,
+      "scientific_technical_articles": 23697,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 11465
+    },
+    {
+      "year": 2003,
+      "rnd_expenditure_pct_gdp": 0.72,
+      "patent_applications_residents": 3425,
+      "patent_applications_nonresidents": 9188,
+      "scientific_technical_articles": 26124,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 12613
+    },
+    {
+      "year": 2004,
+      "rnd_expenditure_pct_gdp": 0.76,
+      "patent_applications_residents": 4014,
+      "patent_applications_nonresidents": 13452,
+      "scientific_technical_articles": 28041,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 17466
+    },
+    {
+      "year": 2005,
+      "rnd_expenditure_pct_gdp": 0.82,
+      "patent_applications_residents": 4721,
+      "patent_applications_nonresidents": 19661,
+      "scientific_technical_articles": 32138,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 24382
+    },
+    {
+      "year": 2006,
+      "rnd_expenditure_pct_gdp": 0.8,
+      "patent_applications_residents": 5686,
+      "patent_applications_nonresidents": 23242,
+      "scientific_technical_articles": 37022,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 28928
+    },
+    {
+      "year": 2007,
+      "rnd_expenditure_pct_gdp": 0.81,
+      "patent_applications_residents": 6296,
+      "patent_applications_nonresidents": 28922,
+      "scientific_technical_articles": 41304,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 35218
+    },
+    {
+      "year": 2008,
+      "rnd_expenditure_pct_gdp": 0.86,
+      "patent_applications_residents": 6425,
+      "patent_applications_nonresidents": 30387,
+      "scientific_technical_articles": 46505,
+      "hightech_exports_pct_manufactured": "",
+      "patent_applications_total": 36812
+    },
+    {
+      "year": 2009,
+      "rnd_expenditure_pct_gdp": 0.83,
+      "patent_applications_residents": 7262,
+      "patent_applications_nonresidents": 27025,
+      "scientific_technical_articles": 51851,
+      "hightech_exports_pct_manufactured": 9.57,
+      "patent_applications_total": 34287
+    },
+    {
+      "year": 2010,
+      "rnd_expenditure_pct_gdp": 0.79,
+      "patent_applications_residents": 8853,
+      "patent_applications_nonresidents": 30909,
+      "scientific_technical_articles": 58296,
+      "hightech_exports_pct_manufactured": 7.73,
+      "patent_applications_total": 39762
+    },
+    {
+      "year": 2011,
+      "rnd_expenditure_pct_gdp": 0.76,
+      "patent_applications_residents": 8841,
+      "patent_applications_nonresidents": 33450,
+      "scientific_technical_articles": 69056,
+      "hightech_exports_pct_manufactured": 7.87,
+      "patent_applications_total": 42291
+    },
+    {
+      "year": 2012,
+      "rnd_expenditure_pct_gdp": 0.74,
+      "patent_applications_residents": 9553,
+      "patent_applications_nonresidents": 34402,
+      "scientific_technical_articles": 75559,
+      "hightech_exports_pct_manufactured": 7.7,
+      "patent_applications_total": 43955
+    },
+    {
+      "year": 2013,
+      "rnd_expenditure_pct_gdp": 0.71,
+      "patent_applications_residents": 10669,
+      "patent_applications_nonresidents": 32362,
+      "scientific_technical_articles": 80195,
+      "hightech_exports_pct_manufactured": 8.87,
+      "patent_applications_total": 43031
+    },
+    {
+      "year": 2014,
+      "rnd_expenditure_pct_gdp": 0.7,
+      "patent_applications_residents": 12040,
+      "patent_applications_nonresidents": 30814,
+      "scientific_technical_articles": 88316,
+      "hightech_exports_pct_manufactured": 9.22,
+      "patent_applications_total": 42854
+    },
+    {
+      "year": 2015,
+      "rnd_expenditure_pct_gdp": 0.69,
+      "patent_applications_residents": 12579,
+      "patent_applications_nonresidents": 33079,
+      "scientific_technical_articles": 94794,
+      "hightech_exports_pct_manufactured": 8.02,
+      "patent_applications_total": 45658
+    },
+    {
+      "year": 2016,
+      "rnd_expenditure_pct_gdp": 0.67,
+      "patent_applications_residents": 13199,
+      "patent_applications_nonresidents": 31858,
+      "scientific_technical_articles": 104740,
+      "hightech_exports_pct_manufactured": 7.66,
+      "patent_applications_total": 45057
+    },
+    {
+      "year": 2017,
+      "rnd_expenditure_pct_gdp": 0.67,
+      "patent_applications_residents": 14961,
+      "patent_applications_nonresidents": 31621,
+      "scientific_technical_articles": 115045,
+      "hightech_exports_pct_manufactured": 7.36,
+      "patent_applications_total": 46582
+    },
+    {
+      "year": 2018,
+      "rnd_expenditure_pct_gdp": 0.66,
+      "patent_applications_residents": 16289,
+      "patent_applications_nonresidents": 33766,
+      "scientific_technical_articles": 123053,
+      "hightech_exports_pct_manufactured": 9.04,
+      "patent_applications_total": 50055
+    },
+    {
+      "year": 2019,
+      "rnd_expenditure_pct_gdp": 0.66,
+      "patent_applications_residents": 19454,
+      "patent_applications_nonresidents": 34173,
+      "scientific_technical_articles": 128580,
+      "hightech_exports_pct_manufactured": 10.22,
+      "patent_applications_total": 53627
+    },
+    {
+      "year": 2020,
+      "rnd_expenditure_pct_gdp": 0.65,
+      "patent_applications_residents": 23141,
+      "patent_applications_nonresidents": 33630,
+      "scientific_technical_articles": 145711,
+      "hightech_exports_pct_manufactured": 11.03,
+      "patent_applications_total": 56771
+    },
+    {
+      "year": 2021,
+      "rnd_expenditure_pct_gdp": "",
+      "patent_applications_residents": 26267,
+      "patent_applications_nonresidents": 35306,
+      "scientific_technical_articles": 173096,
+      "hightech_exports_pct_manufactured": 10.21,
+      "patent_applications_total": 61573
+    },
+    {
+      "year": 2022,
+      "rnd_expenditure_pct_gdp": "",
+      "patent_applications_residents": 38551,
+      "patent_applications_nonresidents": 38517,
+      "scientific_technical_articles": 200488,
+      "hightech_exports_pct_manufactured": 12.68,
+      "patent_applications_total": 77068
+    },
+    {
+      "year": 2023,
+      "rnd_expenditure_pct_gdp": "",
+      "patent_applications_residents": 49860,
+      "patent_applications_nonresidents": 40438,
+      "scientific_technical_articles": 228174,
+      "hightech_exports_pct_manufactured": 14.93,
+      "patent_applications_total": 90298
+    }
+  ],
+  "meta": {
+    "title": "भारत में अनुसंधान एवं विकास, पेटेंट आवेदन और वैज्ञानिक प्रकाशन — वर्षवार (1996–2023) - Free Download",
+    "description": "भारत में अनुसंधान एवं विकास (R&D) पर व्यय (जीडीपी का %), निवासी और अनिवासी आवेदकों द्वारा दायर पेटेंट आवेदन, कुल पेटेंट आवेदन, वैज्ञानिक एवं तकनीकी पत्रिकाओं में प्रकाशित लेखों की संख्या तथा विनिर्मित निर्यात में उच्च-प्रौद्योगिकी निर्यात का हिस्सा (%), वर्ष के अनुसार — विश्व बैंक (यूनेस्को, WIPO, NSF) के आँकड़े। जिन वर्षों के आँकड़े उपलब्ध नहीं हैं वे रिक्त हैं। Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में अनुसंधान एवं विकास, पेटेंट आवेदन और वैज्ञानिक प्रकाशन — वर्षवार (1996–2023) | ListBase",
+    "seo_description": "Download भारत में अनुसंधान एवं विकास, पेटेंट आवेदन और वैज्ञानिक प्रकाशन — वर्षवार (1996–2023) — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/IP.PAT.RESD?locations=IN"
+    ]
+  }
+}

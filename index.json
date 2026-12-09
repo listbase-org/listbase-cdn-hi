@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-08T02:16:08.107Z",
-  "total_datasets": 558,
-  "total_records": 2019329,
+  "generated": "2026-12-09T02:29:41.398Z",
+  "total_datasets": 559,
+  "total_records": 2019357,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -12621,6 +12621,34 @@
         "xlsx": {
           "name": "hi-bharat-ke-jwalamukhi_HI.xlsx",
           "size": 7622
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-mein-anusandhan-patent-aur-vaigyanik-prakashan-varshvar",
+      "name": "भारत में अनुसंधान एवं विकास, पेटेंट आवेदन और वैज्ञानिक प्रकाशन — वर्षवार (1996–2023)",
+      "category": "science",
+      "record_count": 28,
+      "columns": [
+        "year",
+        "rnd_expenditure_pct_gdp",
+        "patent_applications_residents",
+        "patent_applications_nonresidents",
+        "scientific_technical_articles",
+        "hightech_exports_pct_manufactured",
+        "patent_applications_total"
+      ],
+      "source": "https://data.worldbank.org/indicator/IP.PAT.RESD?locations=IN",
+      "updated": "2026-12",
+      "size": 13030,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-mein-anusandhan-patent-aur-vaigyanik-prakashan-varshvar_HI.csv",
+          "size": 1598
+        },
+        "xlsx": {
+          "name": "hi-bharat-mein-anusandhan-patent-aur-vaigyanik-prakashan-varshvar_HI.xlsx",
+          "size": 8086
         }
       }
     },

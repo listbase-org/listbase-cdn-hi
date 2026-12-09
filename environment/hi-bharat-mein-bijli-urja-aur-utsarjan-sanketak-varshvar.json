@@ -1,0 +1,423 @@
+{
+  "id": "hi-bharat-mein-bijli-urja-aur-utsarjan-sanketak-varshvar",
+  "name": "भारत में बिजली पहुँच, ऊर्जा उपयोग और उत्सर्जन संकेतक — वर्षवार (1993–2024)",
+  "title": "भारत में बिजली पहुँच, ऊर्जा उपयोग और उत्सर्जन संकेतक — वर्षवार (1993–2024)",
+  "description": "भारत में बिजली तक पहुँच वाली जनसंख्या (%), अंतिम ऊर्जा खपत में नवीकरणीय ऊर्जा का हिस्सा (%), कुल बिजली उत्पादन में नवीकरणीय स्रोतों और कोयले का हिस्सा (%), प्रति व्यक्ति CO₂ उत्सर्जन (टन), कुल ग्रीनहाउस गैस उत्सर्जन (मेगाटन CO₂ समतुल्य), प्रति व्यक्ति ऊर्जा उपयोग (किग्रा तेल समतुल्य) और PM2.5 वायु प्रदूषण का औसत स्तर (µg/m³), वर्ष के अनुसार — विश्व बैंक के आँकड़े। जिन वर्षों के आँकड़े उपलब्ध नहीं हैं वे रिक्त हैं।",
+  "category": "environment",
+  "source": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IN",
+  "source_url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IN",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "access_to_electricity_pct",
+      "label": "Access To Electricity Pct",
+      "type": "number"
+    },
+    {
+      "key": "renewable_share_final_energy_pct",
+      "label": "Renewable Share Final Energy Pct",
+      "type": "number"
+    },
+    {
+      "key": "renewable_share_electricity_output_pct",
+      "label": "Renewable Share Electricity Output Pct",
+      "type": "number"
+    },
+    {
+      "key": "electricity_from_coal_pct",
+      "label": "Electricity From Coal Pct",
+      "type": "number"
+    },
+    {
+      "key": "co2_per_capita_t",
+      "label": "Co2 Per Capita T",
+      "type": "number"
+    },
+    {
+      "key": "ghg_total_mt_co2e",
+      "label": "Ghg Total Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "energy_use_per_capita_kgoe",
+      "label": "Energy Use Per Capita Kgoe",
+      "type": "number"
+    },
+    {
+      "key": "pm25_mean_exposure",
+      "label": "Pm25 Mean Exposure",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1993,
+      "access_to_electricity_pct": 50.9,
+      "renewable_share_final_energy_pct": 51.5,
+      "renewable_share_electricity_output_pct": 19.8,
+      "electricity_from_coal_pct": 70.3,
+      "co2_per_capita_t": 0.76,
+      "ghg_total_mt_co2e": 1478.1,
+      "energy_use_per_capita_kgoe": 339,
+      "pm25_mean_exposure": 50.08
+    },
+    {
+      "year": 1994,
+      "access_to_electricity_pct": 49.81,
+      "renewable_share_final_energy_pct": 50.5,
+      "renewable_share_electricity_output_pct": 21.5,
+      "electricity_from_coal_pct": 68.01,
+      "co2_per_capita_t": 0.79,
+      "ghg_total_mt_co2e": 1532.7,
+      "energy_use_per_capita_kgoe": 347.8,
+      "pm25_mean_exposure": 50.03
+    },
+    {
+      "year": 1995,
+      "access_to_electricity_pct": 51.41,
+      "renewable_share_final_energy_pct": 49.5,
+      "renewable_share_electricity_output_pct": 17.49,
+      "electricity_from_coal_pct": 70.26,
+      "co2_per_capita_t": 0.83,
+      "ghg_total_mt_co2e": 1596.7,
+      "energy_use_per_capita_kgoe": 361.6,
+      "pm25_mean_exposure": 48
+    },
+    {
+      "year": 1996,
+      "access_to_electricity_pct": 53,
+      "renewable_share_final_energy_pct": 49.1,
+      "renewable_share_electricity_output_pct": 15.99,
+      "electricity_from_coal_pct": 70.9,
+      "co2_per_capita_t": 0.85,
+      "ghg_total_mt_co2e": 1644.4,
+      "energy_use_per_capita_kgoe": 367.7,
+      "pm25_mean_exposure": 49.95
+    },
+    {
+      "year": 1997,
+      "access_to_electricity_pct": 54.59,
+      "renewable_share_final_energy_pct": 47.9,
+      "renewable_share_electricity_output_pct": 16.25,
+      "electricity_from_coal_pct": 69.42,
+      "co2_per_capita_t": 0.88,
+      "ghg_total_mt_co2e": 1701,
+      "energy_use_per_capita_kgoe": 376.2,
+      "pm25_mean_exposure": 49.9
+    },
+    {
+      "year": 1998,
+      "access_to_electricity_pct": 56.18,
+      "renewable_share_final_energy_pct": 48,
+      "renewable_share_electricity_output_pct": 16.93,
+      "electricity_from_coal_pct": 67.25,
+      "co2_per_capita_t": 0.88,
+      "ghg_total_mt_co2e": 1731.4,
+      "energy_use_per_capita_kgoe": 378.3,
+      "pm25_mean_exposure": 49.86
+    },
+    {
+      "year": 1999,
+      "access_to_electricity_pct": 60.1,
+      "renewable_share_final_energy_pct": 47.1,
+      "renewable_share_electricity_output_pct": 15.52,
+      "electricity_from_coal_pct": 67.7,
+      "co2_per_capita_t": 0.93,
+      "ghg_total_mt_co2e": 1800.7,
+      "energy_use_per_capita_kgoe": 393,
+      "pm25_mean_exposure": 49.81
+    },
+    {
+      "year": 2000,
+      "access_to_electricity_pct": 60.3,
+      "renewable_share_final_energy_pct": 46.9,
+      "renewable_share_electricity_output_pct": 14.04,
+      "electricity_from_coal_pct": 68.89,
+      "co2_per_capita_t": 0.94,
+      "ghg_total_mt_co2e": 1835.6,
+      "energy_use_per_capita_kgoe": 394.9,
+      "pm25_mean_exposure": 50.76
+    },
+    {
+      "year": 2001,
+      "access_to_electricity_pct": 62,
+      "renewable_share_final_energy_pct": 47.1,
+      "renewable_share_electricity_output_pct": 13.62,
+      "electricity_from_coal_pct": 69.89,
+      "co2_per_capita_t": 0.94,
+      "ghg_total_mt_co2e": 1859.5,
+      "energy_use_per_capita_kgoe": 393.4,
+      "pm25_mean_exposure": 50.45
+    },
+    {
+      "year": 2002,
+      "access_to_electricity_pct": 62.3,
+      "renewable_share_final_energy_pct": 45.8,
+      "renewable_share_electricity_output_pct": 12.8,
+      "electricity_from_coal_pct": 70.21,
+      "co2_per_capita_t": 0.96,
+      "ghg_total_mt_co2e": 1888.2,
+      "energy_use_per_capita_kgoe": 397.3,
+      "pm25_mean_exposure": 51.25
+    },
+    {
+      "year": 2003,
+      "access_to_electricity_pct": 65.4,
+      "renewable_share_final_energy_pct": 45.6,
+      "renewable_share_electricity_output_pct": 11.52,
+      "electricity_from_coal_pct": 68.44,
+      "co2_per_capita_t": 0.97,
+      "ghg_total_mt_co2e": 1938.2,
+      "energy_use_per_capita_kgoe": 399.7,
+      "pm25_mean_exposure": 52.51
+    },
+    {
+      "year": 2004,
+      "access_to_electricity_pct": 64.4,
+      "renewable_share_final_energy_pct": 44.9,
+      "renewable_share_electricity_output_pct": 12.87,
+      "electricity_from_coal_pct": 68.12,
+      "co2_per_capita_t": 1.03,
+      "ghg_total_mt_co2e": 2040.8,
+      "energy_use_per_capita_kgoe": 415.5,
+      "pm25_mean_exposure": 50.84
+    },
+    {
+      "year": 2005,
+      "access_to_electricity_pct": 68.8,
+      "renewable_share_final_energy_pct": 44.2,
+      "renewable_share_electricity_output_pct": 14.37,
+      "electricity_from_coal_pct": 67.27,
+      "co2_per_capita_t": 1.05,
+      "ghg_total_mt_co2e": 2111.7,
+      "energy_use_per_capita_kgoe": 424.9,
+      "pm25_mean_exposure": 51.34
+    },
+    {
+      "year": 2006,
+      "access_to_electricity_pct": 67.9,
+      "renewable_share_final_energy_pct": 43.2,
+      "renewable_share_electricity_output_pct": 15.97,
+      "electricity_from_coal_pct": 67.04,
+      "co2_per_capita_t": 1.11,
+      "ghg_total_mt_co2e": 2216.2,
+      "energy_use_per_capita_kgoe": 441.4,
+      "pm25_mean_exposure": 49.25
+    },
+    {
+      "year": 2007,
+      "access_to_electricity_pct": 72.3,
+      "renewable_share_final_energy_pct": 41.5,
+      "renewable_share_electricity_output_pct": 16.91,
+      "electricity_from_coal_pct": 65.82,
+      "co2_per_capita_t": 1.19,
+      "ghg_total_mt_co2e": 2359.3,
+      "energy_use_per_capita_kgoe": 460.6,
+      "pm25_mean_exposure": 49.45
+    },
+    {
+      "year": 2008,
+      "access_to_electricity_pct": 74.1,
+      "renewable_share_final_energy_pct": 39.4,
+      "renewable_share_electricity_output_pct": 17.12,
+      "electricity_from_coal_pct": 68.35,
+      "co2_per_capita_t": 1.26,
+      "ghg_total_mt_co2e": 2486.4,
+      "energy_use_per_capita_kgoe": 479.5,
+      "pm25_mean_exposure": 51.27
+    },
+    {
+      "year": 2009,
+      "access_to_electricity_pct": 75,
+      "renewable_share_final_energy_pct": 37.4,
+      "renewable_share_electricity_output_pct": 15.36,
+      "electricity_from_coal_pct": 67.32,
+      "co2_per_capita_t": 1.32,
+      "ghg_total_mt_co2e": 2595.4,
+      "energy_use_per_capita_kgoe": 510.9,
+      "pm25_mean_exposure": 52.26
+    },
+    {
+      "year": 2010,
+      "access_to_electricity_pct": 76.3,
+      "renewable_share_final_energy_pct": 36.2,
+      "renewable_share_electricity_output_pct": 14.95,
+      "electricity_from_coal_pct": 67.73,
+      "co2_per_capita_t": 1.39,
+      "ghg_total_mt_co2e": 2722.6,
+      "energy_use_per_capita_kgoe": 533.5,
+      "pm25_mean_exposure": 51.72
+    },
+    {
+      "year": 2011,
+      "access_to_electricity_pct": 79.5,
+      "renewable_share_final_energy_pct": 35,
+      "renewable_share_electricity_output_pct": 15.32,
+      "electricity_from_coal_pct": 67.78,
+      "co2_per_capita_t": 1.46,
+      "ghg_total_mt_co2e": 2858.5,
+      "energy_use_per_capita_kgoe": 546.9,
+      "pm25_mean_exposure": 55.03
+    },
+    {
+      "year": 2012,
+      "access_to_electricity_pct": 79.9,
+      "renewable_share_final_energy_pct": 34.8,
+      "renewable_share_electricity_output_pct": 16.26,
+      "electricity_from_coal_pct": 72.24,
+      "co2_per_capita_t": 1.58,
+      "ghg_total_mt_co2e": 3037.5,
+      "energy_use_per_capita_kgoe": 574,
+      "pm25_mean_exposure": 53.02
+    },
+    {
+      "year": 2013,
+      "access_to_electricity_pct": 83.1,
+      "renewable_share_final_energy_pct": 34.9,
+      "renewable_share_electricity_output_pct": 15.31,
+      "electricity_from_coal_pct": 73.1,
+      "co2_per_capita_t": 1.6,
+      "ghg_total_mt_co2e": 3074.1,
+      "energy_use_per_capita_kgoe": 578.4,
+      "pm25_mean_exposure": 52.27
+    },
+    {
+      "year": 2014,
+      "access_to_electricity_pct": 85.1,
+      "renewable_share_final_energy_pct": 33.9,
+      "renewable_share_electricity_output_pct": 15.88,
+      "electricity_from_coal_pct": 74.85,
+      "co2_per_capita_t": 1.71,
+      "ghg_total_mt_co2e": 3254.3,
+      "energy_use_per_capita_kgoe": 611.4,
+      "pm25_mean_exposure": 51.69
+    },
+    {
+      "year": 2015,
+      "access_to_electricity_pct": 88,
+      "renewable_share_final_energy_pct": 33.4,
+      "renewable_share_electricity_output_pct": 14.9,
+      "electricity_from_coal_pct": 76.02,
+      "co2_per_capita_t": 1.72,
+      "ghg_total_mt_co2e": 3310.5,
+      "energy_use_per_capita_kgoe": 621.4,
+      "pm25_mean_exposure": 51.44
+    },
+    {
+      "year": 2016,
+      "access_to_electricity_pct": 89.6,
+      "renewable_share_final_energy_pct": 33,
+      "renewable_share_electricity_output_pct": 13.6,
+      "electricity_from_coal_pct": 75.49,
+      "co2_per_capita_t": 1.72,
+      "ghg_total_mt_co2e": 3353.9,
+      "energy_use_per_capita_kgoe": 626.6,
+      "pm25_mean_exposure": 54.42
+    },
+    {
+      "year": 2017,
+      "access_to_electricity_pct": 91.8,
+      "renewable_share_final_energy_pct": 32.5,
+      "renewable_share_electricity_output_pct": 14.16,
+      "electricity_from_coal_pct": 74.87,
+      "co2_per_capita_t": 1.8,
+      "ghg_total_mt_co2e": 3495.5,
+      "energy_use_per_capita_kgoe": 646.6,
+      "pm25_mean_exposure": 55.17
+    },
+    {
+      "year": 2018,
+      "access_to_electricity_pct": 95.7,
+      "renewable_share_final_energy_pct": 32.9,
+      "renewable_share_electricity_output_pct": 15.01,
+      "electricity_from_coal_pct": 75,
+      "co2_per_capita_t": 1.86,
+      "ghg_total_mt_co2e": 3634.4,
+      "energy_use_per_capita_kgoe": 665.9,
+      "pm25_mean_exposure": 56.68
+    },
+    {
+      "year": 2019,
+      "access_to_electricity_pct": 95.9,
+      "renewable_share_final_energy_pct": 33.5,
+      "renewable_share_electricity_output_pct": 16.83,
+      "electricity_from_coal_pct": 72.87,
+      "co2_per_capita_t": 1.84,
+      "ghg_total_mt_co2e": 3641.3,
+      "energy_use_per_capita_kgoe": 663.7,
+      "pm25_mean_exposure": 53.6
+    },
+    {
+      "year": 2020,
+      "access_to_electricity_pct": 96.5,
+      "renewable_share_final_energy_pct": 36.1,
+      "renewable_share_electricity_output_pct": 19.76,
+      "electricity_from_coal_pct": 71.37,
+      "co2_per_capita_t": 1.68,
+      "ghg_total_mt_co2e": 3461.1,
+      "energy_use_per_capita_kgoe": 627.9,
+      "pm25_mean_exposure": 52.19
+    },
+    {
+      "year": 2021,
+      "access_to_electricity_pct": 99.6,
+      "renewable_share_final_energy_pct": 34.9,
+      "renewable_share_electricity_output_pct": 19.13,
+      "electricity_from_coal_pct": 71.48,
+      "co2_per_capita_t": 1.84,
+      "ghg_total_mt_co2e": 3719.6,
+      "energy_use_per_capita_kgoe": 677.2,
+      "pm25_mean_exposure": 55.62
+    },
+    {
+      "year": 2022,
+      "access_to_electricity_pct": 99.2,
+      "renewable_share_final_energy_pct": "",
+      "renewable_share_electricity_output_pct": "",
+      "electricity_from_coal_pct": 71.65,
+      "co2_per_capita_t": 1.97,
+      "ghg_total_mt_co2e": 3961.5,
+      "energy_use_per_capita_kgoe": 725.9,
+      "pm25_mean_exposure": 50.66
+    },
+    {
+      "year": 2023,
+      "access_to_electricity_pct": 99.5,
+      "renewable_share_final_energy_pct": "",
+      "renewable_share_electricity_output_pct": "",
+      "electricity_from_coal_pct": 73.73,
+      "co2_per_capita_t": 2.1,
+      "ghg_total_mt_co2e": 4206.3,
+      "energy_use_per_capita_kgoe": 764.8,
+      "pm25_mean_exposure": 54.05
+    },
+    {
+      "year": 2024,
+      "access_to_electricity_pct": 99.9,
+      "renewable_share_final_energy_pct": "",
+      "renewable_share_electricity_output_pct": "",
+      "electricity_from_coal_pct": 72.3,
+      "co2_per_capita_t": 2.17,
+      "ghg_total_mt_co2e": 4371.2,
+      "energy_use_per_capita_kgoe": 776.5,
+      "pm25_mean_exposure": ""
+    }
+  ],
+  "meta": {
+    "title": "भारत में बिजली पहुँच, ऊर्जा उपयोग और उत्सर्जन संकेतक — वर्षवार (1993–2024) - Free Download",
+    "description": "भारत में बिजली तक पहुँच वाली जनसंख्या (%), अंतिम ऊर्जा खपत में नवीकरणीय ऊर्जा का हिस्सा (%), कुल बिजली उत्पादन में नवीकरणीय स्रोतों और कोयले का हिस्सा (%), प्रति व्यक्ति CO₂ उत्सर्जन (टन), कुल ग्रीनहाउस गैस उत्सर्जन (मेगाटन CO₂ समतुल्य), प्रति व्यक्ति ऊर्जा उपयोग (किग्रा तेल समतुल्य) और PM2.5 वायु प्रदूषण का औसत स्तर (µg/m³), वर्ष के अनुसार — विश्व बैंक के आँकड़े। जिन वर्षों के आँकड़े उपलब्ध नहीं हैं वे रिक्त हैं। Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में बिजली पहुँच, ऊर्जा उपयोग और उत्सर्जन संकेतक — वर्षवार (1993–2024) | ListBase",
+    "seo_description": "Download भारत में बिजली पहुँच, ऊर्जा उपयोग और उत्सर्जन संकेतक — वर्षवार (1993–2024) — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IN"
+    ]
+  }
+}

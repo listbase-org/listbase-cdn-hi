@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-09T02:29:41.398Z",
-  "total_datasets": 559,
-  "total_records": 2019357,
+  "generated": "2026-12-09T02:29:52.761Z",
+  "total_datasets": 560,
+  "total_records": 2019389,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -1610,6 +1610,36 @@
         "xlsx": {
           "name": "hi-bharat-ke-vanyajeev-abhayaranya_HI.xlsx",
           "size": 20352
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-mein-bijli-urja-aur-utsarjan-sanketak-varshvar",
+      "name": "भारत में बिजली पहुँच, ऊर्जा उपयोग और उत्सर्जन संकेतक — वर्षवार (1993–2024)",
+      "category": "environment",
+      "record_count": 32,
+      "columns": [
+        "year",
+        "access_to_electricity_pct",
+        "renewable_share_final_energy_pct",
+        "renewable_share_electricity_output_pct",
+        "electricity_from_coal_pct",
+        "co2_per_capita_t",
+        "ghg_total_mt_co2e",
+        "energy_use_per_capita_kgoe",
+        "pm25_mean_exposure"
+      ],
+      "source": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IN",
+      "updated": "2026-12",
+      "size": 16445,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-mein-bijli-urja-aur-utsarjan-sanketak-varshvar_HI.csv",
+          "size": 2367
+        },
+        "xlsx": {
+          "name": "hi-bharat-mein-bijli-urja-aur-utsarjan-sanketak-varshvar_HI.xlsx",
+          "size": 8655
         }
       }
     },

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-09T02:29:52.761Z",
-  "total_datasets": 560,
-  "total_records": 2019389,
+  "generated": "2026-12-09T02:43:23.817Z",
+  "total_datasets": 561,
+  "total_records": 2019419,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "history",
@@ -6880,6 +6880,36 @@
         "xlsx": {
           "name": "hi-assam-nfhs-5-jila_HI.xlsx",
           "size": 152995
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-mein-tikakaran-aur-swasthya-sanketak-varshvar",
+      "name": "भारत में टीकाकरण, स्वास्थ्य व्यय और मातृ-शिशु स्वास्थ्य संकेतक — वर्षवार (1995–2024)",
+      "category": "health",
+      "record_count": 30,
+      "columns": [
+        "year",
+        "measles_immunization_pct",
+        "dpt_immunization_pct",
+        "hepb3_immunization_pct",
+        "health_expenditure_pct_gdp",
+        "out_of_pocket_pct_health_exp",
+        "maternal_mortality_per_100k_births",
+        "tb_incidence_per_100k",
+        "under5_mortality_per_1000"
+      ],
+      "source": "https://data.worldbank.org/indicator/SH.IMM.MEAS?locations=IN",
+      "updated": "2026-12",
+      "size": 15630,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-mein-tikakaran-aur-swasthya-sanketak-varshvar_HI.csv",
+          "size": 1798
+        },
+        "xlsx": {
+          "name": "hi-bharat-mein-tikakaran-aur-swasthya-sanketak-varshvar_HI.xlsx",
+          "size": 8292
         }
       }
     },

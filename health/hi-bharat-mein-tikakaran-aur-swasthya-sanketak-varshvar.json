@@ -1,0 +1,401 @@
+{
+  "id": "hi-bharat-mein-tikakaran-aur-swasthya-sanketak-varshvar",
+  "name": "भारत में टीकाकरण, स्वास्थ्य व्यय और मातृ-शिशु स्वास्थ्य संकेतक — वर्षवार (1995–2024)",
+  "title": "भारत में टीकाकरण, स्वास्थ्य व्यय और मातृ-शिशु स्वास्थ्य संकेतक — वर्षवार (1995–2024)",
+  "description": "भारत में 12–23 माह के बच्चों में खसरा, डीपीटी (DPT3) और हेपेटाइटिस-बी (HepB3) टीकाकरण दर (%), चालू स्वास्थ्य व्यय (जीडीपी का %), कुल स्वास्थ्य व्यय में जेब से किए गए ख़र्च का हिस्सा (%), मातृ मृत्यु अनुपात (प्रति 1 लाख जीवित जन्म), क्षय रोग (टीबी) की घटना दर (प्रति 1 लाख जनसंख्या) और पाँच वर्ष से कम आयु के बच्चों की मृत्यु दर (प्रति 1000 जीवित जन्म), वर्ष के अनुसार — विश्व बैंक (WHO/UNICEF) के आँकड़े। जिन वर्षों के आँकड़े उपलब्ध नहीं हैं वे रिक्त हैं।",
+  "category": "health",
+  "source": "https://data.worldbank.org/indicator/SH.IMM.MEAS?locations=IN",
+  "source_url": "https://data.worldbank.org/indicator/SH.IMM.MEAS?locations=IN",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "measles_immunization_pct",
+      "label": "Measles Immunization Pct",
+      "type": "number"
+    },
+    {
+      "key": "dpt_immunization_pct",
+      "label": "Dpt Immunization Pct",
+      "type": "number"
+    },
+    {
+      "key": "hepb3_immunization_pct",
+      "label": "Hepb3 Immunization Pct",
+      "type": "number"
+    },
+    {
+      "key": "health_expenditure_pct_gdp",
+      "label": "Health Expenditure Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "out_of_pocket_pct_health_exp",
+      "label": "Out Of Pocket Pct Health Exp",
+      "type": "number"
+    },
+    {
+      "key": "maternal_mortality_per_100k_births",
+      "label": "Maternal Mortality Per 100k Births",
+      "type": "number"
+    },
+    {
+      "key": "tb_incidence_per_100k",
+      "label": "Tb Incidence Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "under5_mortality_per_1000",
+      "label": "Under5 Mortality Per 1000",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1995,
+      "measles_immunization_pct": 72,
+      "dpt_immunization_pct": 71,
+      "hepb3_immunization_pct": "",
+      "health_expenditure_pct_gdp": "",
+      "out_of_pocket_pct_health_exp": "",
+      "maternal_mortality_per_100k_births": 437,
+      "tb_incidence_per_100k": "",
+      "under5_mortality_per_1000": 109.7
+    },
+    {
+      "year": 1996,
+      "measles_immunization_pct": 66,
+      "dpt_immunization_pct": 66,
+      "hepb3_immunization_pct": "",
+      "health_expenditure_pct_gdp": "",
+      "out_of_pocket_pct_health_exp": "",
+      "maternal_mortality_per_100k_births": 422,
+      "tb_incidence_per_100k": "",
+      "under5_mortality_per_1000": 106.2
+    },
+    {
+      "year": 1997,
+      "measles_immunization_pct": 55,
+      "dpt_immunization_pct": 62,
+      "hepb3_immunization_pct": "",
+      "health_expenditure_pct_gdp": "",
+      "out_of_pocket_pct_health_exp": "",
+      "maternal_mortality_per_100k_births": 407,
+      "tb_incidence_per_100k": "",
+      "under5_mortality_per_1000": 102.7
+    },
+    {
+      "year": 1998,
+      "measles_immunization_pct": 53,
+      "dpt_immunization_pct": 61,
+      "hepb3_immunization_pct": "",
+      "health_expenditure_pct_gdp": "",
+      "out_of_pocket_pct_health_exp": "",
+      "maternal_mortality_per_100k_births": 393,
+      "tb_incidence_per_100k": "",
+      "under5_mortality_per_1000": 99.1
+    },
+    {
+      "year": 1999,
+      "measles_immunization_pct": 56,
+      "dpt_immunization_pct": 59,
+      "hepb3_immunization_pct": "",
+      "health_expenditure_pct_gdp": "",
+      "out_of_pocket_pct_health_exp": "",
+      "maternal_mortality_per_100k_births": 378,
+      "tb_incidence_per_100k": "",
+      "under5_mortality_per_1000": 95.4
+    },
+    {
+      "year": 2000,
+      "measles_immunization_pct": 56,
+      "dpt_immunization_pct": 58,
+      "hepb3_immunization_pct": "",
+      "health_expenditure_pct_gdp": 4.11,
+      "out_of_pocket_pct_health_exp": 71.7,
+      "maternal_mortality_per_100k_births": 362,
+      "tb_incidence_per_100k": 322,
+      "under5_mortality_per_1000": 91.8
+    },
+    {
+      "year": 2001,
+      "measles_immunization_pct": 57,
+      "dpt_immunization_pct": 59,
+      "hepb3_immunization_pct": "",
+      "health_expenditure_pct_gdp": 4.34,
+      "out_of_pocket_pct_health_exp": 74.11,
+      "maternal_mortality_per_100k_births": 349,
+      "tb_incidence_per_100k": 321,
+      "under5_mortality_per_1000": 88.1
+    },
+    {
+      "year": 2002,
+      "measles_immunization_pct": 56,
+      "dpt_immunization_pct": 59,
+      "hepb3_immunization_pct": "",
+      "health_expenditure_pct_gdp": 4.31,
+      "out_of_pocket_pct_health_exp": 73.37,
+      "maternal_mortality_per_100k_births": 330,
+      "tb_incidence_per_100k": 320,
+      "under5_mortality_per_1000": 84.6
+    },
+    {
+      "year": 2003,
+      "measles_immunization_pct": 60,
+      "dpt_immunization_pct": 61,
+      "hepb3_immunization_pct": "",
+      "health_expenditure_pct_gdp": 4.08,
+      "out_of_pocket_pct_health_exp": 73.42,
+      "maternal_mortality_per_100k_births": 313,
+      "tb_incidence_per_100k": 318,
+      "under5_mortality_per_1000": 81.1
+    },
+    {
+      "year": 2004,
+      "measles_immunization_pct": 64,
+      "dpt_immunization_pct": 63,
+      "hepb3_immunization_pct": 6,
+      "health_expenditure_pct_gdp": 4.03,
+      "out_of_pocket_pct_health_exp": 72.48,
+      "maternal_mortality_per_100k_births": 296,
+      "tb_incidence_per_100k": 315,
+      "under5_mortality_per_1000": 77.7
+    },
+    {
+      "year": 2005,
+      "measles_immunization_pct": 68,
+      "dpt_immunization_pct": 65,
+      "hepb3_immunization_pct": 8,
+      "health_expenditure_pct_gdp": 3.86,
+      "out_of_pocket_pct_health_exp": 73.15,
+      "maternal_mortality_per_100k_births": 277,
+      "tb_incidence_per_100k": 311,
+      "under5_mortality_per_1000": 74.3
+    },
+    {
+      "year": 2006,
+      "measles_immunization_pct": 69,
+      "dpt_immunization_pct": 65,
+      "hepb3_immunization_pct": 6,
+      "health_expenditure_pct_gdp": 3.67,
+      "out_of_pocket_pct_health_exp": 72.26,
+      "maternal_mortality_per_100k_births": 258,
+      "tb_incidence_per_100k": 305,
+      "under5_mortality_per_1000": 71
+    },
+    {
+      "year": 2007,
+      "measles_immunization_pct": 70,
+      "dpt_immunization_pct": 64,
+      "hepb3_immunization_pct": 6,
+      "health_expenditure_pct_gdp": 3.58,
+      "out_of_pocket_pct_health_exp": 70.82,
+      "maternal_mortality_per_100k_births": 240,
+      "tb_incidence_per_100k": 298,
+      "under5_mortality_per_1000": 67.8
+    },
+    {
+      "year": 2008,
+      "measles_immunization_pct": 72,
+      "dpt_immunization_pct": 70,
+      "hepb3_immunization_pct": 29,
+      "health_expenditure_pct_gdp": 3.59,
+      "out_of_pocket_pct_health_exp": 69.15,
+      "maternal_mortality_per_100k_births": 223,
+      "tb_incidence_per_100k": 291,
+      "under5_mortality_per_1000": 64.5
+    },
+    {
+      "year": 2009,
+      "measles_immunization_pct": 78,
+      "dpt_immunization_pct": 74,
+      "hepb3_immunization_pct": 37,
+      "health_expenditure_pct_gdp": 3.55,
+      "out_of_pocket_pct_health_exp": 66.76,
+      "maternal_mortality_per_100k_births": 205,
+      "tb_incidence_per_100k": 283,
+      "under5_mortality_per_1000": 61.2
+    },
+    {
+      "year": 2010,
+      "measles_immunization_pct": 82,
+      "dpt_immunization_pct": 79,
+      "hepb3_immunization_pct": 38,
+      "health_expenditure_pct_gdp": 3.34,
+      "out_of_pocket_pct_health_exp": 65.18,
+      "maternal_mortality_per_100k_births": 188,
+      "tb_incidence_per_100k": 276,
+      "under5_mortality_per_1000": 58.1
+    },
+    {
+      "year": 2011,
+      "measles_immunization_pct": 84,
+      "dpt_immunization_pct": 82,
+      "hepb3_immunization_pct": 44,
+      "health_expenditure_pct_gdp": 3.25,
+      "out_of_pocket_pct_health_exp": 62.22,
+      "maternal_mortality_per_100k_births": 173,
+      "tb_incidence_per_100k": 268,
+      "under5_mortality_per_1000": 55
+    },
+    {
+      "year": 2012,
+      "measles_immunization_pct": 83,
+      "dpt_immunization_pct": 82,
+      "hepb3_immunization_pct": 70,
+      "health_expenditure_pct_gdp": 3.33,
+      "out_of_pocket_pct_health_exp": 63,
+      "maternal_mortality_per_100k_births": 160,
+      "tb_incidence_per_100k": 258,
+      "under5_mortality_per_1000": 52
+    },
+    {
+      "year": 2013,
+      "measles_immunization_pct": 83,
+      "dpt_immunization_pct": 83,
+      "hepb3_immunization_pct": 67,
+      "health_expenditure_pct_gdp": 3.75,
+      "out_of_pocket_pct_health_exp": 69.07,
+      "maternal_mortality_per_100k_births": 148,
+      "tb_incidence_per_100k": 248,
+      "under5_mortality_per_1000": 49.1
+    },
+    {
+      "year": 2014,
+      "measles_immunization_pct": 85,
+      "dpt_immunization_pct": 85,
+      "hepb3_immunization_pct": 77,
+      "health_expenditure_pct_gdp": 3.62,
+      "out_of_pocket_pct_health_exp": 67.01,
+      "maternal_mortality_per_100k_births": 137,
+      "tb_incidence_per_100k": 243,
+      "under5_mortality_per_1000": 46.4
+    },
+    {
+      "year": 2015,
+      "measles_immunization_pct": 87,
+      "dpt_immunization_pct": 87,
+      "hepb3_immunization_pct": 87,
+      "health_expenditure_pct_gdp": 3.6,
+      "out_of_pocket_pct_health_exp": 64.66,
+      "maternal_mortality_per_100k_births": 129,
+      "tb_incidence_per_100k": 237,
+      "under5_mortality_per_1000": 43.7
+    },
+    {
+      "year": 2016,
+      "measles_immunization_pct": 88,
+      "dpt_immunization_pct": 88,
+      "hepb3_immunization_pct": 88,
+      "health_expenditure_pct_gdp": 3.5,
+      "out_of_pocket_pct_health_exp": 63.21,
+      "maternal_mortality_per_100k_births": 121,
+      "tb_incidence_per_100k": 225,
+      "under5_mortality_per_1000": 41.3
+    },
+    {
+      "year": 2017,
+      "measles_immunization_pct": 90,
+      "dpt_immunization_pct": 89,
+      "hepb3_immunization_pct": 89,
+      "health_expenditure_pct_gdp": 2.94,
+      "out_of_pocket_pct_health_exp": 55.11,
+      "maternal_mortality_per_100k_births": 113,
+      "tb_incidence_per_100k": 217,
+      "under5_mortality_per_1000": 39
+    },
+    {
+      "year": 2018,
+      "measles_immunization_pct": 93,
+      "dpt_immunization_pct": 90,
+      "hepb3_immunization_pct": 90,
+      "health_expenditure_pct_gdp": 2.86,
+      "out_of_pocket_pct_health_exp": 53.23,
+      "maternal_mortality_per_100k_births": 107,
+      "tb_incidence_per_100k": 208,
+      "under5_mortality_per_1000": 36.9
+    },
+    {
+      "year": 2019,
+      "measles_immunization_pct": 95,
+      "dpt_immunization_pct": 91,
+      "hepb3_immunization_pct": 91,
+      "health_expenditure_pct_gdp": 2.95,
+      "out_of_pocket_pct_health_exp": 52,
+      "maternal_mortality_per_100k_births": 101,
+      "tb_incidence_per_100k": 202,
+      "under5_mortality_per_1000": 34.9
+    },
+    {
+      "year": 2020,
+      "measles_immunization_pct": 89,
+      "dpt_immunization_pct": 85,
+      "hepb3_immunization_pct": 85,
+      "health_expenditure_pct_gdp": 3.34,
+      "out_of_pocket_pct_health_exp": 49.51,
+      "maternal_mortality_per_100k_births": 101,
+      "tb_incidence_per_100k": 197,
+      "under5_mortality_per_1000": 33
+    },
+    {
+      "year": 2021,
+      "measles_immunization_pct": 89,
+      "dpt_immunization_pct": 85,
+      "hepb3_immunization_pct": 85,
+      "health_expenditure_pct_gdp": 3.35,
+      "out_of_pocket_pct_health_exp": 45.11,
+      "maternal_mortality_per_100k_births": 155,
+      "tb_incidence_per_100k": 196,
+      "under5_mortality_per_1000": 31.2
+    },
+    {
+      "year": 2022,
+      "measles_immunization_pct": 95,
+      "dpt_immunization_pct": 93,
+      "hepb3_immunization_pct": 93,
+      "health_expenditure_pct_gdp": 3.4,
+      "out_of_pocket_pct_health_exp": 44.54,
+      "maternal_mortality_per_100k_births": 90,
+      "tb_incidence_per_100k": 196,
+      "under5_mortality_per_1000": 29.5
+    },
+    {
+      "year": 2023,
+      "measles_immunization_pct": 93,
+      "dpt_immunization_pct": 91,
+      "hepb3_immunization_pct": 91,
+      "health_expenditure_pct_gdp": 3.34,
+      "out_of_pocket_pct_health_exp": 43.89,
+      "maternal_mortality_per_100k_births": 80,
+      "tb_incidence_per_100k": 192,
+      "under5_mortality_per_1000": 28
+    },
+    {
+      "year": 2024,
+      "measles_immunization_pct": 97,
+      "dpt_immunization_pct": 94,
+      "hepb3_immunization_pct": 94,
+      "health_expenditure_pct_gdp": "",
+      "out_of_pocket_pct_health_exp": "",
+      "maternal_mortality_per_100k_births": "",
+      "tb_incidence_per_100k": 187,
+      "under5_mortality_per_1000": 26.6
+    }
+  ],
+  "meta": {
+    "title": "भारत में टीकाकरण, स्वास्थ्य व्यय और मातृ-शिशु स्वास्थ्य संकेतक — वर्षवार (1995–2024) - Free Download",
+    "description": "भारत में 12–23 माह के बच्चों में खसरा, डीपीटी (DPT3) और हेपेटाइटिस-बी (HepB3) टीकाकरण दर (%), चालू स्वास्थ्य व्यय (जीडीपी का %), कुल स्वास्थ्य व्यय में जेब से किए गए ख़र्च का हिस्सा (%), मातृ मृत्यु अनुपात (प्रति 1 लाख जीवित जन्म), क्षय रोग (टीबी) की घटना दर (प्रति 1 लाख जनसंख्या) और पाँच वर्ष से कम आयु के बच्चों की मृत्यु दर (प्रति 1000 जीवित जन्म), वर्ष के अनुसार — विश्व बैंक (WHO/UNICEF) के आँकड़े। जिन वर्षों के आँकड़े उपलब्ध नहीं हैं वे रिक्त हैं। Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में टीकाकरण, स्वास्थ्य व्यय और मातृ-शिशु स्वास्थ्य संकेतक — वर्षवार (1995–2024) | ListBase",
+    "seo_description": "Download भारत में टीकाकरण, स्वास्थ्य व्यय और मातृ-शिशु स्वास्थ्य संकेतक — वर्षवार (1995–2024) — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/SH.IMM.MEAS?locations=IN"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-10T02:32:24.352Z",
-  "total_datasets": 563,
-  "total_records": 2019478,
+  "generated": "2026-12-10T02:40:20.662Z",
+  "total_datasets": 564,
+  "total_records": 2019569,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -13541,6 +13541,30 @@
         "xlsx": {
           "name": "hi-major-dhyanchand-khel-ratna-vijeta_HI.xlsx",
           "size": 8514
+        }
+      }
+    },
+    {
+      "id": "hi-ranji-trophy-vijeta-aur-upvijeta",
+      "name": "रणजी ट्रॉफी के विजेता और उपविजेता (1934–35 से 2025–26)",
+      "category": "sports",
+      "record_count": 91,
+      "columns": [
+        "satra",
+        "vijeta",
+        "upvijeta"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/रणजी_ट्रॉफी",
+      "updated": "2026-12",
+      "size": 14026,
+      "files": {
+        "csv": {
+          "name": "hi-ranji-trophy-vijeta-aur-upvijeta_HI.csv",
+          "size": 5299
+        },
+        "xlsx": {
+          "name": "hi-ranji-trophy-vijeta-aur-upvijeta_HI.xlsx",
+          "size": 9032
         }
       }
     },

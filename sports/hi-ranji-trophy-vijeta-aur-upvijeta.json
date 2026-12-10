@@ -1,0 +1,496 @@
+{
+  "id": "hi-ranji-trophy-vijeta-aur-upvijeta",
+  "name": "रणजी ट्रॉफी के विजेता और उपविजेता (1934–35 से 2025–26)",
+  "title": "रणजी ट्रॉफी के विजेता और उपविजेता (1934–35 से 2025–26)",
+  "description": "भारत की प्रमुख प्रथम श्रेणी घरेलू क्रिकेट प्रतियोगिता रणजी ट्रॉफी के प्रत्येक सत्र के विजेता और उपविजेता (फाइनल), 1934–35 से 2025–26 तक। 2020–21 सत्र कोविड-19 महामारी के कारण रद्द हुआ था। स्रोत: हिंदी विकिपीडिया (2018–19 तक) और अंग्रेज़ी विकिपीडिया (2019–20 से)।",
+  "category": "sports",
+  "source": "https://hi.wikipedia.org/wiki/रणजी_ट्रॉफी",
+  "source_url": "https://hi.wikipedia.org/wiki/रणजी_ट्रॉफी",
+  "updated": "2026-12",
+  "record_count": 91,
+  "columns": [
+    {
+      "key": "satra",
+      "label": "Satra",
+      "type": "string"
+    },
+    {
+      "key": "vijeta",
+      "label": "Vijeta",
+      "type": "string"
+    },
+    {
+      "key": "upvijeta",
+      "label": "Upvijeta",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "satra": "1934–35",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "उत्तर भारत"
+    },
+    {
+      "satra": "1935–36",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "मद्रास"
+    },
+    {
+      "satra": "1936–37",
+      "vijeta": "नवानगर",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "1937–38",
+      "vijeta": "हैदराबाद",
+      "upvijeta": "नवानगर"
+    },
+    {
+      "satra": "1938–39",
+      "vijeta": "बंगाल",
+      "upvijeta": "दक्षिणी पंजाब"
+    },
+    {
+      "satra": "1939–40",
+      "vijeta": "महाराष्ट्र",
+      "upvijeta": "संयुक्त प्रांत"
+    },
+    {
+      "satra": "1940–41",
+      "vijeta": "महाराष्ट्र",
+      "upvijeta": "मद्रास"
+    },
+    {
+      "satra": "1941–42",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "मैसूर"
+    },
+    {
+      "satra": "1942–43",
+      "vijeta": "बड़ौदा",
+      "upvijeta": "हैदराबाद"
+    },
+    {
+      "satra": "1943–44",
+      "vijeta": "पश्चिमी भारत",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "1944–45",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "होल्कर"
+    },
+    {
+      "satra": "1945–46",
+      "vijeta": "होल्कर",
+      "upvijeta": "बड़ौदा"
+    },
+    {
+      "satra": "1946–47",
+      "vijeta": "बड़ौदा",
+      "upvijeta": "होल्कर"
+    },
+    {
+      "satra": "1947–48",
+      "vijeta": "होल्कर",
+      "upvijeta": "बॉम्बे"
+    },
+    {
+      "satra": "1948–49",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "बड़ौदा"
+    },
+    {
+      "satra": "1949–50",
+      "vijeta": "बड़ौदा",
+      "upvijeta": "होल्कर"
+    },
+    {
+      "satra": "1950–51",
+      "vijeta": "होल्कर",
+      "upvijeta": "गुजरात"
+    },
+    {
+      "satra": "1951–52",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "होल्कर"
+    },
+    {
+      "satra": "1952–53",
+      "vijeta": "होल्कर",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "1953–54",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "होल्कर"
+    },
+    {
+      "satra": "1954–55",
+      "vijeta": "मद्रास",
+      "upvijeta": "होल्कर"
+    },
+    {
+      "satra": "1955–56",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "1956–57",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "सर्विसेस"
+    },
+    {
+      "satra": "1957–58",
+      "vijeta": "बड़ौदा",
+      "upvijeta": "सर्विसेस"
+    },
+    {
+      "satra": "1958–59",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "1959–60",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "मैसूर"
+    },
+    {
+      "satra": "1960–61",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "राजस्थान"
+    },
+    {
+      "satra": "1961–62",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "राजस्थान"
+    },
+    {
+      "satra": "1962–63",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "राजस्थान"
+    },
+    {
+      "satra": "1963–64",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "राजस्थान"
+    },
+    {
+      "satra": "1964–65",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "हैदराबाद"
+    },
+    {
+      "satra": "1965–66",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "राजस्थान"
+    },
+    {
+      "satra": "1966–67",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "राजस्थान"
+    },
+    {
+      "satra": "1967–68",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "मद्रास"
+    },
+    {
+      "satra": "1968–69",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "1969–70",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "राजस्थान"
+    },
+    {
+      "satra": "1970–71",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "महाराष्ट्र"
+    },
+    {
+      "satra": "1971–72",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "1972–73",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "तमिलनाडु"
+    },
+    {
+      "satra": "1973–74",
+      "vijeta": "कर्नाटक",
+      "upvijeta": "राजस्थान"
+    },
+    {
+      "satra": "1974–75",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "कर्नाटक"
+    },
+    {
+      "satra": "1975–76",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "बिहार"
+    },
+    {
+      "satra": "1976–77",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "दिल्ली"
+    },
+    {
+      "satra": "1977–78",
+      "vijeta": "कर्नाटक",
+      "upvijeta": "उत्तर प्रदेश"
+    },
+    {
+      "satra": "1978–79",
+      "vijeta": "दिल्ली",
+      "upvijeta": "कर्नाटक"
+    },
+    {
+      "satra": "1979–80",
+      "vijeta": "दिल्ली",
+      "upvijeta": "बॉम्बे"
+    },
+    {
+      "satra": "1980–81",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "दिल्ली"
+    },
+    {
+      "satra": "1981–82",
+      "vijeta": "दिल्ली",
+      "upvijeta": "कर्नाटक"
+    },
+    {
+      "satra": "1982–83",
+      "vijeta": "कर्नाटक",
+      "upvijeta": "बॉम्बे"
+    },
+    {
+      "satra": "1983–84",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "दिल्ली"
+    },
+    {
+      "satra": "1984–85",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "दिल्ली"
+    },
+    {
+      "satra": "1985–86",
+      "vijeta": "दिल्ली",
+      "upvijeta": "हरियाणा"
+    },
+    {
+      "satra": "1986–87",
+      "vijeta": "हैदराबाद",
+      "upvijeta": "दिल्ली"
+    },
+    {
+      "satra": "1987–88",
+      "vijeta": "तमिलनाडु",
+      "upvijeta": "रेल"
+    },
+    {
+      "satra": "1988–89",
+      "vijeta": "दिल्ली",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "1989–90",
+      "vijeta": "बंगाल",
+      "upvijeta": "दिल्ली"
+    },
+    {
+      "satra": "1990–91",
+      "vijeta": "हरियाणा",
+      "upvijeta": "बॉम्बे"
+    },
+    {
+      "satra": "1991–92",
+      "vijeta": "दिल्ली",
+      "upvijeta": "तमिलनाडु"
+    },
+    {
+      "satra": "1992–93",
+      "vijeta": "पंजाब",
+      "upvijeta": "महाराष्ट्र"
+    },
+    {
+      "satra": "1993–94",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "1994–95",
+      "vijeta": "बॉम्बे",
+      "upvijeta": "पंजाब"
+    },
+    {
+      "satra": "1995–96",
+      "vijeta": "कर्नाटक",
+      "upvijeta": "तमिलनाडु"
+    },
+    {
+      "satra": "1996–97",
+      "vijeta": "मुंबई",
+      "upvijeta": "दिल्ली"
+    },
+    {
+      "satra": "1997–98",
+      "vijeta": "कर्नाटक",
+      "upvijeta": "उत्तर प्रदेश"
+    },
+    {
+      "satra": "1998–99",
+      "vijeta": "कर्नाटक",
+      "upvijeta": "मध्य प्रदेश"
+    },
+    {
+      "satra": "1999–00",
+      "vijeta": "मुंबई",
+      "upvijeta": "हैदराबाद"
+    },
+    {
+      "satra": "2000–01",
+      "vijeta": "बड़ौदा",
+      "upvijeta": "रेल"
+    },
+    {
+      "satra": "2001–02",
+      "vijeta": "रेल",
+      "upvijeta": "बड़ौदा"
+    },
+    {
+      "satra": "2002–03",
+      "vijeta": "मुंबई",
+      "upvijeta": "तमिलनाडु"
+    },
+    {
+      "satra": "2003–04",
+      "vijeta": "मुंबई",
+      "upvijeta": "तमिलनाडु"
+    },
+    {
+      "satra": "2004–05",
+      "vijeta": "रेल",
+      "upvijeta": "पंजाब"
+    },
+    {
+      "satra": "2005–06",
+      "vijeta": "उत्तर प्रदेश",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "2006–07",
+      "vijeta": "मुंबई",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "2007–08",
+      "vijeta": "दिल्ली",
+      "upvijeta": "उत्तर प्रदेश"
+    },
+    {
+      "satra": "2008–09",
+      "vijeta": "मुंबई",
+      "upvijeta": "उत्तर प्रदेश"
+    },
+    {
+      "satra": "2009–10",
+      "vijeta": "मुंबई",
+      "upvijeta": "कर्नाटक"
+    },
+    {
+      "satra": "2010–11",
+      "vijeta": "राजस्थान",
+      "upvijeta": "बड़ौदा"
+    },
+    {
+      "satra": "2011–12",
+      "vijeta": "राजस्थान",
+      "upvijeta": "तमिलनाडु"
+    },
+    {
+      "satra": "2012–13",
+      "vijeta": "मुंबई",
+      "upvijeta": "सौराष्ट्र"
+    },
+    {
+      "satra": "2013–14",
+      "vijeta": "कर्नाटक",
+      "upvijeta": "महाराष्ट्र"
+    },
+    {
+      "satra": "2014–15",
+      "vijeta": "कर्नाटक",
+      "upvijeta": "तमिलनाडु"
+    },
+    {
+      "satra": "2015–16",
+      "vijeta": "मुंबई",
+      "upvijeta": "सौराष्ट्र"
+    },
+    {
+      "satra": "2016–17",
+      "vijeta": "गुजरात",
+      "upvijeta": "मुंबई"
+    },
+    {
+      "satra": "2017–18",
+      "vijeta": "विदर्भ",
+      "upvijeta": "दिल्ली"
+    },
+    {
+      "satra": "2018–19",
+      "vijeta": "विदर्भ",
+      "upvijeta": "सौराष्ट्र"
+    },
+    {
+      "satra": "2019–20",
+      "vijeta": "सौराष्ट्र",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "2021–22",
+      "vijeta": "मध्य प्रदेश",
+      "upvijeta": "मुंबई"
+    },
+    {
+      "satra": "2022–23",
+      "vijeta": "सौराष्ट्र",
+      "upvijeta": "बंगाल"
+    },
+    {
+      "satra": "2023–24",
+      "vijeta": "मुंबई",
+      "upvijeta": "विदर्भ"
+    },
+    {
+      "satra": "2024–25",
+      "vijeta": "विदर्भ",
+      "upvijeta": "केरल"
+    },
+    {
+      "satra": "2025–26",
+      "vijeta": "जम्मू और कश्मीर",
+      "upvijeta": "कर्नाटक"
+    }
+  ],
+  "meta": {
+    "title": "रणजी ट्रॉफी के विजेता और उपविजेता (1934–35 से 2025–26) - Free Download",
+    "description": "भारत की प्रमुख प्रथम श्रेणी घरेलू क्रिकेट प्रतियोगिता रणजी ट्रॉफी के प्रत्येक सत्र के विजेता और उपविजेता (फाइनल), 1934–35 से 2025–26 तक। 2020–21 सत्र कोविड-19 महामारी के कारण रद्द हुआ था। स्रोत: हिंदी विकिपीडिया (2018–19 तक) और अंग्रेज़ी विकिपीडिया (2019–20 से)। Contains 91 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "रणजी ट्रॉफी के विजेता और उपविजेता (1934–35 से 2025–26) | ListBase",
+    "seo_description": "Download रणजी ट्रॉफी के विजेता और उपविजेता (1934–35 से 2025–26) — 91 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 91 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/रणजी_ट्रॉफी"
+    ]
+  }
+}

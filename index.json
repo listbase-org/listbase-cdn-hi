@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-10T02:32:12.975Z",
-  "total_datasets": 562,
-  "total_records": 2019443,
+  "generated": "2026-12-10T02:32:24.352Z",
+  "total_datasets": 563,
+  "total_records": 2019478,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -13044,6 +13044,37 @@
         "xlsx": {
           "name": "hi-bharat-ke-samachar-patra_HI.xlsx",
           "size": 12467
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-mein-rozgar-aur-shram-bal-sanketak-varshvar",
+      "name": "भारत में रोज़गार और श्रम बल संकेतक (1991–2025)",
+      "category": "society",
+      "record_count": 35,
+      "columns": [
+        "year",
+        "labour_force_participation_pct",
+        "female_labour_participation_pct",
+        "unemployment_pct",
+        "youth_unemployment_pct",
+        "employment_agriculture_pct",
+        "employment_industry_pct",
+        "employment_services_pct",
+        "self_employed_pct",
+        "vulnerable_employment_pct"
+      ],
+      "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IN",
+      "updated": "2026-12",
+      "size": 17806,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-mein-rozgar-aur-shram-bal-sanketak-varshvar_HI.csv",
+          "size": 2930
+        },
+        "xlsx": {
+          "name": "hi-bharat-mein-rozgar-aur-shram-bal-sanketak-varshvar_HI.xlsx",
+          "size": 9016
         }
       }
     },

@@ -1,0 +1,277 @@
+{
+  "id": "hi-bharat-mein-khadya-suraksha-aur-khadya-utpadan-sanketak-varshvar",
+  "name": "भारत में खाद्य सुरक्षा और खाद्य उत्पादन संकेतक (2001–2024)",
+  "title": "भारत में खाद्य सुरक्षा और खाद्य उत्पादन संकेतक (2001–2024)",
+  "description": "भारत में वर्षवार खाद्य सुरक्षा और खाद्य उत्पादन संकेतक: अल्पपोषण की व्यापकता (जनसंख्या का %), खाद्य उत्पादन सूचकांक, फसल उत्पादन सूचकांक और पशुधन उत्पादन सूचकांक (2014–2016 = 100), तथा कुल वाणिज्यिक आयात और निर्यात में खाद्य पदार्थों का हिस्सा (%)। स्रोत: विश्व बैंक विश्व विकास संकेतक (FAO आधारित)।",
+  "category": "food",
+  "source": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=IN",
+  "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=IN",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "undernourishment_pct",
+      "label": "Undernourishment Pct",
+      "type": "number"
+    },
+    {
+      "key": "food_production_index",
+      "label": "Food Production Index",
+      "type": "number"
+    },
+    {
+      "key": "crop_production_index",
+      "label": "Crop Production Index",
+      "type": "number"
+    },
+    {
+      "key": "livestock_production_index",
+      "label": "Livestock Production Index",
+      "type": "number"
+    },
+    {
+      "key": "food_imports_pct_merch_imports",
+      "label": "Food Imports Pct Merch Imports",
+      "type": "number"
+    },
+    {
+      "key": "food_exports_pct_merch_exports",
+      "label": "Food Exports Pct Merch Exports",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2001,
+      "undernourishment_pct": 18.1,
+      "food_production_index": 63.52,
+      "crop_production_index": 66.48,
+      "livestock_production_index": 51.24,
+      "food_imports_pct_merch_imports": 5.26,
+      "food_exports_pct_merch_exports": 13.28
+    },
+    {
+      "year": 2002,
+      "undernourishment_pct": 19.7,
+      "food_production_index": 60.04,
+      "crop_production_index": 61.22,
+      "livestock_production_index": 52.78,
+      "food_imports_pct_merch_imports": 5.52,
+      "food_exports_pct_merch_exports": 12.73
+    },
+    {
+      "year": 2003,
+      "undernourishment_pct": 21.2,
+      "food_production_index": 64.08,
+      "crop_production_index": 66.8,
+      "livestock_production_index": 54.36,
+      "food_imports_pct_merch_imports": 5.47,
+      "food_exports_pct_merch_exports": 11.06
+    },
+    {
+      "year": 2004,
+      "undernourishment_pct": 21.7,
+      "food_production_index": 64.49,
+      "crop_production_index": 66.65,
+      "livestock_production_index": 57.41,
+      "food_imports_pct_merch_imports": 4.31,
+      "food_exports_pct_merch_exports": 10.39
+    },
+    {
+      "year": 2005,
+      "undernourishment_pct": 21.1,
+      "food_production_index": 68.03,
+      "crop_production_index": 70.76,
+      "livestock_production_index": 59.87,
+      "food_imports_pct_merch_imports": 3.37,
+      "food_exports_pct_merch_exports": 8.97
+    },
+    {
+      "year": 2006,
+      "undernourishment_pct": 18.9,
+      "food_production_index": 71.99,
+      "crop_production_index": 75.39,
+      "livestock_production_index": 63.16,
+      "food_imports_pct_merch_imports": 2.82,
+      "food_exports_pct_merch_exports": 8.56
+    },
+    {
+      "year": 2007,
+      "undernourishment_pct": 16.6,
+      "food_production_index": 77.93,
+      "crop_production_index": 82.2,
+      "livestock_production_index": 67.17,
+      "food_imports_pct_merch_imports": 3.15,
+      "food_exports_pct_merch_exports": 9.19
+    },
+    {
+      "year": 2008,
+      "undernourishment_pct": 15.3,
+      "food_production_index": 79.43,
+      "crop_production_index": 82.35,
+      "livestock_production_index": 70.29,
+      "food_imports_pct_merch_imports": 2.34,
+      "food_exports_pct_merch_exports": 9.95
+    },
+    {
+      "year": 2009,
+      "undernourishment_pct": 15,
+      "food_production_index": 78.26,
+      "crop_production_index": 79.94,
+      "livestock_production_index": 73.58,
+      "food_imports_pct_merch_imports": 3.84,
+      "food_exports_pct_merch_exports": 7.98
+    },
+    {
+      "year": 2010,
+      "undernourishment_pct": 14.6,
+      "food_production_index": 83.73,
+      "crop_production_index": 87.36,
+      "livestock_production_index": 77.31,
+      "food_imports_pct_merch_imports": 3.52,
+      "food_exports_pct_merch_exports": 8.26
+    },
+    {
+      "year": 2011,
+      "undernourishment_pct": 14.3,
+      "food_production_index": 89.25,
+      "crop_production_index": 93.75,
+      "livestock_production_index": 81.41,
+      "food_imports_pct_merch_imports": 3.31,
+      "food_exports_pct_merch_exports": 8.96
+    },
+    {
+      "year": 2012,
+      "undernourishment_pct": 13.2,
+      "food_production_index": 91.48,
+      "crop_production_index": 95.04,
+      "livestock_production_index": 84.85,
+      "food_imports_pct_merch_imports": 3.61,
+      "food_exports_pct_merch_exports": 10.54
+    },
+    {
+      "year": 2013,
+      "undernourishment_pct": 12.5,
+      "food_production_index": 95.49,
+      "crop_production_index": 98.78,
+      "livestock_production_index": 89.19,
+      "food_imports_pct_merch_imports": 3.58,
+      "food_exports_pct_merch_exports": 11.12
+    },
+    {
+      "year": 2014,
+      "undernourishment_pct": 12.5,
+      "food_production_index": 98.3,
+      "crop_production_index": 100.18,
+      "livestock_production_index": 94.88,
+      "food_imports_pct_merch_imports": 4.16,
+      "food_exports_pct_merch_exports": 11.34
+    },
+    {
+      "year": 2015,
+      "undernourishment_pct": 12.4,
+      "food_production_index": 98.45,
+      "crop_production_index": 97.64,
+      "livestock_production_index": 99.78,
+      "food_imports_pct_merch_imports": 5.24,
+      "food_exports_pct_merch_exports": 11.33
+    },
+    {
+      "year": 2016,
+      "undernourishment_pct": 12,
+      "food_production_index": 103.25,
+      "crop_production_index": 102.18,
+      "livestock_production_index": 105.34,
+      "food_imports_pct_merch_imports": 6.09,
+      "food_exports_pct_merch_exports": 11.16
+    },
+    {
+      "year": 2017,
+      "undernourishment_pct": 10.6,
+      "food_production_index": 108.06,
+      "crop_production_index": 106.01,
+      "livestock_production_index": 111.7,
+      "food_imports_pct_merch_imports": 5.64,
+      "food_exports_pct_merch_exports": 11.68
+    },
+    {
+      "year": 2018,
+      "undernourishment_pct": 10.5,
+      "food_production_index": 113.51,
+      "crop_production_index": 109.7,
+      "livestock_production_index": 118.15,
+      "food_imports_pct_merch_imports": 3.85,
+      "food_exports_pct_merch_exports": 10.5
+    },
+    {
+      "year": 2019,
+      "undernourishment_pct": 11.8,
+      "food_production_index": 116.64,
+      "crop_production_index": 112.4,
+      "livestock_production_index": 125.39,
+      "food_imports_pct_merch_imports": 3.97,
+      "food_exports_pct_merch_exports": 10.41
+    },
+    {
+      "year": 2020,
+      "undernourishment_pct": 13.2,
+      "food_production_index": 120.55,
+      "crop_production_index": 115.62,
+      "livestock_production_index": 129.52,
+      "food_imports_pct_merch_imports": 5.49,
+      "food_exports_pct_merch_exports": 12.77
+    },
+    {
+      "year": 2021,
+      "undernourishment_pct": 13.9,
+      "food_production_index": 126.79,
+      "crop_production_index": 120.67,
+      "livestock_production_index": 137.16,
+      "food_imports_pct_merch_imports": 5.05,
+      "food_exports_pct_merch_exports": 11.32
+    },
+    {
+      "year": 2022,
+      "undernourishment_pct": 13.2,
+      "food_production_index": 131.05,
+      "crop_production_index": 123.31,
+      "livestock_production_index": 143.29,
+      "food_imports_pct_merch_imports": 4.69,
+      "food_exports_pct_merch_exports": 11.14
+    },
+    {
+      "year": 2023,
+      "undernourishment_pct": 11.5,
+      "food_production_index": 135.86,
+      "crop_production_index": 127.78,
+      "livestock_production_index": 149.25,
+      "food_imports_pct_merch_imports": 4.7,
+      "food_exports_pct_merch_exports": 11.01
+    },
+    {
+      "year": 2024,
+      "undernourishment_pct": 9.8,
+      "food_production_index": 139.26,
+      "crop_production_index": 129.64,
+      "livestock_production_index": 154.65,
+      "food_imports_pct_merch_imports": 5.06,
+      "food_exports_pct_merch_exports": 11.13
+    }
+  ],
+  "meta": {
+    "title": "भारत में खाद्य सुरक्षा और खाद्य उत्पादन संकेतक (2001–2024) - Free Download",
+    "description": "भारत में वर्षवार खाद्य सुरक्षा और खाद्य उत्पादन संकेतक: अल्पपोषण की व्यापकता (जनसंख्या का %), खाद्य उत्पादन सूचकांक, फसल उत्पादन सूचकांक और पशुधन उत्पादन सूचकांक (2014–2016 = 100), तथा कुल वाणिज्यिक आयात और निर्यात में खाद्य पदार्थों का हिस्सा (%)। स्रोत: विश्व बैंक विश्व विकास संकेतक (FAO आधारित)। Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में खाद्य सुरक्षा और खाद्य उत्पादन संकेतक (2001–2024) | ListBase",
+    "seo_description": "Download भारत में खाद्य सुरक्षा और खाद्य उत्पादन संकेतक (2001–2024) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=IN"
+    ]
+  }
+}

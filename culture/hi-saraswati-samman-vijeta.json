@@ -1,0 +1,238 @@
+{
+  "id": "hi-saraswati-samman-vijeta",
+  "name": "सरस्वती सम्मान विजेता (1991–2022)",
+  "title": "सरस्वती सम्मान विजेता (1991–2022)",
+  "description": "के. के. बिड़ला फ़ाउंडेशन द्वारा प्रदान किए जाने वाले सरस्वती सम्मान के विजेताओं की वर्षवार सूची – साहित्यकार, पुरस्कृत कृति और भाषा सहित। हिन्दी विकिपीडिया के आधार पर।",
+  "category": "culture",
+  "source": "https://hi.wikipedia.org/wiki/सरस्वती_सम्मान",
+  "source_url": "https://hi.wikipedia.org/wiki/सरस्वती_सम्मान",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "laureate",
+      "label": "Laureate",
+      "type": "string"
+    },
+    {
+      "key": "work",
+      "label": "Work",
+      "type": "string"
+    },
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1991,
+      "laureate": "हरिवंशराय बच्चन",
+      "work": "आत्मकथा",
+      "language": "हिन्दी"
+    },
+    {
+      "year": 1992,
+      "laureate": "रमाकांत रथ",
+      "work": "",
+      "language": "ओड़िया"
+    },
+    {
+      "year": 1993,
+      "laureate": "विजय तेंडुलकर",
+      "work": "",
+      "language": "मराठी"
+    },
+    {
+      "year": 1994,
+      "laureate": "हरिभजन सिंह",
+      "work": "",
+      "language": "पंजाबी"
+    },
+    {
+      "year": 1995,
+      "laureate": "श्रीमती बालामणि अम्मा",
+      "work": "",
+      "language": "मलयालम"
+    },
+    {
+      "year": 1996,
+      "laureate": "शम्सुर्रहमान फारुकी",
+      "work": "",
+      "language": ""
+    },
+    {
+      "year": 1997,
+      "laureate": "मनुभाई पाँचोली दर्शक",
+      "work": "",
+      "language": ""
+    },
+    {
+      "year": 1998,
+      "laureate": "प्रो॰ शंख घोष",
+      "work": "",
+      "language": ""
+    },
+    {
+      "year": 1999,
+      "laureate": "डॉ॰ इंदिरा पार्थसारथी",
+      "work": "",
+      "language": ""
+    },
+    {
+      "year": 2000,
+      "laureate": "मनोज दास",
+      "work": "",
+      "language": ""
+    },
+    {
+      "year": 2001,
+      "laureate": "डॉ॰ दलीप कौर टिवाणा",
+      "work": "",
+      "language": ""
+    },
+    {
+      "year": 2002,
+      "laureate": "महेश एलकुंचवार",
+      "work": "",
+      "language": ""
+    },
+    {
+      "year": 2003,
+      "laureate": "गोविंद चन्द्र पांडेय",
+      "work": "भगीरथी (कविता संग्रह)",
+      "language": "संस्कृत"
+    },
+    {
+      "year": 2004,
+      "laureate": "सुनील गंगोपाध्याय",
+      "work": "शेई शोमोए",
+      "language": "बांग्ला"
+    },
+    {
+      "year": 2005,
+      "laureate": "प्रो॰के. अय्यप्प पणिक्कर",
+      "work": "",
+      "language": "मलयालम"
+    },
+    {
+      "year": 2006,
+      "laureate": "डॉ॰ जगन्नाथ प्रसाद दास",
+      "work": "परिक्रमा",
+      "language": "ओड़िया"
+    },
+    {
+      "year": 2007,
+      "laureate": "डॉ॰ मसूद नैयर",
+      "work": "ताऊस चमन की मैना (कथा संग्रह)",
+      "language": "उर्दू"
+    },
+    {
+      "year": 2008,
+      "laureate": "लक्ष्मीनंदन बोरा",
+      "work": "कायाकल्प (उपन्यास)",
+      "language": "असमिया"
+    },
+    {
+      "year": 2009,
+      "laureate": "सुरजीत पातर",
+      "work": "लफ़्ज़ों की दरगाह (उपन्यास)",
+      "language": ""
+    },
+    {
+      "year": 2010,
+      "laureate": "एस‌.एल.भैरप्पा",
+      "work": "मन्द्र (उपन्यास)",
+      "language": "कन्नड"
+    },
+    {
+      "year": 2011,
+      "laureate": "ए.ए.मानवालन",
+      "work": "",
+      "language": "तमिल"
+    },
+    {
+      "year": 2012,
+      "laureate": "सुगथा कुमारी",
+      "work": "",
+      "language": "मलयालम"
+    },
+    {
+      "year": 2013,
+      "laureate": "गोविन्द मिश्र",
+      "work": "",
+      "language": "हिन्दी"
+    },
+    {
+      "year": 2014,
+      "laureate": "वीरप्पा मोइली",
+      "work": "",
+      "language": "कन्नड"
+    },
+    {
+      "year": 2015,
+      "laureate": "पद्मा सचदेव",
+      "work": "चित्त-चेत",
+      "language": ""
+    },
+    {
+      "year": 2016,
+      "laureate": "महाबलेश्वर सैल",
+      "work": "हाउटन (उपन्यास)",
+      "language": ""
+    },
+    {
+      "year": 2017,
+      "laureate": "शीतानंशु यशचन्द्र",
+      "work": "वाकहार (कविता संग्रह)",
+      "language": ""
+    },
+    {
+      "year": 2018,
+      "laureate": "के शिव रेड्डी",
+      "work": "पक्की ओन्तिगिलिते (कविता संग्रह)",
+      "language": ""
+    },
+    {
+      "year": 2019,
+      "laureate": "वासदेव मोही",
+      "work": "चेकबुक (लघुकथा संग्रह)",
+      "language": ""
+    },
+    {
+      "year": 2020,
+      "laureate": "शरण कुमार लिम्बाले",
+      "work": "सनातन",
+      "language": "मराठी"
+    },
+    {
+      "year": 2021,
+      "laureate": "रामदरश मिश्र",
+      "work": "मैं तो यहां हूं (कविता संग्रह)",
+      "language": "हिंदी"
+    },
+    {
+      "year": 2022,
+      "laureate": "सिवाशंकरी",
+      "work": "सूर्य वंशम(आत्मकथा)",
+      "language": "तमिल"
+    }
+  ],
+  "meta": {
+    "title": "सरस्वती सम्मान विजेता (1991–2022) - Free Download",
+    "description": "के. के. बिड़ला फ़ाउंडेशन द्वारा प्रदान किए जाने वाले सरस्वती सम्मान के विजेताओं की वर्षवार सूची – साहित्यकार, पुरस्कृत कृति और भाषा सहित। हिन्दी विकिपीडिया के आधार पर। Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "सरस्वती सम्मान विजेता (1991–2022) | ListBase",
+    "seo_description": "Download सरस्वती सम्मान विजेता (1991–2022) — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/सरस्वती_सम्मान"
+    ]
+  }
+}

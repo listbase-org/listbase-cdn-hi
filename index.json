@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-14T02:21:14.132Z",
-  "total_datasets": 568,
-  "total_records": 2019703,
+  "generated": "2026-12-14T02:21:25.041Z",
+  "total_datasets": 569,
+  "total_records": 2019724,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -7954,6 +7954,34 @@
         "xlsx": {
           "name": "hi-mughal-shasak_HI.xlsx",
           "size": 9461
+        }
+      }
+    },
+    {
+      "id": "hi-paramvir-chakra-vijeta",
+      "name": "परमवीर चक्र से सम्मानित वीरों की सूची",
+      "category": "history",
+      "record_count": 21,
+      "columns": [
+        "no",
+        "service_number",
+        "name",
+        "regiment",
+        "date",
+        "place",
+        "posthumous"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/परमवीर_चक्र",
+      "updated": "2026-12",
+      "size": 11418,
+      "files": {
+        "csv": {
+          "name": "hi-paramvir-chakra-vijeta_HI.csv",
+          "size": 5755
+        },
+        "xlsx": {
+          "name": "hi-paramvir-chakra-vijeta_HI.xlsx",
+          "size": 8943
         }
       }
     },

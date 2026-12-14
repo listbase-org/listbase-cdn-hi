@@ -1,0 +1,198 @@
+{
+  "id": "hi-chol-samrajya-ke-shasak",
+  "name": "चोल साम्राज्य के शासकों की सूची (848–1279 ई.)",
+  "title": "चोल साम्राज्य के शासकों की सूची (848–1279 ई.)",
+  "description": "मध्यकालीन चोल साम्राज्य और चोल-चालुक्य शासकों की सूची, उनके शासन काल (ईस्वी) सहित। आँकड़े हिन्दी विकिपीडिया से।",
+  "category": "history",
+  "source": "https://hi.wikipedia.org/wiki/चोल_राजवंश",
+  "source_url": "https://hi.wikipedia.org/wiki/चोल_राजवंश",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "ruler",
+      "label": "Ruler",
+      "type": "string"
+    },
+    {
+      "key": "reign",
+      "label": "Reign",
+      "type": "string"
+    },
+    {
+      "key": "reign_start",
+      "label": "Reign Start",
+      "type": "number"
+    },
+    {
+      "key": "reign_end",
+      "label": "Reign End",
+      "type": "number"
+    },
+    {
+      "key": "phase",
+      "label": "Phase",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ruler": "विजयालय चोल",
+      "reign": "848–870",
+      "reign_start": 848,
+      "reign_end": 870,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "आदित्य चोल १",
+      "reign": "870–907",
+      "reign_start": 870,
+      "reign_end": 907,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "परान्तक प्रथम",
+      "reign": "907–955",
+      "reign_start": 907,
+      "reign_end": 955,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "गंधारादित्य चोल",
+      "reign": "955–957",
+      "reign_start": 955,
+      "reign_end": 957,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "अरिंजय चोल",
+      "reign": "956–957",
+      "reign_start": 956,
+      "reign_end": 957,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "परान्तक द्वितीय",
+      "reign": "957–970",
+      "reign_start": 957,
+      "reign_end": 970,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "उत्तम चोल",
+      "reign": "970–985",
+      "reign_start": 970,
+      "reign_end": 985,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "राजाराज चोल प्रथम महान",
+      "reign": "985–1014",
+      "reign_start": 985,
+      "reign_end": 1014,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "राजेन्द्र चोल प्रथम महान",
+      "reign": "1014–1044",
+      "reign_start": 1014,
+      "reign_end": 1044,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "राजाधिराज चोल प्रथम",
+      "reign": "1044–1054",
+      "reign_start": 1044,
+      "reign_end": 1054,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "राजेन्द्र चोल २",
+      "reign": "1054–1063",
+      "reign_start": 1054,
+      "reign_end": 1063,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "वीरराजेन्द्र चोल",
+      "reign": "1063–1070",
+      "reign_start": 1063,
+      "reign_end": 1070,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "अधिराजेन्द्र चोल",
+      "reign": "1070",
+      "reign_start": 1070,
+      "reign_end": 1070,
+      "phase": "चोल साम्राज्य के शासक"
+    },
+    {
+      "ruler": "कुलोतुंग चोल १",
+      "reign": "1070–1122",
+      "reign_start": 1070,
+      "reign_end": 1122,
+      "phase": "चोल-चालुक्य शासक"
+    },
+    {
+      "ruler": "विक्रम चोल",
+      "reign": "1122–1135",
+      "reign_start": 1122,
+      "reign_end": 1135,
+      "phase": "चोल-चालुक्य शासक"
+    },
+    {
+      "ruler": "कुलोत्तुंग चोल द्वितीय",
+      "reign": "1135–1150",
+      "reign_start": 1135,
+      "reign_end": 1150,
+      "phase": "चोल-चालुक्य शासक"
+    },
+    {
+      "ruler": "राजाराज चोल द्वितीय",
+      "reign": "1150–1173",
+      "reign_start": 1150,
+      "reign_end": 1173,
+      "phase": "चोल-चालुक्य शासक"
+    },
+    {
+      "ruler": "राजाधिराज चोल द्वितीय",
+      "reign": "1173–1178",
+      "reign_start": 1173,
+      "reign_end": 1178,
+      "phase": "चोल-चालुक्य शासक"
+    },
+    {
+      "ruler": "कुलोत्तुंग चोल तृतीय",
+      "reign": "1178–1218",
+      "reign_start": 1178,
+      "reign_end": 1218,
+      "phase": "चोल-चालुक्य शासक"
+    },
+    {
+      "ruler": "राजाराज चोल ३",
+      "reign": "1218–1256",
+      "reign_start": 1218,
+      "reign_end": 1256,
+      "phase": "चोल-चालुक्य शासक"
+    },
+    {
+      "ruler": "राजेन्द्र चोल ३",
+      "reign": "1256–1279",
+      "reign_start": 1256,
+      "reign_end": 1279,
+      "phase": "चोल-चालुक्य शासक"
+    }
+  ],
+  "meta": {
+    "title": "चोल साम्राज्य के शासकों की सूची (848–1279 ई.) - Free Download",
+    "description": "मध्यकालीन चोल साम्राज्य और चोल-चालुक्य शासकों की सूची, उनके शासन काल (ईस्वी) सहित। आँकड़े हिन्दी विकिपीडिया से। Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "चोल साम्राज्य के शासकों की सूची (848–1279 ई.) | ListBase",
+    "seo_description": "Download चोल साम्राज्य के शासकों की सूची (848–1279 ई.) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/चोल_राजवंश"
+    ]
+  }
+}

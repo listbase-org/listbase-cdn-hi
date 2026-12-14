@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-11T02:20:06.744Z",
-  "total_datasets": 567,
-  "total_records": 2019682,
+  "generated": "2026-12-14T02:21:14.132Z",
+  "total_datasets": 568,
+  "total_records": 2019703,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -7778,6 +7778,32 @@
         "xlsx": {
           "name": "hi-british-bharat-riyasaten_HI.xlsx",
           "size": 9671
+        }
+      }
+    },
+    {
+      "id": "hi-chol-samrajya-ke-shasak",
+      "name": "चोल साम्राज्य के शासकों की सूची (848–1279 ई.)",
+      "category": "history",
+      "record_count": 21,
+      "columns": [
+        "ruler",
+        "reign",
+        "reign_start",
+        "reign_end",
+        "phase"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/चोल_राजवंश",
+      "updated": "2026-12",
+      "size": 7096,
+      "files": {
+        "csv": {
+          "name": "hi-chol-samrajya-ke-shasak_HI.csv",
+          "size": 2745
+        },
+        "xlsx": {
+          "name": "hi-chol-samrajya-ke-shasak_HI.xlsx",
+          "size": 7681
         }
       }
     },

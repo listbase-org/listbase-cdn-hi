@@ -1,0 +1,251 @@
+{
+  "id": "hi-bharat-ki-gufaen-rajyavar",
+  "name": "भारत की गुफाएँ और शैलकृत गुफा स्थल — राज्यवार",
+  "title": "भारत की गुफाएँ और शैलकृत गुफा स्थल — राज्यवार",
+  "description": "भारत की प्राकृतिक गुफाओं, शैलाश्रयों और शैलकृत (चट्टान काटकर बनी) गुफा मंदिरों व मठों की सूची, राज्य सहित। स्रोत: विकिडाटा (CC0)।",
+  "category": "history",
+  "source": "https://query.wikidata.org/ (P31=Q35509, P17=Q668)",
+  "source_url": "https://query.wikidata.org/ (P31=Q35509, P17=Q668)",
+  "updated": "2026-12",
+  "record_count": 42,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "उनादल्ली गुफा",
+      "state": "आन्ध्र प्रदेश",
+      "wikidata": "Q3520683"
+    },
+    {
+      "name": "बेलूम गुफाओं",
+      "state": "आन्ध्र प्रदेश",
+      "wikidata": "Q723862"
+    },
+    {
+      "name": "पाताल भुवनेश्वर",
+      "state": "उत्तराखण्ड",
+      "wikidata": "Q7144196"
+    },
+    {
+      "name": "उदयगिरि",
+      "state": "ओडिशा",
+      "wikidata": "Q3536413"
+    },
+    {
+      "name": "बिक्रमखोल",
+      "state": "ओडिशा",
+      "wikidata": "Q19899151"
+    },
+    {
+      "name": "हाथीगुम्फ़ा",
+      "state": "ओडिशा",
+      "wikidata": "Q3151502"
+    },
+    {
+      "name": "सोन भंडार गुफा",
+      "state": "कर्नाटक",
+      "wikidata": "Q55332405"
+    },
+    {
+      "name": "एडक्कल गुफाएँ",
+      "state": "केरल",
+      "wikidata": "Q2372682"
+    },
+    {
+      "name": "जूनागढ़ बौद्ध गुफा समूह",
+      "state": "गुजरात",
+      "wikidata": "Q16924755"
+    },
+    {
+      "name": "ढंकगिरि",
+      "state": "गुजरात",
+      "wikidata": "Q16924514"
+    },
+    {
+      "name": "साणा गुफाएँ",
+      "state": "गुजरात",
+      "wikidata": "Q16925000"
+    },
+    {
+      "name": "कुटुमसर गुफा",
+      "state": "छत्तीसगढ़",
+      "wikidata": "Q24908612"
+    },
+    {
+      "name": "वराह गुफा मंदिर",
+      "state": "तमिल नाडु",
+      "wikidata": "Q7915405"
+    },
+    {
+      "name": "शालुवनकुप्पम अथिरनचंदा पल्लवेश्वरम",
+      "state": "तमिल नाडु",
+      "wikidata": "Q12980767"
+    },
+    {
+      "name": "बराबर गुफाएँ",
+      "state": "बिहार",
+      "wikidata": "Q1311736"
+    },
+    {
+      "name": "सप्तपर्णी गुफा",
+      "state": "बिहार",
+      "wikidata": "Q7421148"
+    },
+    {
+      "name": "उदयगिरि और खंडगिरि",
+      "state": "मध्य प्रदेश",
+      "wikidata": "Q4250472"
+    },
+    {
+      "name": "जटाशंकर धाम छतरपुर",
+      "state": "मध्य प्रदेश",
+      "wikidata": "Q6164506"
+    },
+    {
+      "name": "भीमबेटका पाषाण आश्रय",
+      "state": "मध्य प्रदेश",
+      "wikidata": "Q331603"
+    },
+    {
+      "name": "अजंता गुफाएँ",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q184427"
+    },
+    {
+      "name": "एलीफेंटा गुफाएं",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q649384"
+    },
+    {
+      "name": "एलोरा गुफाएं",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q189616"
+    },
+    {
+      "name": "कन्हेरी गुफाएँ",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q1356198"
+    },
+    {
+      "name": "कार्ले की गुफाएँ",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q6372431"
+    },
+    {
+      "name": "कोंडाना गुफाएँ",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q15040927"
+    },
+    {
+      "name": "ठानाले गुफाएँ",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q15040940"
+    },
+    {
+      "name": "धाक - बहिरी",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q24945465"
+    },
+    {
+      "name": "धाराशिव लेणी",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q20717665"
+    },
+    {
+      "name": "पतुर केव",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q66448889"
+    },
+    {
+      "name": "पीतलखोरा",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q15040934"
+    },
+    {
+      "name": "भाजे",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q854709"
+    },
+    {
+      "name": "मंडपेश्वर गुफाएं",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q12444660"
+    },
+    {
+      "name": "महाकाली गुफाएं",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q6732862"
+    },
+    {
+      "name": "लेण्याद्री",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q6523426"
+    },
+    {
+      "name": "शिवथरघळ",
+      "state": "महाराष्ट्र",
+      "wikidata": "Q7499434"
+    },
+    {
+      "name": "कोल्वी गुफा",
+      "state": "राजस्थान",
+      "wikidata": "Q16924791"
+    },
+    {
+      "name": "फू गुंफा",
+      "state": "हिमाचल प्रदेश",
+      "wikidata": "Q56987313"
+    },
+    {
+      "name": "अम्बादेवी शैलाश्रय",
+      "state": "",
+      "wikidata": "Q26807976"
+    },
+    {
+      "name": "डाकू की गुफा",
+      "state": "",
+      "wikidata": "Q3632720"
+    },
+    {
+      "name": "धमनार गुफाएँ",
+      "state": "",
+      "wikidata": "Q16924509"
+    },
+    {
+      "name": "पहाड़गढ़ गुफाएँ",
+      "state": "",
+      "wikidata": "Q33134644"
+    },
+    {
+      "name": "सित्तानवासन के गुफा चित्र",
+      "state": "",
+      "wikidata": "Q7532018"
+    }
+  ],
+  "meta": {
+    "title": "भारत की गुफाएँ और शैलकृत गुफा स्थल — राज्यवार - Free Download",
+    "description": "भारत की प्राकृतिक गुफाओं, शैलाश्रयों और शैलकृत (चट्टान काटकर बनी) गुफा मंदिरों व मठों की सूची, राज्य सहित। स्रोत: विकिडाटा (CC0)। Contains 42 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत की गुफाएँ और शैलकृत गुफा स्थल — राज्यवार | ListBase",
+    "seo_description": "Download भारत की गुफाएँ और शैलकृत गुफा स्थल — राज्यवार — 42 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 42 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/ (P31=Q35509, P17=Q668)"
+    ]
+  }
+}

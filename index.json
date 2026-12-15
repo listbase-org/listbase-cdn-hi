@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-14T02:21:35.884Z",
-  "total_datasets": 570,
-  "total_records": 2019758,
+  "generated": "2026-12-15T02:19:45.391Z",
+  "total_datasets": 571,
+  "total_records": 2019800,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -7756,6 +7756,30 @@
         "xlsx": {
           "name": "hi-bharat-ke-sabse-bade-samrajya_HI.xlsx",
           "size": 7982
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ki-gufaen-rajyavar",
+      "name": "भारत की गुफाएँ और शैलकृत गुफा स्थल — राज्यवार",
+      "category": "history",
+      "record_count": 42,
+      "columns": [
+        "name",
+        "state",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/ (P31=Q35509, P17=Q668)",
+      "updated": "2026-12",
+      "size": 8208,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ki-gufaen-rajyavar_HI.csv",
+          "size": 3331
+        },
+        "xlsx": {
+          "name": "hi-bharat-ki-gufaen-rajyavar_HI.xlsx",
+          "size": 8400
         }
       }
     },

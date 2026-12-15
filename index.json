@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-15T02:19:45.391Z",
-  "total_datasets": 571,
-  "total_records": 2019800,
+  "generated": "2026-12-15T02:19:56.166Z",
+  "total_datasets": 572,
+  "total_records": 2019904,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 44
+      "dataset_count": 45
     },
     {
       "id": "health",
@@ -5762,6 +5762,30 @@
         "xlsx": {
           "name": "hi-assam-shahar_HI.xlsx",
           "size": 30583
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ke-jalprapat-rajyavar",
+      "name": "भारत के जलप्रपात — राज्यवार",
+      "category": "geography",
+      "record_count": 104,
+      "columns": [
+        "name",
+        "state",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/ (P31=Q34038, P17=Q668)",
+      "updated": "2026-12",
+      "size": 15912,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ke-jalprapat-rajyavar_HI.csv",
+          "size": 7732
+        },
+        "xlsx": {
+          "name": "hi-bharat-ke-jalprapat-rajyavar_HI.xlsx",
+          "size": 10185
         }
       }
     },

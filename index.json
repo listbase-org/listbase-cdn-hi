@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-15T02:19:56.166Z",
-  "total_datasets": 572,
-  "total_records": 2019904,
+  "generated": "2026-12-16T02:27:07.086Z",
+  "total_datasets": 573,
+  "total_records": 2019983,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -8502,6 +8502,33 @@
         "xlsx": {
           "name": "hi-bharat-ke-uchch-nyayalay_HI.xlsx",
           "size": 9927
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-mein-vidhi-ka-shasan-aur-loktantra-suchkank-varshvar",
+      "name": "भारत में विधि का शासन, भ्रष्टाचार और लोकतंत्र सूचकांक — वर्षवार (1947–2025)",
+      "category": "law",
+      "record_count": 79,
+      "columns": [
+        "year",
+        "rule_of_law",
+        "political_corruption",
+        "freedom_of_expression",
+        "electoral_democracy",
+        "liberal_democracy"
+      ],
+      "source": "https://ourworldindata.org/grapher/rule-of-law-index",
+      "updated": "2026-12",
+      "size": 19423,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-mein-vidhi-ka-shasan-aur-loktantra-suchkank-varshvar_HI.csv",
+          "size": 3804
+        },
+        "xlsx": {
+          "name": "hi-bharat-mein-vidhi-ka-shasan-aur-loktantra-suchkank-varshvar_HI.xlsx",
+          "size": 9132
         }
       }
     },

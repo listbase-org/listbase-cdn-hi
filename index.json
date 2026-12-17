@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-16T02:27:07.086Z",
-  "total_datasets": 573,
-  "total_records": 2019983,
+  "generated": "2026-12-17T02:17:55.819Z",
+  "total_datasets": 574,
+  "total_records": 2020008,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -5417,6 +5417,37 @@
         "xlsx": {
           "name": "hi-bharat-mein-khadya-suraksha-aur-khadya-utpadan-sanketak-varshvar_HI.xlsx",
           "size": 7866
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-mein-prati-vyakti-khadya-upalabdhata-varshvar",
+      "name": "भारत में प्रति व्यक्ति खाद्य उपलब्धता — वर्षवार (2000–2024)",
+      "category": "food",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "kcal_per_day",
+        "fruit_kg",
+        "vegetables_kg",
+        "milk_kg",
+        "eggs_kg",
+        "beef_buffalo_kg",
+        "pork_kg",
+        "poultry_kg",
+        "sheep_goat_kg"
+      ],
+      "source": "https://ourworldindata.org/diet-compositions",
+      "updated": "2026-12",
+      "size": 10119,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-mein-prati-vyakti-khadya-upalabdhata-varshvar_HI.csv",
+          "size": 1721
+        },
+        "xlsx": {
+          "name": "hi-bharat-mein-prati-vyakti-khadya-upalabdhata-varshvar_HI.xlsx",
+          "size": 8100
         }
       }
     },

@@ -1,0 +1,388 @@
+{
+  "id": "hi-bharat-mein-srot-anusar-bijli-utpadan-varshvar",
+  "name": "भारत में स्रोत के अनुसार बिजली उत्पादन — वर्षवार (2000–2025)",
+  "title": "भारत में स्रोत के अनुसार बिजली उत्पादन — वर्षवार (2000–2025)",
+  "description": "भारत में वार्षिक बिजली उत्पादन (टेरावाट-घंटा) — कुल तथा स्रोत के अनुसार: कोयला, गैस, तेल, परमाणु, जलविद्युत, पवन, सौर और जैव ईंधन। स्रोत: Our World in Data (Ember, Energy Institute)।",
+  "category": "environment",
+  "source": "https://github.com/owid/energy-data",
+  "source_url": "https://github.com/owid/energy-data",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_generation_twh",
+      "label": "Total Generation Twh",
+      "type": "number"
+    },
+    {
+      "key": "coal_twh",
+      "label": "Coal Twh",
+      "type": "number"
+    },
+    {
+      "key": "gas_twh",
+      "label": "Gas Twh",
+      "type": "number"
+    },
+    {
+      "key": "oil_twh",
+      "label": "Oil Twh",
+      "type": "number"
+    },
+    {
+      "key": "nuclear_twh",
+      "label": "Nuclear Twh",
+      "type": "number"
+    },
+    {
+      "key": "hydro_twh",
+      "label": "Hydro Twh",
+      "type": "number"
+    },
+    {
+      "key": "wind_twh",
+      "label": "Wind Twh",
+      "type": "number"
+    },
+    {
+      "key": "solar_twh",
+      "label": "Solar Twh",
+      "type": "number"
+    },
+    {
+      "key": "biofuel_twh",
+      "label": "Biofuel Twh",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "total_generation_twh": 571.39,
+      "coal_twh": 390.23,
+      "gas_twh": 55.96,
+      "oil_twh": 29.16,
+      "nuclear_twh": 15.77,
+      "hydro_twh": 76.99,
+      "wind_twh": 1.58,
+      "solar_twh": 0.01,
+      "biofuel_twh": 1.69
+    },
+    {
+      "year": 2001,
+      "total_generation_twh": 586.09,
+      "coal_twh": 408.29,
+      "gas_twh": 55.93,
+      "oil_twh": 26.79,
+      "nuclear_twh": 18.89,
+      "hydro_twh": 72.02,
+      "wind_twh": 2.09,
+      "solar_twh": 0.01,
+      "biofuel_twh": 2.07
+    },
+    {
+      "year": 2002,
+      "total_generation_twh": 609.64,
+      "coal_twh": 426.7,
+      "gas_twh": 62.88,
+      "oil_twh": 27.93,
+      "nuclear_twh": 19.35,
+      "hydro_twh": 68.54,
+      "wind_twh": 2.09,
+      "solar_twh": 0.01,
+      "biofuel_twh": 2.14
+    },
+    {
+      "year": 2003,
+      "total_generation_twh": 638.13,
+      "coal_twh": 441.47,
+      "gas_twh": 72.8,
+      "oil_twh": 31.09,
+      "nuclear_twh": 18.14,
+      "hydro_twh": 69.3,
+      "wind_twh": 2.6,
+      "solar_twh": 0.02,
+      "biofuel_twh": 2.71
+    },
+    {
+      "year": 2004,
+      "total_generation_twh": 698.32,
+      "coal_twh": 463.01,
+      "gas_twh": 76.58,
+      "oil_twh": 28.27,
+      "nuclear_twh": 21.26,
+      "hydro_twh": 100.64,
+      "wind_twh": 5.23,
+      "solar_twh": 0.02,
+      "biofuel_twh": 3.31
+    },
+    {
+      "year": 2005,
+      "total_generation_twh": 704.52,
+      "coal_twh": 478.48,
+      "gas_twh": 75.47,
+      "oil_twh": 25.37,
+      "nuclear_twh": 17.73,
+      "hydro_twh": 97.42,
+      "wind_twh": 5.99,
+      "solar_twh": 0.02,
+      "biofuel_twh": 4.04
+    },
+    {
+      "year": 2006,
+      "total_generation_twh": 744.43,
+      "coal_twh": 505.46,
+      "gas_twh": 74.7,
+      "oil_twh": 19.08,
+      "nuclear_twh": 17.63,
+      "hydro_twh": 112.62,
+      "wind_twh": 9.34,
+      "solar_twh": 0.01,
+      "biofuel_twh": 5.59
+    },
+    {
+      "year": 2007,
+      "total_generation_twh": 796.26,
+      "coal_twh": 533.27,
+      "gas_twh": 90.05,
+      "oil_twh": 13.36,
+      "nuclear_twh": 17.83,
+      "hydro_twh": 122.61,
+      "wind_twh": 11.68,
+      "solar_twh": 0.06,
+      "biofuel_twh": 7.4
+    },
+    {
+      "year": 2008,
+      "total_generation_twh": 828.41,
+      "coal_twh": 573.12,
+      "gas_twh": 85.88,
+      "oil_twh": 15.27,
+      "nuclear_twh": 15.23,
+      "hydro_twh": 115.17,
+      "wind_twh": 14.38,
+      "solar_twh": 0.06,
+      "biofuel_twh": 9.3
+    },
+    {
+      "year": 2009,
+      "total_generation_twh": 878.63,
+      "coal_twh": 611.11,
+      "gas_twh": 104.37,
+      "oil_twh": 13.08,
+      "nuclear_twh": 16.82,
+      "hydro_twh": 106.34,
+      "wind_twh": 16.27,
+      "solar_twh": 0.08,
+      "biofuel_twh": 10.56
+    },
+    {
+      "year": 2010,
+      "total_generation_twh": 936.39,
+      "coal_twh": 642.97,
+      "gas_twh": 118.03,
+      "oil_twh": 10.78,
+      "nuclear_twh": 23.08,
+      "hydro_twh": 108.74,
+      "wind_twh": 19.46,
+      "solar_twh": 0.11,
+      "biofuel_twh": 13.22
+    },
+    {
+      "year": 2011,
+      "total_generation_twh": 1032.32,
+      "coal_twh": 701.25,
+      "gas_twh": 117.56,
+      "oil_twh": 9.35,
+      "nuclear_twh": 32.22,
+      "hydro_twh": 131.7,
+      "wind_twh": 23.95,
+      "solar_twh": 0.83,
+      "biofuel_twh": 15.46
+    },
+    {
+      "year": 2012,
+      "total_generation_twh": 1088.42,
+      "coal_twh": 787.13,
+      "gas_twh": 96.25,
+      "oil_twh": 10.07,
+      "nuclear_twh": 33.14,
+      "hydro_twh": 115.78,
+      "wind_twh": 27.43,
+      "solar_twh": 2.1,
+      "biofuel_twh": 16.52
+    },
+    {
+      "year": 2013,
+      "total_generation_twh": 1141.23,
+      "coal_twh": 847.97,
+      "gas_twh": 66.31,
+      "oil_twh": 10.65,
+      "nuclear_twh": 33.31,
+      "hydro_twh": 131.98,
+      "wind_twh": 30.01,
+      "solar_twh": 3.43,
+      "biofuel_twh": 17.57
+    },
+    {
+      "year": 2014,
+      "total_generation_twh": 1258.68,
+      "coal_twh": 949.93,
+      "gas_twh": 64.01,
+      "oil_twh": 11.55,
+      "nuclear_twh": 34.69,
+      "hydro_twh": 139,
+      "wind_twh": 33.45,
+      "solar_twh": 4.91,
+      "biofuel_twh": 21.14
+    },
+    {
+      "year": 2015,
+      "total_generation_twh": 1310.56,
+      "coal_twh": 1006.55,
+      "gas_twh": 64.77,
+      "oil_twh": 9.26,
+      "nuclear_twh": 38.31,
+      "hydro_twh": 133.48,
+      "wind_twh": 32.74,
+      "solar_twh": 7.09,
+      "biofuel_twh": 18.36
+    },
+    {
+      "year": 2016,
+      "total_generation_twh": 1394.93,
+      "coal_twh": 1073.6,
+      "gas_twh": 72.62,
+      "oil_twh": 9.41,
+      "nuclear_twh": 37.9,
+      "hydro_twh": 128.55,
+      "wind_twh": 43.45,
+      "solar_twh": 12.2,
+      "biofuel_twh": 17.2
+    },
+    {
+      "year": 2017,
+      "total_generation_twh": 1462.39,
+      "coal_twh": 1115.24,
+      "gas_twh": 74.99,
+      "oil_twh": 8.79,
+      "nuclear_twh": 37.41,
+      "hydro_twh": 135.98,
+      "wind_twh": 52.63,
+      "solar_twh": 22.36,
+      "biofuel_twh": 14.99
+    },
+    {
+      "year": 2018,
+      "total_generation_twh": 1571.65,
+      "coal_twh": 1198.86,
+      "gas_twh": 71.26,
+      "oil_twh": 6.4,
+      "nuclear_twh": 39.05,
+      "hydro_twh": 139.92,
+      "wind_twh": 60.31,
+      "solar_twh": 37.45,
+      "biofuel_twh": 18.4
+    },
+    {
+      "year": 2019,
+      "total_generation_twh": 1600.98,
+      "coal_twh": 1198.76,
+      "gas_twh": 71.95,
+      "oil_twh": 3.07,
+      "nuclear_twh": 45.16,
+      "hydro_twh": 162.29,
+      "wind_twh": 63.31,
+      "solar_twh": 37.45,
+      "biofuel_twh": 18.99
+    },
+    {
+      "year": 2020,
+      "total_generation_twh": 1563.43,
+      "coal_twh": 1143.78,
+      "gas_twh": 74.79,
+      "oil_twh": 3.09,
+      "nuclear_twh": 44.61,
+      "hydro_twh": 163.94,
+      "wind_twh": 60.43,
+      "solar_twh": 52.91,
+      "biofuel_twh": 19.88
+    },
+    {
+      "year": 2021,
+      "total_generation_twh": 1678.72,
+      "coal_twh": 1255.56,
+      "gas_twh": 60.4,
+      "oil_twh": 3.39,
+      "nuclear_twh": 43.92,
+      "hydro_twh": 160.57,
+      "wind_twh": 68.09,
+      "solar_twh": 65.59,
+      "biofuel_twh": 21.2
+    },
+    {
+      "year": 2022,
+      "total_generation_twh": 1804.61,
+      "coal_twh": 1344.42,
+      "gas_twh": 46.17,
+      "oil_twh": 3.48,
+      "nuclear_twh": 46.19,
+      "hydro_twh": 175.09,
+      "wind_twh": 70.05,
+      "solar_twh": 95.92,
+      "biofuel_twh": 23.29
+    },
+    {
+      "year": 2023,
+      "total_generation_twh": 1918.26,
+      "coal_twh": 1445.44,
+      "gas_twh": 50.8,
+      "oil_twh": 3.85,
+      "nuclear_twh": 48.2,
+      "hydro_twh": 149.43,
+      "wind_twh": 82.11,
+      "solar_twh": 115.42,
+      "biofuel_twh": 23.01
+    },
+    {
+      "year": 2024,
+      "total_generation_twh": 2036.52,
+      "coal_twh": 1517.9,
+      "gas_twh": 56.44,
+      "oil_twh": 4.09,
+      "nuclear_twh": 54.7,
+      "hydro_twh": 156.53,
+      "wind_twh": 81.54,
+      "solar_twh": 143.07,
+      "biofuel_twh": 22.25
+    },
+    {
+      "year": 2025,
+      "total_generation_twh": 2081.6,
+      "coal_twh": 1474.15,
+      "gas_twh": 48.54,
+      "oil_twh": 4.1,
+      "nuclear_twh": 53.83,
+      "hydro_twh": 177.97,
+      "wind_twh": 103.98,
+      "solar_twh": 195.99,
+      "biofuel_twh": 23.04
+    }
+  ],
+  "meta": {
+    "title": "भारत में स्रोत के अनुसार बिजली उत्पादन — वर्षवार (2000–2025) - Free Download",
+    "description": "भारत में वार्षिक बिजली उत्पादन (टेरावाट-घंटा) — कुल तथा स्रोत के अनुसार: कोयला, गैस, तेल, परमाणु, जलविद्युत, पवन, सौर और जैव ईंधन। स्रोत: Our World in Data (Ember, Energy Institute)। Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में स्रोत के अनुसार बिजली उत्पादन — वर्षवार (2000–2025) | ListBase",
+    "seo_description": "Download भारत में स्रोत के अनुसार बिजली उत्पादन — वर्षवार (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://github.com/owid/energy-data"
+    ]
+  }
+}

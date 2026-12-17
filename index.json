@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-17T02:17:55.819Z",
-  "total_datasets": 574,
-  "total_records": 2020008,
+  "generated": "2026-12-17T02:21:07.752Z",
+  "total_datasets": 575,
+  "total_records": 2020034,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -1736,6 +1736,37 @@
         "xlsx": {
           "name": "hi-bharat-mein-bijli-urja-aur-utsarjan-sanketak-varshvar_HI.xlsx",
           "size": 8655
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-mein-srot-anusar-bijli-utpadan-varshvar",
+      "name": "भारत में स्रोत के अनुसार बिजली उत्पादन — वर्षवार (2000–2025)",
+      "category": "environment",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "total_generation_twh",
+        "coal_twh",
+        "gas_twh",
+        "oil_twh",
+        "nuclear_twh",
+        "hydro_twh",
+        "wind_twh",
+        "solar_twh",
+        "biofuel_twh"
+      ],
+      "source": "https://github.com/owid/energy-data",
+      "updated": "2026-12",
+      "size": 10371,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-mein-srot-anusar-bijli-utpadan-varshvar_HI.csv",
+          "size": 2216
+        },
+        "xlsx": {
+          "name": "hi-bharat-mein-srot-anusar-bijli-utpadan-varshvar_HI.xlsx",
+          "size": 8481
         }
       }
     },

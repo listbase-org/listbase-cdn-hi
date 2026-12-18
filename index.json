@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-18T02:23:42.605Z",
-  "total_datasets": 576,
-  "total_records": 2020054,
+  "generated": "2026-12-18T02:23:54.360Z",
+  "total_datasets": 577,
+  "total_records": 2020310,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -8964,6 +8964,32 @@
         "xlsx": {
           "name": "hi-filmfare-parshva-gayika-puraskar_HI.xlsx",
           "size": 17300
+        }
+      }
+    },
+    {
+      "id": "hi-filmfare-sarvashreshth-geetkar-puraskar",
+      "name": "फ़िल्मफ़ेयर सर्वश्रेष्ठ गीतकार पुरस्कार — गीत और गीतकार सूची",
+      "category": "music",
+      "record_count": 256,
+      "columns": [
+        "year",
+        "ceremony",
+        "song",
+        "film",
+        "lyricist"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 62665,
+      "files": {
+        "csv": {
+          "name": "hi-filmfare-sarvashreshth-geetkar-puraskar_HI.csv",
+          "size": 36279
+        },
+        "xlsx": {
+          "name": "hi-filmfare-sarvashreshth-geetkar-puraskar_HI.xlsx",
+          "size": 18273
         }
       }
     },

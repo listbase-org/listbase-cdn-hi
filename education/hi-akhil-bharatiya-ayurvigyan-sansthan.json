@@ -1,0 +1,216 @@
+{
+  "id": "hi-akhil-bharatiya-ayurvigyan-sansthan",
+  "name": "अखिल भारतीय आयुर्विज्ञान संस्थान (AIIMS) की सूची",
+  "title": "अखिल भारतीय आयुर्विज्ञान संस्थान (AIIMS) की सूची",
+  "description": "भारत में स्थित अखिल भारतीय आयुर्विज्ञान संस्थानों (AIIMS) की सूची, जिसमें संस्थान का नाम, स्थापना वर्ष, शहर, राज्य/केन्द्र शासित प्रदेश और स्थिति शामिल है।",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "short_name",
+      "label": "Short Name",
+      "type": "string"
+    },
+    {
+      "key": "established_year",
+      "label": "Established Year",
+      "type": "number"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "state_or_ut",
+      "label": "State Or Ut",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "एम्स दिल्ली",
+      "short_name": "एम्स",
+      "established_year": 1956,
+      "city": "नई दिल्ली",
+      "state_or_ut": "दिल्ली",
+      "status": "क्रियाशील"
+    },
+    {
+      "name": "एम्स भोपाल",
+      "short_name": "एम्स",
+      "established_year": 2012,
+      "city": "भोपाल",
+      "state_or_ut": "मध्य प्रदेश",
+      "status": "क्रियाशील"
+    },
+    {
+      "name": "एम्स भुवनेश्वर",
+      "short_name": "एम्स",
+      "established_year": 2012,
+      "city": "भुवनेश्वर",
+      "state_or_ut": "ओडिशा",
+      "status": "क्रियाशील"
+    },
+    {
+      "name": "एम्स जोधपुर",
+      "short_name": "एम्स",
+      "established_year": 2012,
+      "city": "जोधपुर",
+      "state_or_ut": "राजस्थान",
+      "status": "क्रियाशील"
+    },
+    {
+      "name": "एम्स पटना",
+      "short_name": "जे पी एन-एम्स",
+      "established_year": 2012,
+      "city": "पटना",
+      "state_or_ut": "बिहार",
+      "status": "क्रियाशील"
+    },
+    {
+      "name": "एम्स रायपुर",
+      "short_name": "एम्स",
+      "established_year": 2012,
+      "city": "रायपुर",
+      "state_or_ut": "छत्तीसगढ़",
+      "status": "क्रियाशील"
+    },
+    {
+      "name": "एम्स ऋषिकेश",
+      "short_name": "एम्स",
+      "established_year": 2012,
+      "city": "ऋषिकेश",
+      "state_or_ut": "उत्तराखंड",
+      "status": "क्रियाशील"
+    },
+    {
+      "name": "एम्स गोरखपुर",
+      "short_name": "",
+      "established_year": "",
+      "city": "गोरखपुर",
+      "state_or_ut": "उत्तर प्रदेश",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स मंगलगिरि",
+      "short_name": "",
+      "established_year": "",
+      "city": "मंगलगिरि",
+      "state_or_ut": "आन्ध्र प्रदेश",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स नागपुर",
+      "short_name": "",
+      "established_year": "",
+      "city": "नागपुर",
+      "state_or_ut": "महाराष्ट्र",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स कल्याणी",
+      "short_name": "",
+      "established_year": "",
+      "city": "कल्याणी",
+      "state_or_ut": "पश्चिम बंगाल",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स दरभंगा",
+      "short_name": "",
+      "established_year": "",
+      "city": "दरभंगा",
+      "state_or_ut": "बिहार",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स भटिंडा",
+      "short_name": "",
+      "established_year": "",
+      "city": "भटिंडा",
+      "state_or_ut": "पंजाब",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स मदुरै",
+      "short_name": "",
+      "established_year": "",
+      "city": "मदुरै",
+      "state_or_ut": "तमिलनाडु",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स बिलासपुर",
+      "short_name": "",
+      "established_year": "",
+      "city": "बिलासपुर",
+      "state_or_ut": "हिमाचल प्रदेश",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स देवघर",
+      "short_name": "",
+      "established_year": "",
+      "city": "देवघर",
+      "state_or_ut": "झारखण्ड",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स कामरूप",
+      "short_name": "",
+      "established_year": "",
+      "city": "छंगसारी",
+      "state_or_ut": "असम",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स गुजरात",
+      "short_name": "",
+      "established_year": "",
+      "city": "राजकोट",
+      "state_or_ut": "गुजरात",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स जम्मू",
+      "short_name": "",
+      "established_year": "",
+      "city": "विजयपुर",
+      "state_or_ut": "जम्मू और कश्मीर",
+      "status": "निर्माणाधीन/नवीन"
+    },
+    {
+      "name": "एम्स कश्मीर",
+      "short_name": "",
+      "established_year": "",
+      "city": "अवन्तिपुरा",
+      "state_or_ut": "जम्मू और कश्मीर",
+      "status": "निर्माणाधीन/नवीन"
+    }
+  ],
+  "meta": {
+    "title": "अखिल भारतीय आयुर्विज्ञान संस्थान (AIIMS) की सूची - Free Download",
+    "description": "भारत में स्थित अखिल भारतीय आयुर्विज्ञान संस्थानों (AIIMS) की सूची, जिसमें संस्थान का नाम, स्थापना वर्ष, शहर, राज्य/केन्द्र शासित प्रदेश और स्थिति शामिल है। Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "अखिल भारतीय आयुर्विज्ञान संस्थान (AIIMS) की सूची | ListBase",
+    "seo_description": "Download अखिल भारतीय आयुर्विज्ञान संस्थान (AIIMS) की सूची — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

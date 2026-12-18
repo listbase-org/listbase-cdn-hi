@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-17T02:21:07.752Z",
-  "total_datasets": 575,
-  "total_records": 2020034,
+  "generated": "2026-12-18T02:23:42.605Z",
+  "total_datasets": 576,
+  "total_records": 2020054,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1045,6 +1045,33 @@
         "xlsx": {
           "name": "hi-aicte-sansthayen_HI.xlsx",
           "size": 2144904
+        }
+      }
+    },
+    {
+      "id": "hi-akhil-bharatiya-ayurvigyan-sansthan",
+      "name": "अखिल भारतीय आयुर्विज्ञान संस्थान (AIIMS) की सूची",
+      "category": "education",
+      "record_count": 20,
+      "columns": [
+        "name",
+        "short_name",
+        "established_year",
+        "city",
+        "state_or_ut",
+        "status"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7972,
+      "files": {
+        "csv": {
+          "name": "hi-akhil-bharatiya-ayurvigyan-sansthan_HI.csv",
+          "size": 2890
+        },
+        "xlsx": {
+          "name": "hi-akhil-bharatiya-ayurvigyan-sansthan_HI.xlsx",
+          "size": 7847
         }
       }
     },

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-18T02:23:54.360Z",
-  "total_datasets": 577,
-  "total_records": 2020310,
+  "generated": "2026-12-19T02:19:27.084Z",
+  "total_datasets": 578,
+  "total_records": 2020339,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -13308,6 +13308,33 @@
         "xlsx": {
           "name": "hi-shanti-swaroop-bhatnagar-puraskar-vijeta_HI.xlsx",
           "size": 13249
+        }
+      }
+    },
+    {
+      "id": "hi-anusuchit-jati-janjati-rajyavar",
+      "name": "राज्यवार अनुसूचित जाति एवं अनुसूचित जनजाति जनसंख्या (जनगणना 2011)",
+      "category": "society",
+      "record_count": 29,
+      "columns": [
+        "state",
+        "population",
+        "scheduled_caste_percent",
+        "scheduled_caste_population",
+        "scheduled_tribe_percent",
+        "scheduled_tribe_population"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/अनुसूचित_जाति_और_अनुसूचित_जनजाति",
+      "updated": "2026-12",
+      "size": 10812,
+      "files": {
+        "csv": {
+          "name": "hi-anusuchit-jati-janjati-rajyavar_HI.csv",
+          "size": 2337
+        },
+        "xlsx": {
+          "name": "hi-anusuchit-jati-janjati-rajyavar_HI.xlsx",
+          "size": 8753
         }
       }
     },

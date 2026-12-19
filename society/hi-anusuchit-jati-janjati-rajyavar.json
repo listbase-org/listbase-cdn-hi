@@ -1,0 +1,288 @@
+{
+  "id": "hi-anusuchit-jati-janjati-rajyavar",
+  "name": "राज्यवार अनुसूचित जाति एवं अनुसूचित जनजाति जनसंख्या (जनगणना 2011)",
+  "title": "राज्यवार अनुसूचित जाति एवं अनुसूचित जनजाति जनसंख्या (जनगणना 2011)",
+  "description": "भारत के राज्यों में अनुसूचित जाति और अनुसूचित जनजाति की जनसंख्या तथा प्रतिशत, कुल जनसंख्या सहित (जनगणना 2011)।",
+  "category": "society",
+  "source": "https://hi.wikipedia.org/wiki/अनुसूचित_जाति_और_अनुसूचित_जनजाति",
+  "source_url": "https://hi.wikipedia.org/wiki/अनुसूचित_जाति_और_अनुसूचित_जनजाति",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "population",
+      "label": "Population",
+      "type": "string"
+    },
+    {
+      "key": "scheduled_caste_percent",
+      "label": "Scheduled Caste Percent",
+      "type": "number"
+    },
+    {
+      "key": "scheduled_caste_population",
+      "label": "Scheduled Caste Population",
+      "type": "string"
+    },
+    {
+      "key": "scheduled_tribe_percent",
+      "label": "Scheduled Tribe Percent",
+      "type": "number"
+    },
+    {
+      "key": "scheduled_tribe_population",
+      "label": "Scheduled Tribe Population",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "state": "भारत",
+      "population": "1,210,854,977",
+      "scheduled_caste_percent": "16.63",
+      "scheduled_caste_population": "201,378,086",
+      "scheduled_tribe_percent": "8.61",
+      "scheduled_tribe_population": "104,254,613"
+    },
+    {
+      "state": "आंध्रप्रदेश",
+      "population": "84,580,777",
+      "scheduled_caste_percent": "16.41",
+      "scheduled_caste_population": "13,878,078",
+      "scheduled_tribe_percent": "7.00",
+      "scheduled_tribe_population": "5,920,654"
+    },
+    {
+      "state": "अरुणांचल प्रदेश",
+      "population": "1,383,727",
+      "scheduled_caste_percent": "0.00",
+      "scheduled_caste_population": "0",
+      "scheduled_tribe_percent": "",
+      "scheduled_tribe_population": ""
+    },
+    {
+      "state": "आसाम",
+      "population": "31,205,576",
+      "scheduled_caste_percent": "7.15",
+      "scheduled_caste_population": "2,231,321",
+      "scheduled_tribe_percent": "12.45",
+      "scheduled_tribe_population": "3,885,094"
+    },
+    {
+      "state": "बिहार",
+      "population": "104,099,452",
+      "scheduled_caste_percent": "15.91",
+      "scheduled_caste_population": "16,567,325",
+      "scheduled_tribe_percent": "1.28",
+      "scheduled_tribe_population": "1,332,472"
+    },
+    {
+      "state": "छत्तीसगढ़",
+      "population": "25,545,198",
+      "scheduled_caste_percent": "12.82",
+      "scheduled_caste_population": "3,274,269",
+      "scheduled_tribe_percent": "30.62",
+      "scheduled_tribe_population": "7,821,939"
+    },
+    {
+      "state": "गोवा",
+      "population": "1,458,545",
+      "scheduled_caste_percent": "1.74",
+      "scheduled_caste_population": "25,449",
+      "scheduled_tribe_percent": "10.21",
+      "scheduled_tribe_population": "148,917"
+    },
+    {
+      "state": "गुजरात",
+      "population": "60,439,692",
+      "scheduled_caste_percent": "6.74",
+      "scheduled_caste_population": "4,074,447",
+      "scheduled_tribe_percent": "14.75",
+      "scheduled_tribe_population": "8,914,854"
+    },
+    {
+      "state": "हरियाणा",
+      "population": "25,351,462",
+      "scheduled_caste_percent": "20.17",
+      "scheduled_caste_population": "5,113,615",
+      "scheduled_tribe_percent": "0.00",
+      "scheduled_tribe_population": "0"
+    },
+    {
+      "state": "हिमाचल प्रदेश",
+      "population": "6,864,602",
+      "scheduled_caste_percent": "25.19",
+      "scheduled_caste_population": "1,729,252",
+      "scheduled_tribe_percent": "5.71",
+      "scheduled_tribe_population": "391,968"
+    },
+    {
+      "state": "जम्मू-कश्मीर",
+      "population": "12,541,302",
+      "scheduled_caste_percent": "7.38",
+      "scheduled_caste_population": "924,991",
+      "scheduled_tribe_percent": "11.90",
+      "scheduled_tribe_population": "1,492,414"
+    },
+    {
+      "state": "झारखंड",
+      "population": "32,988,134",
+      "scheduled_caste_percent": "12.08",
+      "scheduled_caste_population": "3,985,644",
+      "scheduled_tribe_percent": "26.21",
+      "scheduled_tribe_population": "8,646,189"
+    },
+    {
+      "state": "कर्नाटक",
+      "population": "61,095,297",
+      "scheduled_caste_percent": "17.15",
+      "scheduled_caste_population": "10,474,992",
+      "scheduled_tribe_percent": "6.95",
+      "scheduled_tribe_population": "4,246,123"
+    },
+    {
+      "state": "केरल",
+      "population": "33,406,061",
+      "scheduled_caste_percent": "9.10",
+      "scheduled_caste_population": "3,039,573",
+      "scheduled_tribe_percent": "1.45",
+      "scheduled_tribe_population": "484,387"
+    },
+    {
+      "state": "मध्यप्रदेश",
+      "population": "72,626,809",
+      "scheduled_caste_percent": "15.62",
+      "scheduled_caste_population": "11,342,320",
+      "scheduled_tribe_percent": "21.09",
+      "scheduled_tribe_population": "15,316,994"
+    },
+    {
+      "state": "महाराष्ट्र",
+      "population": "112,374,333",
+      "scheduled_caste_percent": "11.81",
+      "scheduled_caste_population": "13,275,898",
+      "scheduled_tribe_percent": "9.35",
+      "scheduled_tribe_population": "10,507,000"
+    },
+    {
+      "state": "मणिपुर",
+      "population": "2,570,390",
+      "scheduled_caste_percent": "3.78",
+      "scheduled_caste_population": "97,042",
+      "scheduled_tribe_percent": "35.14",
+      "scheduled_tribe_population": "903,235"
+    },
+    {
+      "state": "मेघालय",
+      "population": "2,966,889",
+      "scheduled_caste_percent": "0.58",
+      "scheduled_caste_population": "17,355",
+      "scheduled_tribe_percent": "86.15",
+      "scheduled_tribe_population": "2,555,974"
+    },
+    {
+      "state": "मिजोरम",
+      "population": "1,097,206",
+      "scheduled_caste_percent": "0.11",
+      "scheduled_caste_population": "1,218",
+      "scheduled_tribe_percent": "94.44",
+      "scheduled_tribe_population": "1,036,201"
+    },
+    {
+      "state": "नागालैंड",
+      "population": "1,978,502",
+      "scheduled_caste_percent": "0.00",
+      "scheduled_caste_population": "0",
+      "scheduled_tribe_percent": "86.46",
+      "scheduled_tribe_population": "1,710,612"
+    },
+    {
+      "state": "ओड़िशा",
+      "population": "41,974,218",
+      "scheduled_caste_percent": "17.13",
+      "scheduled_caste_population": "7,190,184",
+      "scheduled_tribe_percent": "22.85",
+      "scheduled_tribe_population": "9,591,108"
+    },
+    {
+      "state": "पंजाब",
+      "population": "27,743,338",
+      "scheduled_caste_percent": "31.94",
+      "scheduled_caste_population": "8,860,179",
+      "scheduled_tribe_percent": "0.00",
+      "scheduled_tribe_population": "0"
+    },
+    {
+      "state": "राजस्थान",
+      "population": "68,548,437",
+      "scheduled_caste_percent": "17.83",
+      "scheduled_caste_population": "12,221,593",
+      "scheduled_tribe_percent": "13.48",
+      "scheduled_tribe_population": "9,240,329"
+    },
+    {
+      "state": "सिक्किम",
+      "population": "610,577",
+      "scheduled_caste_percent": "4.63",
+      "scheduled_caste_population": "28,275",
+      "scheduled_tribe_percent": "33.72",
+      "scheduled_tribe_population": "205,886"
+    },
+    {
+      "state": "तमिलनाडु",
+      "population": "72,147,030",
+      "scheduled_caste_percent": "20.01",
+      "scheduled_caste_population": "14,438,445",
+      "scheduled_tribe_percent": "1.10",
+      "scheduled_tribe_population": "793,617"
+    },
+    {
+      "state": "त्रिपुरा",
+      "population": "3,673,917",
+      "scheduled_caste_percent": "17.83",
+      "scheduled_caste_population": "654,918",
+      "scheduled_tribe_percent": "31.76",
+      "scheduled_tribe_population": "1,166,836"
+    },
+    {
+      "state": "उत्तर प्रदेश",
+      "population": "199,812,341",
+      "scheduled_caste_percent": "20.70",
+      "scheduled_caste_population": "41,357,608",
+      "scheduled_tribe_percent": "0.57",
+      "scheduled_tribe_population": "1,138,930"
+    },
+    {
+      "state": "उत्तराखंड",
+      "population": "10,086,292",
+      "scheduled_caste_percent": "18.76",
+      "scheduled_caste_population": "1,892,516",
+      "scheduled_tribe_percent": "2.90",
+      "scheduled_tribe_population": "292,502"
+    },
+    {
+      "state": "पश्चिम बंगाल",
+      "population": "91,276,115",
+      "scheduled_caste_percent": "23.51",
+      "scheduled_caste_population": "21,463,270",
+      "scheduled_tribe_percent": "5.80",
+      "scheduled_tribe_population": "5,294,014"
+    }
+  ],
+  "meta": {
+    "title": "राज्यवार अनुसूचित जाति एवं अनुसूचित जनजाति जनसंख्या (जनगणना 2011) - Free Download",
+    "description": "भारत के राज्यों में अनुसूचित जाति और अनुसूचित जनजाति की जनसंख्या तथा प्रतिशत, कुल जनसंख्या सहित (जनगणना 2011)। Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "राज्यवार अनुसूचित जाति एवं अनुसूचित जनजाति जनसंख्या (जनगणना 2011) | ListBase",
+    "seo_description": "Download राज्यवार अनुसूचित जाति एवं अनुसूचित जनजाति जनसंख्या (जनगणना 2011) — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/अनुसूचित_जाति_और_अनुसूचित_जनजाति"
+    ]
+  }
+}

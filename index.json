@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-19T02:19:27.084Z",
-  "total_datasets": 578,
-  "total_records": 2020339,
+  "generated": "2026-12-19T02:19:38.916Z",
+  "total_datasets": 579,
+  "total_records": 2020508,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1362,6 +1362,30 @@
         "xlsx": {
           "name": "hi-2026-ki-hindi-filmen_HI.xlsx",
           "size": 13298
+        }
+      }
+    },
+    {
+      "id": "hi-colors-tv-karyakram",
+      "name": "कलर्स टीवी पर प्रसारित कार्यक्रमों की सूची",
+      "category": "entertainment",
+      "record_count": 169,
+      "columns": [
+        "years",
+        "program",
+        "genre"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/कलर्स_चैनल_पर_कार्यक्रमों_की_सूची",
+      "updated": "2026-12",
+      "size": 29164,
+      "files": {
+        "csv": {
+          "name": "hi-colors-tv-karyakram_HI.csv",
+          "size": 16089
+        },
+        "xlsx": {
+          "name": "hi-colors-tv-karyakram_HI.xlsx",
+          "size": 12222
         }
       }
     },

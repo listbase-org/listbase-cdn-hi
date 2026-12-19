@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-19T02:19:38.916Z",
-  "total_datasets": 579,
-  "total_records": 2020508,
+  "generated": "2026-12-19T02:19:49.705Z",
+  "total_datasets": 580,
+  "total_records": 2020544,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -13956,6 +13956,33 @@
         "xlsx": {
           "name": "hi-ranji-trophy-vijeta-aur-upvijeta_HI.xlsx",
           "size": 9032
+        }
+      }
+    },
+    {
+      "id": "hi-rashtriya-khel-2023-padak-talika",
+      "name": "भारत के राष्ट्रीय खेल 2023 — पदक तालिका",
+      "category": "sports",
+      "record_count": 36,
+      "columns": [
+        "rank",
+        "state_or_team",
+        "gold",
+        "silver",
+        "bronze",
+        "total"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_के_राष्ट्रीय_खेल_2023",
+      "updated": "2026-12",
+      "size": 8522,
+      "files": {
+        "csv": {
+          "name": "hi-rashtriya-khel-2023-padak-talika_HI.csv",
+          "size": 1947
+        },
+        "xlsx": {
+          "name": "hi-rashtriya-khel-2023-padak-talika_HI.xlsx",
+          "size": 8418
         }
       }
     },

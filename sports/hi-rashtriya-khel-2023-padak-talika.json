@@ -1,0 +1,344 @@
+{
+  "id": "hi-rashtriya-khel-2023-padak-talika",
+  "name": "भारत के राष्ट्रीय खेल 2023 — पदक तालिका",
+  "title": "भारत के राष्ट्रीय खेल 2023 — पदक तालिका",
+  "description": "2023 में आयोजित भारत के राष्ट्रीय खेलों (National Games) की राज्यवार पदक तालिका: रैंक, स्वर्ण, रजत, कांस्य और कुल पदक।",
+  "category": "sports",
+  "source": "https://hi.wikipedia.org/wiki/भारत_के_राष्ट्रीय_खेल_2023",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_के_राष्ट्रीय_खेल_2023",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "state_or_team",
+      "label": "State Or Team",
+      "type": "string"
+    },
+    {
+      "key": "gold",
+      "label": "Gold",
+      "type": "number"
+    },
+    {
+      "key": "silver",
+      "label": "Silver",
+      "type": "number"
+    },
+    {
+      "key": "bronze",
+      "label": "Bronze",
+      "type": "number"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "1",
+      "state_or_team": "महाराष्ट्र",
+      "gold": "80",
+      "silver": "69",
+      "bronze": "79",
+      "total": "228"
+    },
+    {
+      "rank": "2",
+      "state_or_team": "सेवाएँ",
+      "gold": "66",
+      "silver": "27",
+      "bronze": "33",
+      "total": "126"
+    },
+    {
+      "rank": "3",
+      "state_or_team": "हरियाणा",
+      "gold": "62",
+      "silver": "55",
+      "bronze": "75",
+      "total": "192"
+    },
+    {
+      "rank": "4",
+      "state_or_team": "मध्य प्रदेश",
+      "gold": "37",
+      "silver": "36",
+      "bronze": "39",
+      "total": "112"
+    },
+    {
+      "rank": "5",
+      "state_or_team": "केरल",
+      "gold": "36",
+      "silver": "24",
+      "bronze": "27",
+      "total": "87"
+    },
+    {
+      "rank": "6",
+      "state_or_team": "कर्नाटक",
+      "gold": "32",
+      "silver": "32",
+      "bronze": "37",
+      "total": "101"
+    },
+    {
+      "rank": "7",
+      "state_or_team": "मणिपुर",
+      "gold": "30",
+      "silver": "22",
+      "bronze": "30",
+      "total": "82"
+    },
+    {
+      "rank": "8",
+      "state_or_team": "दिल्ली",
+      "gold": "29",
+      "silver": "26",
+      "bronze": "67",
+      "total": "122"
+    },
+    {
+      "rank": "9",
+      "state_or_team": "गोवा",
+      "gold": "27",
+      "silver": "27",
+      "bronze": "38",
+      "total": "92"
+    },
+    {
+      "rank": "10",
+      "state_or_team": "तमिलनाडु",
+      "gold": "19",
+      "silver": "26",
+      "bronze": "32",
+      "total": "77"
+    },
+    {
+      "rank": "11",
+      "state_or_team": "पंजाब",
+      "gold": "17",
+      "silver": "26",
+      "bronze": "32",
+      "total": "75"
+    },
+    {
+      "rank": "12",
+      "state_or_team": "असम",
+      "gold": "14",
+      "silver": "20",
+      "bronze": "22",
+      "total": "56"
+    },
+    {
+      "rank": "13",
+      "state_or_team": "राजस्थान",
+      "gold": "14",
+      "silver": "18",
+      "bronze": "33",
+      "total": "65"
+    },
+    {
+      "rank": "14",
+      "state_or_team": "जम्मू कश्मीर",
+      "gold": "14",
+      "silver": "14",
+      "bronze": "18",
+      "total": "46"
+    },
+    {
+      "rank": "15",
+      "state_or_team": "उत्तर प्रदेश",
+      "gold": "11",
+      "silver": "24",
+      "bronze": "36",
+      "total": "71"
+    },
+    {
+      "rank": "16",
+      "state_or_team": "ओडिशा",
+      "gold": "10",
+      "silver": "18",
+      "bronze": "30",
+      "total": "58"
+    },
+    {
+      "rank": "17",
+      "state_or_team": "गुजरात",
+      "gold": "8",
+      "silver": "2",
+      "bronze": "21",
+      "total": "31"
+    },
+    {
+      "rank": "18",
+      "state_or_team": "पश्चिम बंगाल",
+      "gold": "7",
+      "silver": "23",
+      "bronze": "26",
+      "total": "56"
+    },
+    {
+      "rank": "19",
+      "state_or_team": "आन्ध्र प्रदेश",
+      "gold": "7",
+      "silver": "5",
+      "bronze": "15",
+      "total": "27"
+    },
+    {
+      "rank": "20",
+      "state_or_team": "झारखण्ड",
+      "gold": "6",
+      "silver": "5",
+      "bronze": "14",
+      "total": "25"
+    },
+    {
+      "rank": "21",
+      "state_or_team": "अरुणाचल प्रदेश",
+      "gold": "6",
+      "silver": "2",
+      "bronze": "5",
+      "total": "13"
+    },
+    {
+      "rank": "22",
+      "state_or_team": "तेलंगाना",
+      "gold": "4",
+      "silver": "10",
+      "bronze": "11",
+      "total": "25"
+    },
+    {
+      "rank": "23",
+      "state_or_team": "चड़ीगढ़",
+      "gold": "4",
+      "silver": "8",
+      "bronze": "4",
+      "total": "16"
+    },
+    {
+      "rank": "24",
+      "state_or_team": "हिमाचल प्रदेश",
+      "gold": "4",
+      "silver": "2",
+      "bronze": "5",
+      "total": "11"
+    },
+    {
+      "rank": "25",
+      "state_or_team": "उत्तराखंड",
+      "gold": "3",
+      "silver": "7",
+      "bronze": "14",
+      "total": "24"
+    },
+    {
+      "rank": "26",
+      "state_or_team": "अंडमान एवं निकोबार द्वीप",
+      "gold": "3",
+      "silver": "4",
+      "bronze": "1",
+      "total": "8"
+    },
+    {
+      "rank": "27",
+      "state_or_team": "मिजोरम",
+      "gold": "2",
+      "silver": "3",
+      "bronze": "0",
+      "total": "5"
+    },
+    {
+      "rank": "28",
+      "state_or_team": "छतीसगढ़",
+      "gold": "2",
+      "silver": "2",
+      "bronze": "16",
+      "total": "20"
+    },
+    {
+      "rank": "29",
+      "state_or_team": "नागालैंड",
+      "gold": "1",
+      "silver": "3",
+      "bronze": "5",
+      "total": "8"
+    },
+    {
+      "rank": "30",
+      "state_or_team": "बिहार",
+      "gold": "0",
+      "silver": "3",
+      "bronze": "5",
+      "total": "8"
+    },
+    {
+      "rank": "31",
+      "state_or_team": "पुद्दुचेरी",
+      "gold": "0",
+      "silver": "2",
+      "bronze": "5",
+      "total": "7"
+    },
+    {
+      "rank": "32",
+      "state_or_team": "त्रिपुरा",
+      "gold": "0",
+      "silver": "1",
+      "bronze": "0",
+      "total": "1"
+    },
+    {
+      "rank": "33",
+      "state_or_team": "दादरा एवं नागर हवेली और दमन दीव",
+      "gold": "0",
+      "silver": "0",
+      "bronze": "2",
+      "total": "2"
+    },
+    {
+      "rank": "34",
+      "state_or_team": "लक्ष्यद्वीप",
+      "gold": "0",
+      "silver": "0",
+      "bronze": "1",
+      "total": "1"
+    },
+    {
+      "rank": "34",
+      "state_or_team": "सिक्किम",
+      "gold": "0",
+      "silver": "0",
+      "bronze": "1",
+      "total": "1"
+    },
+    {
+      "rank": "",
+      "state_or_team": "कुल",
+      "gold": "555",
+      "silver": "546",
+      "bronze": "778",
+      "total": "1,879"
+    }
+  ],
+  "meta": {
+    "title": "भारत के राष्ट्रीय खेल 2023 — पदक तालिका - Free Download",
+    "description": "2023 में आयोजित भारत के राष्ट्रीय खेलों (National Games) की राज्यवार पदक तालिका: रैंक, स्वर्ण, रजत, कांस्य और कुल पदक। Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत के राष्ट्रीय खेल 2023 — पदक तालिका | ListBase",
+    "seo_description": "Download भारत के राष्ट्रीय खेल 2023 — पदक तालिका — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_के_राष्ट्रीय_खेल_2023"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "hi-bharatiya-acharon-ki-suchi",
+  "name": "भारतीय अचारों की सूची",
+  "title": "भारतीय अचारों की सूची",
+  "description": "भारत में बनाए जाने वाले प्रमुख अचारों की सूची, जैसे कटहल, लहसुन, आम, पपीता, मूली और गाजर का अचार।",
+  "category": "food",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%85%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%85%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "कटहल का अचार"
+    },
+    {
+      "name": "लहसुन का अचार"
+    },
+    {
+      "name": "अमड़ा का अचार"
+    },
+    {
+      "name": "पका आम का अचार"
+    },
+    {
+      "name": "पपीता का अचार"
+    },
+    {
+      "name": "मूली का अचार"
+    },
+    {
+      "name": "गाजर का अचार"
+    },
+    {
+      "name": "ओल का अचार"
+    }
+  ],
+  "meta": {
+    "title": "भारतीय अचारों की सूची - Free Download",
+    "description": "भारत में बनाए जाने वाले प्रमुख अचारों की सूची, जैसे कटहल, लहसुन, आम, पपीता, मूली और गाजर का अचार। Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारतीय अचारों की सूची | ListBase",
+    "seo_description": "Download भारतीय अचारों की सूची — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%85%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-19T02:19:49.705Z",
-  "total_datasets": 580,
-  "total_records": 2020544,
+  "generated": "2026-12-20T02:15:14.050Z",
+  "total_datasets": 581,
+  "total_records": 2020552,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -5530,6 +5530,28 @@
         "xlsx": {
           "name": "hi-bharat-mein-prati-vyakti-khadya-upalabdhata-varshvar_HI.xlsx",
           "size": 8100
+        }
+      }
+    },
+    {
+      "id": "hi-bharatiya-acharon-ki-suchi",
+      "name": "भारतीय अचारों की सूची",
+      "category": "food",
+      "record_count": 8,
+      "columns": [
+        "name"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%85%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+      "updated": "2026-12",
+      "size": 2589,
+      "files": {
+        "csv": {
+          "name": "hi-bharatiya-acharon-ki-suchi_HI.csv",
+          "size": 296
+        },
+        "xlsx": {
+          "name": "hi-bharatiya-acharon-ki-suchi_HI.xlsx",
+          "size": 6801
         }
       }
     },

@@ -1,0 +1,240 @@
+{
+  "id": "hi-nakshatra-suchi",
+  "name": "27 नक्षत्रों की सूची: स्वामी ग्रह, पाश्चात्य नाम एवं स्थिति",
+  "title": "27 नक्षत्रों की सूची: स्वामी ग्रह, पाश्चात्य नाम एवं स्थिति",
+  "description": "भारतीय ज्योतिष के 27 नक्षत्रों की सूची, उनके स्वामी ग्रह, पाश्चात्य तारा नाम और राशिचक्र में स्थिति सहित।",
+  "category": "science",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "ruling_planet",
+      "label": "Ruling Planet",
+      "type": "string"
+    },
+    {
+      "key": "western_star_name",
+      "label": "Western Star Name",
+      "type": "string"
+    },
+    {
+      "key": "position",
+      "label": "Position",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "name": "अश्विनी (Ashvinī)",
+      "ruling_planet": "केतु",
+      "western_star_name": "β and γ Arietis",
+      "position": "00AR00-13AR20"
+    },
+    {
+      "number": "2",
+      "name": "भरणी (Bharanī)",
+      "ruling_planet": "शुक्र (Venus)",
+      "western_star_name": "35 , 39 , and 41 Arietis",
+      "position": "13AR20-26AR40"
+    },
+    {
+      "number": "3",
+      "name": "कृत्तिका (Krittikā)",
+      "ruling_planet": "रवि (Sun)",
+      "western_star_name": "Pleiades",
+      "position": "26AR40-10TA00"
+    },
+    {
+      "number": "4",
+      "name": "रोहिणी (Rohinī)",
+      "ruling_planet": "चन्द्र (Moon)",
+      "western_star_name": "Aldebaran",
+      "position": "10TA00-23TA20"
+    },
+    {
+      "number": "5",
+      "name": "मॄगशिरा (Mrigashīrsha)",
+      "ruling_planet": "मंगल (Mars)",
+      "western_star_name": "λ , φ Orionis",
+      "position": "23TA40-06GE40"
+    },
+    {
+      "number": "6",
+      "name": "आद्रा (Ārdrā)",
+      "ruling_planet": "राहु",
+      "western_star_name": "Betelgeuse",
+      "position": "06GE40-20GE00"
+    },
+    {
+      "number": "7",
+      "name": "पुनर्वसु (Punarvasu)",
+      "ruling_planet": "बृहस्पति (Jupiter)",
+      "western_star_name": "Castor and Pollux",
+      "position": "20GE00-03CA20"
+    },
+    {
+      "number": "8",
+      "name": "पुष्य (Pushya)",
+      "ruling_planet": "शनि (Saturn)",
+      "western_star_name": "γ , δ and θ Cancri",
+      "position": "03CA20-16CA40"
+    },
+    {
+      "number": "9",
+      "name": "अश्लेशा (Āshleshā)",
+      "ruling_planet": "बुध (Mercury)",
+      "western_star_name": "δ, ε, η, ρ, and σ Hydrae",
+      "position": "16CA40-30CA500"
+    },
+    {
+      "number": "10",
+      "name": "मघा (Maghā)",
+      "ruling_planet": "केतु",
+      "western_star_name": "Regulus",
+      "position": "00LE00-13LE20"
+    },
+    {
+      "number": "11",
+      "name": "पूर्वाफाल्गुनी (Pūrva Phalgunī)",
+      "ruling_planet": "शुक्र (Venus)",
+      "western_star_name": "δ and θ Leonis",
+      "position": "13LE20-26LE40"
+    },
+    {
+      "number": "12",
+      "name": "उत्तराफाल्गुनी (Uttara Phalgunī)",
+      "ruling_planet": "रवि",
+      "western_star_name": "Denebola",
+      "position": "26LE40-10VI00"
+    },
+    {
+      "number": "13",
+      "name": "हस्त (Hasta)",
+      "ruling_planet": "चन्द्र",
+      "western_star_name": "α , β , γ , δ and ε Corvi",
+      "position": "10VI00-23VI20"
+    },
+    {
+      "number": "14",
+      "name": "चित्रा (Chitrā)",
+      "ruling_planet": "मंगल",
+      "western_star_name": "Spica",
+      "position": "23VI20-06LI40"
+    },
+    {
+      "number": "15",
+      "name": "स्वाती (Svātī)",
+      "ruling_planet": "राहु",
+      "western_star_name": "Arcturus",
+      "position": "06LI40-20LI00"
+    },
+    {
+      "number": "16",
+      "name": "विशाखा (Vishākhā)",
+      "ruling_planet": "बृहस्पति",
+      "western_star_name": "α , β , γ and ι Librae",
+      "position": "20LI00-03SC20"
+    },
+    {
+      "number": "17",
+      "name": "अनुराधा (Anurādhā)",
+      "ruling_planet": "शनि",
+      "western_star_name": "β , δ and π Scorpionis",
+      "position": "03SC20-16SC40"
+    },
+    {
+      "number": "18",
+      "name": "ज्येष्ठा (Jyeshtha)",
+      "ruling_planet": "बुध",
+      "western_star_name": "α , σ , and τ Scorpionis",
+      "position": "16SC40-30SC00"
+    },
+    {
+      "number": "19",
+      "name": "मूल (Mūla)",
+      "ruling_planet": "केतु",
+      "western_star_name": "ε , ζ, η , θ , ι, κ , λ , μ and ν Scorpionis",
+      "position": "00SG00-13SG20"
+    },
+    {
+      "number": "20",
+      "name": "पूर्वाषाढा (Pūrva Ashādhā)",
+      "ruling_planet": "शुक्र",
+      "western_star_name": "δ and ε Sagittarii",
+      "position": "13SG20-26SG40"
+    },
+    {
+      "number": "21",
+      "name": "उत्तराषाढा (Uttara Ashādhā)",
+      "ruling_planet": "रवि",
+      "western_star_name": "ζ and σ Sagittarii",
+      "position": "26SG40-10CP00"
+    },
+    {
+      "number": "22",
+      "name": "श्रवण (Shravana)",
+      "ruling_planet": "चन्द्र",
+      "western_star_name": "α , β and γ Aquilae",
+      "position": "10CP00-23CP20"
+    },
+    {
+      "number": "23",
+      "name": "श्रविष्ठा (Shravishthā) or धनिष्ठा",
+      "ruling_planet": "मंगल",
+      "western_star_name": "α to δ Delphinus",
+      "position": "23CP20-06AQ40"
+    },
+    {
+      "number": "2",
+      "name": "4 शतभिषा (Shatabhishaj)",
+      "ruling_planet": "राहु",
+      "western_star_name": "γ Aquarii",
+      "position": "06AQ40-20AQ00"
+    },
+    {
+      "number": "25",
+      "name": "पूर्वभाद्र्पद (Pūrva Bhādrapadā)",
+      "ruling_planet": "बृहस्पति",
+      "western_star_name": "α and β Pegasi",
+      "position": "20AQ00-03PI20"
+    },
+    {
+      "number": "26",
+      "name": "उत्तरभाद्रपदा (Uttara Bhādrapadā)",
+      "ruling_planet": "शनि",
+      "western_star_name": "γ Pegasi and α Andromedae",
+      "position": "03PI20-16PI40"
+    },
+    {
+      "number": "27",
+      "name": "रेवती (Revatī)",
+      "ruling_planet": "बुध",
+      "western_star_name": "ζ Piscium",
+      "position": "16PI40-30PI00"
+    }
+  ],
+  "meta": {
+    "title": "27 नक्षत्रों की सूची: स्वामी ग्रह, पाश्चात्य नाम एवं स्थिति - Free Download",
+    "description": "भारतीय ज्योतिष के 27 नक्षत्रों की सूची, उनके स्वामी ग्रह, पाश्चात्य तारा नाम और राशिचक्र में स्थिति सहित। Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "27 नक्षत्रों की सूची: स्वामी ग्रह, पाश्चात्य नाम एवं स्थिति | ListBase",
+    "seo_description": "Download 27 नक्षत्रों की सूची: स्वामी ग्रह, पाश्चात्य नाम एवं स्थिति — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%B0"
+    ]
+  }
+}

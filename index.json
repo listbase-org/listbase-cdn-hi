@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-20T02:15:25.740Z",
-  "total_datasets": 582,
-  "total_records": 2020644,
+  "generated": "2026-12-20T02:15:37.665Z",
+  "total_datasets": 583,
+  "total_records": 2020671,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -13269,6 +13269,32 @@
         "xlsx": {
           "name": "hi-isro-videshi-upgrah_HI.xlsx",
           "size": 10169
+        }
+      }
+    },
+    {
+      "id": "hi-nakshatra-suchi",
+      "name": "27 नक्षत्रों की सूची: स्वामी ग्रह, पाश्चात्य नाम एवं स्थिति",
+      "category": "science",
+      "record_count": 27,
+      "columns": [
+        "number",
+        "name",
+        "ruling_planet",
+        "western_star_name",
+        "position"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+      "updated": "2026-12",
+      "size": 8488,
+      "files": {
+        "csv": {
+          "name": "hi-nakshatra-suchi_HI.csv",
+          "size": 2770
+        },
+        "xlsx": {
+          "name": "hi-nakshatra-suchi_HI.xlsx",
+          "size": 8626
         }
       }
     },

@@ -1,12 +1,12 @@
 {
   "lang": "hi",
-  "generated": "2026-12-20T02:15:14.050Z",
-  "total_datasets": 581,
-  "total_records": 2020552,
+  "generated": "2026-12-20T02:15:25.740Z",
+  "total_datasets": 582,
+  "total_records": 2020644,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -248,6 +248,30 @@
         "xlsx": {
           "name": "hi-bharatiya-govansh-naslen_HI.xlsx",
           "size": 8036
+        }
+      }
+    },
+    {
+      "id": "hi-icar-anusandhan-sansthan-kendra-bureau",
+      "name": "भारतीय कृषि अनुसंधान परिषद (ICAR) के अनुसंधान संस्थान, केन्द्र, ब्यूरो एवं निदेशालय",
+      "category": "agriculture",
+      "record_count": 92,
+      "columns": [
+        "name",
+        "location",
+        "type"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF",
+      "updated": "2026-12",
+      "size": 25072,
+      "files": {
+        "csv": {
+          "name": "hi-icar-anusandhan-sansthan-kendra-bureau_HI.csv",
+          "size": 16384
+        },
+        "xlsx": {
+          "name": "hi-icar-anusandhan-sansthan-kendra-bureau_HI.xlsx",
+          "size": 10070
         }
       }
     },

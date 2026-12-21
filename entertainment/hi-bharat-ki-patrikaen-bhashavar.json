@@ -1,0 +1,911 @@
+{
+  "id": "hi-bharat-ki-patrikaen-bhashavar",
+  "name": "भारत में पत्रिकाओं की सूची (भाषावार)",
+  "title": "भारत में पत्रिकाओं की सूची (भाषावार)",
+  "description": "भारत में प्रकाशित पत्रिकाओं की भाषावार सूची, पत्रिका के प्रकार या विवरण सहित।",
+  "category": "entertainment",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%93%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%93%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+  "updated": "2026-12",
+  "record_count": 174,
+  "columns": [
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    },
+    {
+      "key": "magazine",
+      "label": "Magazine",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "language": "अरबी",
+      "magazine": "अल-दाई",
+      "description": "दारुल उलूम देवबंद की मासिक पत्रिका"
+    },
+    {
+      "language": "अरबी",
+      "magazine": "अल-किफाह",
+      "description": "जमीयत उलेमा-ए-हिंद की पूर्व पाक्षिक पत्रिका"
+    },
+    {
+      "language": "अरबी",
+      "magazine": "अल-रायद",
+      "description": "दारुल उलूम नदवातुल उलमा की द्विसाप्ताहिक पत्रिका"
+    },
+    {
+      "language": "अरबी",
+      "magazine": "दावातुल हक",
+      "description": "दारुल उलूम देवबंद की पूर्व त्रैमासिक पत्रिका"
+    },
+    {
+      "language": "अरबी",
+      "magazine": "बिस्मोई",
+      "description": "मासिक पत्रिका"
+    },
+    {
+      "language": "अरबी",
+      "magazine": "गैरियोशी",
+      "description": "मासिक पत्रिका"
+    },
+    {
+      "language": "अरबी",
+      "magazine": "प्रांतिक",
+      "description": "पाक्षिक पत्रिका"
+    },
+    {
+      "language": "अरबी",
+      "magazine": "रूपकार",
+      "description": "मासिक पत्रिका"
+    },
+    {
+      "language": "बंगाली",
+      "magazine": "आनन्दलोक (আনন্দলোক)",
+      "description": "द्विसाप्ताहिक पत्रिका"
+    },
+    {
+      "language": "बंगाली",
+      "magazine": "आनंदमेला (আনন্দমেলা)",
+      "description": "पाक्षिक पत्रिका (हर महीने की 5 और 20 तारीख)"
+    },
+    {
+      "language": "बंगाली",
+      "magazine": "देश (দেশ)",
+      "description": "पाक्षिक पत्रिका (हर महीने की 2 और 17 तारीख)"
+    },
+    {
+      "language": "बंगाली",
+      "magazine": "गृहशोभा (গৃহশোভা)",
+      "description": "महिलाओं की द्विसाप्ताहिक पत्रिका"
+    },
+    {
+      "language": "बंगाली",
+      "magazine": "सानन्दा (সানন্দা)",
+      "description": "महिलाओं की पत्रिका"
+    },
+    {
+      "language": "बंगाली",
+      "magazine": "सप्ताहिक बर्तमान (সাপ্তাহিক বর্তমান)",
+      "description": "साप्ताहिक पत्रिका"
+    },
+    {
+      "language": "बंगाली",
+      "magazine": "उनिश कुड़ि (উনিশ কুড়ি)",
+      "description": "युवा वयस्कों पर केंद्रित पाक्षिक पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "बेटर फोटोग्राफी",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "बिजनेस इंडिया",
+      "description": "द्विमासिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "बिजनेस टुडे",
+      "description": "पाक्षिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "बिजनेसवर्ल्ड",
+      "description": "पाक्षिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "द कारवां",
+      "description": "राजनीति और संस्कृति की पत्रिका, दिल्ली प्रेस द्वारा प्रकाशित"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "सीएफओ इंडिया",
+      "description": "मासिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "चंपक",
+      "description": "बच्चों की पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "सीटीओ फोरम",
+      "description": "मासिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "डेटाक्वेस्ट",
+      "description": "पाक्षिक सूचना प्रौद्योगिकी"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "डिजिट",
+      "description": "आईटी गैजेट और मोबाइल फोन"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "डाउन टू अर्थ",
+      "description": "पर्यावरण और विकास की पाक्षिक राजनीति पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "इलेक्ट्रॉनिक्स फॉर यू",
+      "description": "प्रौद्योगिकी मासिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "एक्सप्रेस कंप्यूटर",
+      "description": "मासिक सूचना प्रौद्योगिकी"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "फेमिना इंडिया",
+      "description": "महिलाओं की पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "एफएचएम इंडिया",
+      "description": "मासिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "फिल्मफेयर",
+      "description": "बॉलीवुड पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "फोर्ब्स इंडिया",
+      "description": "व्यवसाय पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "फ्रंटलाइन",
+      "description": "समसामयिक मामलों की पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "गोवा टुडे",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "गोबर टाइम्स",
+      "description": "युवा वयस्कों के लिए मासिक पर्यावरण शिक्षा पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "जीक्यू",
+      "description": "भारतीय संस्करण"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "हिमाल साउथएशियन",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "इंडिया टुडे",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "इंटेलिजेंट कंप्यूटिंग चिप पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "न्यू इंडिया समाचार",
+      "description": "भारतीय सरकार द्वारा पाक्षिक पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "न्यू वुमन",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "ओपन",
+      "description": "समसामयिक मामले और फीचर पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "ओपन सोर्स फॉर यू",
+      "description": "मासिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "ऑर्गनाइजर",
+      "description": "साप्ताहिक समसामयिक मामले पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "आउटलुक",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "ओवरड्राइव",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "पैरेंटसर्कल",
+      "description": "पैरेंटिंग पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "पीसीक्वेस्ट",
+      "description": "प्रौद्योगिकी प्रकाशन"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "साइकोलॉज",
+      "description": "मासिक मानसिक स्वास्थ्य पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "रीडर्स डाइजेस्ट",
+      "description": "मासिक सामान्य रुचि पारिवारिक पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "रॉक स्ट्रीट जर्नल",
+      "description": "भारतीय स्वतंत्र संगीत परिदृश्य को कवर करती है"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "सैंक्चुअरी एशिया",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "सोसाइटी",
+      "description": "मासिक सेलिब्रिटी/लाइफस्टाइल पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "स्पोर्टस्टार",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "स्वराज्य",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "तहलका",
+      "description": "समाचार साप्ताहिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "टिंकल",
+      "description": "बच्चों की पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "टाइम मैगज़ीन एशिया",
+      "description": "साप्ताहिक"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "तिनपहाड़",
+      "description": "द्विमासिक, द्विभाषी"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "टुडेज़ ट्रैवलर",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "वरका",
+      "description": "मासिक; भोजन, जीवनशैली, फिल्म पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "वेदांत केसरी",
+      "description": "मासिक सांस्कृतिक/आध्यात्मिक, विवेकानंद और रामकृष्ण से प्रेरित"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "वर्व",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "वोग",
+      "description": "मासिक फैशन और जीवनशैली पत्रिका"
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "द वीक",
+      "description": ""
+    },
+    {
+      "language": "अंग्रेज़ी",
+      "magazine": "वुमन्स एरा",
+      "description": "भोजन फैशन और जीवनशैली पत्रिका"
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "बुद्धिप्रकाश",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "चंपक -बच्चों की पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "चेतना",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "चित्रलेखा (गुजराती चित्रलेखा) -साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "दलित चेतना",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "दाबक",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "डूट",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "गजलविशवा",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "गृहशोभा -द्विसाप्ताहिक महिला पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "गुजराती",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "कविलोक",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "कुमार",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "परवेश",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "रुचि",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "सफारी -मासिक विज्ञान पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "गुजराती",
+      "magazine": "शब्दरचना",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "अखंड ज्योति (हिंदी",
+      "description": "अखंड ज्योति)"
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "चंपक",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "फेमिना इंडिया",
+      "description": "महिला पत्रिका"
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "गृहशोभा",
+      "description": "द्विसाप्ताहिक महिला पत्रिका"
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "हंस",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "कदम्बिनी",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "मधु मुस्कान",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "मेरी सहेली",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "ओवरड्राइव",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "पराग",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "प्रतियोगिता दर्पण",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "सरस सलिल",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "सरिता",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "वनिता",
+      "description": ""
+    },
+    {
+      "language": "हिंदी",
+      "magazine": "योग संदेश",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "बालमंगला -बच्चों की पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "चंपक-बच्चों की पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "चुटुका -बच्चों की पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "गृहशोभा -द्विसाप्ताहिक महिला पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "कर्मवीर -साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "कस्तुरी",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "मंगला",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "मयुरा",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "ओ मानसे, पाक्षिक",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "रूपतारा",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "सखी",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "स्लम जगथु",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "सुधा -साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "तरंग-साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "टंटुरू -बच्चों की पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "कन्नड़",
+      "magazine": "तुषार",
+      "description": ""
+    },
+    {
+      "language": "कोंकणी",
+      "magazine": "रक्न्नो",
+      "description": "साप्ताहिक"
+    },
+    {
+      "language": "कोंकणी",
+      "magazine": "Vauraddeancho Ixtt",
+      "description": "साप्ताहिक"
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "बालभूमि",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "बालमंगलम",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "बलराम",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "भाषापोशिनी",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "बोबानम मोलियम",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "चंपक -बच्चों की पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "चंद्रिका -साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "चित्रभूमि",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "सिनेमा मंगलम",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "देशाभिमानी -साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "धनम",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "यूरेका",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "गृहशोभा -द्विसाप्ताहिक महिला पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "कलाकौमुदी",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "कन्याका",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "केरल कौमुदी -साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "लेबर इंडिया",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "मध्यमम साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "मंगलम साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "मनोरमा साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "मातृभूमि -सचित्र साप्ताहिक",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "पूम्पट्टा",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "प्रबोधानम",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "समकालिका मलयालम",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "वनिता",
+      "description": ""
+    },
+    {
+      "language": "मलयालम",
+      "magazine": "वेल्लिनाक्षत्रम",
+      "description": ""
+    },
+    {
+      "language": "मराठी",
+      "magazine": "चित्रलेखा (मराठी : चित्रलेखा)",
+      "description": "साप्ताहिक"
+    },
+    {
+      "language": "मराठी",
+      "magazine": "गृहशोभा",
+      "description": "द्विसाप्ताहिक महिला पत्रिका"
+    },
+    {
+      "language": "उड़िया",
+      "magazine": "सप्ताहिक समय (ओड़िया : ସପ୍ତହିକ)",
+      "description": "साप्तहिक्"
+    },
+    {
+      "language": "तमिल",
+      "magazine": "आनंद विकटन",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "चंपक -बच्चों की पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "सिनेमा एक्सप्रेस",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "फेमिना इंडिया -महिला पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "गृहशोभा -द्विसाप्ताहिक महिला पत्रिका",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "कल्कि",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "कुमुदम",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "कुंगुमम",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "पुथिया थलैमुराई",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "सिगप्पुनाडा",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "तुगलक",
+      "description": ""
+    },
+    {
+      "language": "तमिल",
+      "magazine": "विकटन",
+      "description": ""
+    },
+    {
+      "language": "तेलुगु",
+      "magazine": "आंध्र प्रभा",
+      "description": ""
+    },
+    {
+      "language": "तेलुगु",
+      "magazine": "अन्नदाता",
+      "description": "कृषि पत्रिका"
+    },
+    {
+      "language": "तेलुगु",
+      "magazine": "चम्पक",
+      "description": "बच्चों की पत्रिका"
+    },
+    {
+      "language": "तेलुगु",
+      "magazine": "चंदामामा",
+      "description": "बच्चों की मासिक पत्रिका"
+    },
+    {
+      "language": "तेलुगु",
+      "magazine": "ईनाडु",
+      "description": "साप्ताहिक पत्रिका"
+    },
+    {
+      "language": "तेलुगु",
+      "magazine": "गृहशोभा",
+      "description": "महिलाओं की द्विसाप्ताहिक पत्रिका"
+    },
+    {
+      "language": "तेलुगु",
+      "magazine": "रयथुबंधु",
+      "description": "कृषि पत्रिका"
+    },
+    {
+      "language": "तेलुगु",
+      "magazine": "सप्तगिरि",
+      "description": "मासिक भक्ति पत्रिका"
+    },
+    {
+      "language": "तेलुगु",
+      "magazine": "स्वाति",
+      "description": "साप्ताहिक"
+    },
+    {
+      "language": "उर्दू",
+      "magazine": "बिस्विन सादी",
+      "description": ""
+    },
+    {
+      "language": "उर्दू",
+      "magazine": "दिन दूनिया",
+      "description": ""
+    },
+    {
+      "language": "उर्दू",
+      "magazine": "काश्फुल अख़बार",
+      "description": ""
+    },
+    {
+      "language": "उर्दू",
+      "magazine": "मासिक दारुल उलूम",
+      "description": "दारुल उलूम देवबंद की मासिक पत्रिका"
+    },
+    {
+      "language": "उर्दू",
+      "magazine": "शबख़ून",
+      "description": ""
+    },
+    {
+      "language": "उर्दू",
+      "magazine": "शायर",
+      "description": ""
+    },
+    {
+      "language": "उर्दू",
+      "magazine": "शमा",
+      "description": ""
+    },
+    {
+      "language": "उर्दू",
+      "magazine": "सवाद-ए-आज़म",
+      "description": ""
+    },
+    {
+      "language": "उर्दू",
+      "magazine": "नूरी किरण",
+      "description": ""
+    }
+  ],
+  "meta": {
+    "title": "भारत में पत्रिकाओं की सूची (भाषावार) - Free Download",
+    "description": "भारत में प्रकाशित पत्रिकाओं की भाषावार सूची, पत्रिका के प्रकार या विवरण सहित। Contains 174 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में पत्रिकाओं की सूची (भाषावार) | ListBase",
+    "seo_description": "Download भारत में पत्रिकाओं की सूची (भाषावार) — 174 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 174 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%93%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80"
+    ]
+  }
+}

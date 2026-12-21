@@ -1,0 +1,1632 @@
+{
+  "id": "hi-bharat-ke-niji-vishwavidyalaya",
+  "name": "भारत के निजी विश्वविद्यालयों की सूची",
+  "title": "भारत के निजी विश्वविद्यालयों की सूची",
+  "description": "भारत के निजी विश्वविद्यालयों की सूची, प्रदेश, स्थान, स्थापना तिथि और विशेषज्ञता सहित।",
+  "category": "education",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%95%E0%A5%87_%E0%A4%A8%E0%A4%BF%E0%A4%9C%E0%A5%80_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%95%E0%A5%87_%E0%A4%A8%E0%A4%BF%E0%A4%9C%E0%A5%80_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+  "updated": "2026-12",
+  "record_count": 197,
+  "columns": [
+    {
+      "key": "university",
+      "label": "University",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "ugc_12b",
+      "label": "Ugc 12b",
+      "type": "string"
+    },
+    {
+      "key": "established",
+      "label": "Established",
+      "type": "number"
+    },
+    {
+      "key": "specialization",
+      "label": "Specialization",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "university": "अपेक्स प्रोफेसनल युनिवर्सिटी",
+      "state": "अरुणाचल प्रदेश",
+      "location": "Pasighat",
+      "ugc_12b": "नहीं",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Arunachal University of Studies",
+      "state": "अरुणाचल प्रदेश",
+      "location": "Namsai",
+      "ugc_12b": "नहीं",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Arunodaya University",
+      "state": "अरुणाचल प्रदेश",
+      "location": "Itanagar",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Himalayan University",
+      "state": "अरुणाचल प्रदेश",
+      "location": "Itanagar",
+      "ugc_12b": "नहीं",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Indira Gandhi Technological and Medical Sciences University",
+      "state": "अरुणाचल प्रदेश",
+      "location": "Ziro",
+      "ugc_12b": "नहीं",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "North East Frontier Technical University",
+      "state": "अरुणाचल प्रदेश",
+      "location": "Aalo",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Venkateshwara Open University",
+      "state": "अरुणाचल प्रदेश",
+      "location": "Naharlagun",
+      "ugc_12b": "नहीं",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Assam Don Bosco University",
+      "state": "Assam",
+      "location": "Guwahati",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Assam Down Town University",
+      "state": "Assam",
+      "location": "Guwahati",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Kaziranga University",
+      "state": "Assam",
+      "location": "Jorhat",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "महापुरुष श्रीमन्त शंकरदेव विश्वविद्यालय",
+      "state": "Assam",
+      "location": "नगाँव",
+      "ugc_12b": "नहीं",
+      "established": "2013",
+      "specialization": "मानविकी"
+    },
+    {
+      "university": "Royal Global University",
+      "state": "Assam",
+      "location": "गौहाटी",
+      "ugc_12b": "नहीं",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "K. K. University",
+      "state": "Bihar",
+      "location": "Nalanda",
+      "ugc_12b": "नहीं",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Sandip University, Sijoul",
+      "state": "Bihar",
+      "location": "Madhubani",
+      "ugc_12b": "नहीं",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Amity University, Raipur",
+      "state": "Chhattisgarh",
+      "location": "Raipur",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Dr. C. V. Raman University",
+      "state": "Chhattisgarh",
+      "location": "Kota",
+      "ugc_12b": "हाँ",
+      "established": "2006",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "ICFAI University, Raipur",
+      "state": "Chhattisgarh",
+      "location": "Raipur",
+      "ugc_12b": "नहीं",
+      "established": "2011",
+      "specialization": "Management"
+    },
+    {
+      "university": "ISBM University",
+      "state": "Chhattisgarh",
+      "location": "Chhura",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "ITM University, Raipur",
+      "state": "Chhattisgarh",
+      "location": "Naya Raipur",
+      "ugc_12b": "नहीं",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Kalinga University",
+      "state": "Chhattisgarh",
+      "location": "Raipur",
+      "ugc_12b": "नहीं",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Maharishi University of Management and Technology",
+      "state": "Chhattisgarh",
+      "location": "Bilaspur",
+      "ugc_12b": "नहीं",
+      "established": "2002",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "MATS University",
+      "state": "Chhattisgarh",
+      "location": "Raipur",
+      "ugc_12b": "हाँ",
+      "established": "2006",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "O.P. Jindal University",
+      "state": "Chhattisgarh",
+      "location": "Raigarh",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Ahmedabad University",
+      "state": "Gujarat",
+      "location": "Ahmedabad",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Anant National University",
+      "state": "Gujarat",
+      "location": "Ahmedabad",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "Architecture, Planning"
+    },
+    {
+      "university": "AURO University",
+      "state": "Gujarat",
+      "location": "Surat",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "C. U. Shah University",
+      "state": "Gujarat",
+      "location": "Wadhwan",
+      "ugc_12b": "हाँ",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Calorx Teachers' University",
+      "state": "Gujarat",
+      "location": "Ahmedabad",
+      "ugc_12b": "नहीं",
+      "established": "2009",
+      "specialization": "Teacher education"
+    },
+    {
+      "university": "CEPT University",
+      "state": "Gujarat",
+      "location": "Ahmedabad",
+      "ugc_12b": "नहीं",
+      "established": "2005",
+      "specialization": "Architecture, Planning"
+    },
+    {
+      "university": "Charotar University of Science and Technology",
+      "state": "Gujarat",
+      "location": "Changa",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Dhirubhai Ambani Institute of Information and Communication Technology",
+      "state": "Gujarat",
+      "location": "Gandhinagar",
+      "ugc_12b": "हाँ",
+      "established": "2003",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Ganpat University",
+      "state": "Gujarat",
+      "location": "Mehsana",
+      "ugc_12b": "हाँ",
+      "established": "2005",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "GLS University",
+      "state": "Gujarat",
+      "location": "Ahmedabad",
+      "ugc_12b": "नहीं",
+      "established": "2015",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "GSFC University",
+      "state": "Gujarat",
+      "location": "Vadodara",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "Engineering"
+    },
+    {
+      "university": "Indian Institute of Public Health, Gandhinagar",
+      "state": "Gujarat",
+      "location": "Gandhinagar",
+      "ugc_12b": "नहीं",
+      "established": "2015",
+      "specialization": "Public health"
+    },
+    {
+      "university": "Indus University",
+      "state": "Gujarat",
+      "location": "Ahmedabad",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Institute of Advanced Research",
+      "state": "Gujarat",
+      "location": "Gandhinagar",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "ITM Vocational University",
+      "state": "Gujarat",
+      "location": "Waghodia",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Kadi Sarva Vishwavidyalaya",
+      "state": "Gujarat",
+      "location": "Gandhinagar",
+      "ugc_12b": "हाँ",
+      "established": "2007",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Karnavati University",
+      "state": "Gujarat",
+      "location": "Gandhinagar",
+      "ugc_12b": "नहीं",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Lakulish Yoga University",
+      "state": "Gujarat",
+      "location": "Gandhinagar",
+      "ugc_12b": "नहीं",
+      "established": "2013",
+      "specialization": "Yoga"
+    },
+    {
+      "university": "Marwadi University",
+      "state": "Gujarat",
+      "location": "Rajkot",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Navrachana University",
+      "state": "Gujarat",
+      "location": "Vadodara",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Nirma University",
+      "state": "Gujarat",
+      "location": "Ahmedabad",
+      "ugc_12b": "हाँ",
+      "established": "2003",
+      "specialization": "Technology"
+    },
+    {
+      "university": "P P Savani University",
+      "state": "Gujarat",
+      "location": "Kosamba",
+      "ugc_12b": "नहीं",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Pandit Deendayal Petroleum University",
+      "state": "Gujarat",
+      "location": "Gandhinagar",
+      "ugc_12b": "हाँ",
+      "established": "2007",
+      "specialization": "Energy"
+    },
+    {
+      "university": "Parul University",
+      "state": "Gujarat",
+      "location": "Vadodara",
+      "ugc_12b": "नहीं",
+      "established": "2015",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Plastindia International University",
+      "state": "Gujarat",
+      "location": "Vapi",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "Plastics engineering"
+    },
+    {
+      "university": "Rai University",
+      "state": "Gujarat",
+      "location": "Ahmedabad",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "RK University",
+      "state": "Gujarat",
+      "location": "Rajkot",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Sankalchand Patel University",
+      "state": "Gujarat",
+      "location": "Visnagar",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Swarnim Startup & Innovation University",
+      "state": "Gujarat",
+      "location": "Gandhinagar",
+      "ugc_12b": "नहीं",
+      "established": "2017",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "TeamLease Skills University",
+      "state": "Gujarat",
+      "location": "Vadodara",
+      "ugc_12b": "नहीं",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Uka Tarsadia University",
+      "state": "Gujarat",
+      "location": "Bardoli",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "Science, Technology"
+    },
+    {
+      "university": "Al-Falah University",
+      "state": "Haryana",
+      "location": "Faridabad",
+      "ugc_12b": "हाँ",
+      "established": "2014",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Amity University, Gurgaon",
+      "state": "Haryana",
+      "location": "Pachgaon",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Ansal University",
+      "state": "Haryana",
+      "location": "Gurgaon",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Apeejay Stya University",
+      "state": "Haryana",
+      "location": "Sohna",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Ashoka University",
+      "state": "Haryana",
+      "location": "Sonepat",
+      "ugc_12b": "हाँ",
+      "established": "2014",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Baba Mast Nath University",
+      "state": "Haryana",
+      "location": "Rohtak",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "BML Munjal University",
+      "state": "Haryana",
+      "location": "Sidhrawali",
+      "ugc_12b": "हाँ",
+      "established": "2014",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "GD Goenka University",
+      "state": "Haryana",
+      "location": "Gurgaon",
+      "ugc_12b": "हाँ",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Jagan Nath University, NCR",
+      "state": "Haryana",
+      "location": "Jhajjar",
+      "ugc_12b": "हाँ",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "K.R. Mangalam University",
+      "state": "Haryana",
+      "location": "Gurgaon",
+      "ugc_12b": "हाँ",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Maharishi Markandeshwar University, Sadopur",
+      "state": "Haryana",
+      "location": "Ambala",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Manav Rachna University",
+      "state": "Haryana",
+      "location": "Faridabad",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "MVN University",
+      "state": "Haryana",
+      "location": "Palwal",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "NIILM University",
+      "state": "Haryana",
+      "location": "Kaithal",
+      "ugc_12b": "नहीं",
+      "established": "2011",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "O. P. Jindal Global University",
+      "state": "Haryana",
+      "location": "Sonipat",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "PDM University",
+      "state": "Haryana",
+      "location": "Bahadurgarh",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Shree Guru Gobind Singh Tricentenary University",
+      "state": "Haryana",
+      "location": "Gurgaon",
+      "ugc_12b": "हाँ",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "SRM University, Haryana",
+      "state": "Haryana",
+      "location": "Sonepat",
+      "ugc_12b": "हाँ",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Starex University",
+      "state": "Haryana",
+      "location": "Gurgaon",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "The Northcap University",
+      "state": "Haryana",
+      "location": "Gurgaon",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Abhilashi University",
+      "state": "Himachal Pradesh",
+      "location": "Shimla",
+      "ugc_12b": "हाँ",
+      "established": "2015",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Alakh Prakash Goyal University",
+      "state": "Himachal Pradesh",
+      "location": "Shimla",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Arni University",
+      "state": "Himachal Pradesh",
+      "location": "Kangra",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Baddi University of Emerging Sciences and Technologies",
+      "state": "Himachal Pradesh",
+      "location": "Baddi",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Bahra University",
+      "state": "Himachal Pradesh",
+      "location": "Waknaghat",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Career Point University, Hamirpur",
+      "state": "Himachal Pradesh",
+      "location": "Bhoranj",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Chitkara University, Himachal Pradesh",
+      "state": "Himachal Pradesh",
+      "location": "Solan",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "Technology, Engineering"
+    },
+    {
+      "university": "Eternal University",
+      "state": "Himachal Pradesh",
+      "location": "Baru Sahib",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "ICFAI University, Himachal Pradesh",
+      "state": "Himachal Pradesh",
+      "location": "Solan",
+      "ugc_12b": "नहीं",
+      "established": "2011",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "IEC University",
+      "state": "Himachal Pradesh",
+      "location": "Solan",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Indus International University",
+      "state": "Himachal Pradesh",
+      "location": "Haroli",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Jaypee University of Information Technology",
+      "state": "Himachal Pradesh",
+      "location": "Waknaghat",
+      "ugc_12b": "हाँ",
+      "established": "2002",
+      "specialization": "Information Technology"
+    },
+    {
+      "university": "Maharaja Agrasen University",
+      "state": "Himachal Pradesh",
+      "location": "Solan",
+      "ugc_12b": "हाँ",
+      "established": "2013",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Maharishi Markandeshwar University, Solan",
+      "state": "Himachal Pradesh",
+      "location": "Solan",
+      "ugc_12b": "नहीं",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Manav Bharti University",
+      "state": "Himachal Pradesh",
+      "location": "Solan",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Shoolini University of Biotechnology and Management Sciences",
+      "state": "Himachal Pradesh",
+      "location": "Solan",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "Biotechnology, management"
+    },
+    {
+      "university": "Sri Sai University",
+      "state": "Himachal Pradesh",
+      "location": "Palampur",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "AISECT University, Jharkhand",
+      "state": "Jharkhand",
+      "location": "Hazaribagh",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Amity University, Jharkhand",
+      "state": "Jharkhand",
+      "location": "Ranchi",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Institute of Chartered Financial Analysts of India University, Jharkhand",
+      "state": "Jharkhand",
+      "location": "Ranchi",
+      "ugc_12b": "नहीं",
+      "established": "2008",
+      "specialization": "Management"
+    },
+    {
+      "university": "Jharkhand Rai University",
+      "state": "Ranchi",
+      "location": "नहीं",
+      "ugc_12b": "2012",
+      "established": "सामान्य",
+      "specialization": ""
+    },
+    {
+      "university": "Alliance University",
+      "state": "Karnataka",
+      "location": "Bangalore",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "Management"
+    },
+    {
+      "university": "Presidency University",
+      "state": "Karnataka",
+      "location": "Bangalore",
+      "ugc_12b": "नहीं",
+      "established": "2013",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Azim Premji University",
+      "state": "Karnataka",
+      "location": "Bangalore",
+      "ugc_12b": "नहीं",
+      "established": "2010",
+      "specialization": "Education"
+    },
+    {
+      "university": "AISECT University",
+      "state": "Madhya Pradesh",
+      "location": "Bhopal",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Amity University, Gwalior",
+      "state": "Madhya Pradesh",
+      "location": "Gwalior",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "ITM University, Gwalior",
+      "state": "Madhya Pradesh",
+      "location": "Gwalior",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "AKS University",
+      "state": "Madhya Pradesh",
+      "location": "Satna",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "Agricultural,Technology"
+    },
+    {
+      "university": "Jaypee University of Engineering and Technology",
+      "state": "Madhya Pradesh",
+      "location": "Guna",
+      "ugc_12b": "हाँ",
+      "established": "2003",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Oriental University",
+      "state": "Madhya Pradesh",
+      "location": "Indore",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "People's University",
+      "state": "Madhya Pradesh",
+      "location": "Bhopal",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "Healthcare"
+    },
+    {
+      "university": "RKDF University",
+      "state": "Madhya Pradesh",
+      "location": "Bhopal",
+      "ugc_12b": "नहीं",
+      "established": "2011",
+      "specialization": "Science, Technology"
+    },
+    {
+      "university": "Sri Satya Sai University of Technology & Medical Sciences",
+      "state": "Madhya Pradesh",
+      "location": "Madhya Pradesh",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "Medicine"
+    },
+    {
+      "university": "Amity University, Mumbai",
+      "state": "Maharashtra",
+      "location": "Mumbai",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Ajeenkya DY Patil University",
+      "state": "Maharashtra",
+      "location": "Pune",
+      "ugc_12b": "हाँ",
+      "established": "2015",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "CMJ University",
+      "state": "Meghalaya",
+      "location": "Shillong",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Institute of Chartered Financial Analysts of India University, Meghalaya",
+      "state": "Meghalaya",
+      "location": "Tura",
+      "ugc_12b": "नहीं",
+      "established": "2009",
+      "specialization": "Management"
+    },
+    {
+      "university": "Mahatma Gandhi University",
+      "state": "Meghalaya",
+      "location": "Nongpoh",
+      "ugc_12b": "नहीं",
+      "established": "2011",
+      "specialization": "Management"
+    },
+    {
+      "university": "Martin Luther Christian University",
+      "state": "Meghalaya",
+      "location": "Shillong",
+      "ugc_12b": "हाँ",
+      "established": "2005",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Techno Global University",
+      "state": "Meghalaya",
+      "location": "Shillong",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "Technology"
+    },
+    {
+      "university": "University of Science and Technology, Meghalaya (USTM)",
+      "state": "Meghalaya",
+      "location": "Ri-Bhoi",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "University of Technology and Management",
+      "state": "Meghalaya",
+      "location": "Shillong",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "William Carey University",
+      "state": "Meghalaya",
+      "location": "Shillong",
+      "ugc_12b": "नहीं",
+      "established": "2005",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Institute of Chartered Financial Analysts of India University, Mizoram",
+      "state": "Mizoram",
+      "location": "Aizawl",
+      "ugc_12b": "हाँ",
+      "established": "2006",
+      "specialization": "Management"
+    },
+    {
+      "university": "The Global Open University Nagaland",
+      "state": "Nagaland",
+      "location": "Dimapur",
+      "ugc_12b": "हाँ",
+      "established": "2006",
+      "specialization": "Distance education"
+    },
+    {
+      "university": "Institute of Chartered Financial Analysts of India University, Nagaland",
+      "state": "Nagaland",
+      "location": "Dimapur",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "Management"
+    },
+    {
+      "university": "St. Joseph University",
+      "state": "Nagaland",
+      "location": "Dimapur",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Centurion University of Technology and Management",
+      "state": "Odisha",
+      "location": "Bhubaneswar",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Sri Sri University",
+      "state": "Odisha",
+      "location": "Cuttack",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "Humanities, Social Sciences"
+    },
+    {
+      "university": "Xavier University",
+      "state": "Odisha",
+      "location": "Bhubaneswar",
+      "ugc_12b": "हाँ",
+      "established": "2013",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Desh Bhagat University",
+      "state": "Punjab",
+      "location": "Mandi Gobindgarh",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Chitkara University, Punjab",
+      "state": "Punjab",
+      "location": "Rajpura",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Chandigarh University",
+      "state": "Punjab",
+      "location": "Gharuan",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Lovely Professional University",
+      "state": "Punjab",
+      "location": "Phagwara",
+      "ugc_12b": "हाँ",
+      "established": "2006",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Sri Guru Granth Sahib World University",
+      "state": "Punjab",
+      "location": "Fatehgarh Sahib",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Amity University, Jaipur",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "RNB Global University",
+      "state": "Rajasthan",
+      "location": "Bikaner",
+      "ugc_12b": "नहीं",
+      "established": "2015",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "University of Engineering & Management, Jaipur",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Bhagwant University",
+      "state": "Rajasthan",
+      "location": "Ajmer",
+      "ugc_12b": "नहीं",
+      "established": "2008",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Dr. K.N.Modi University",
+      "state": "Rajasthan",
+      "location": "Newai",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Homoeopathy University",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "Homoeopathy"
+    },
+    {
+      "university": "Institute of Chartered Financial Analysts of India University, Jaipur",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "Management"
+    },
+    {
+      "university": "Jagannath University",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Shri Jagdishprasad Jhabarmal Tibrewala University",
+      "state": "Rajasthan",
+      "location": "Jhunjhunu",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Jaipur National University",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2007",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Vivekananda Global University",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "नहीं",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Jayoti Vidyapeeth Women's University",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "Women's only"
+    },
+    {
+      "university": "Jodhpur National University",
+      "state": "Rajasthan",
+      "location": "Jodhpur",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "JK Lakshmipat University",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Mahatma Gandhi University of Medical Sciences and Technology",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "Medicine"
+    },
+    {
+      "university": "Mahatma Jyoti Rao Phoole University",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "नहीं",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Manipal University, Jaipur",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Mewar University",
+      "state": "Rajasthan",
+      "location": "Chittorgarh",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "NIIT University",
+      "state": "Rajasthan",
+      "location": "Neemrana",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Geetanjali University",
+      "state": "Rajasthan",
+      "location": "Udaipur",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "Medicine"
+    },
+    {
+      "university": "NIMS University, Jaipur",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Pacific University",
+      "state": "Rajasthan",
+      "location": "Udaipur",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Pratap University",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Raffles University",
+      "state": "Rajasthan",
+      "location": "Neemrana",
+      "ugc_12b": "नहीं",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Shridhar University",
+      "state": "Rajasthan",
+      "location": "Pilani",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Singhania University",
+      "state": "Rajasthan",
+      "location": "Jhunjhunu",
+      "ugc_12b": "नहीं",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Sir Padampat Singhania University",
+      "state": "Rajasthan",
+      "location": "Udaipur",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Sunrise University",
+      "state": "Rajasthan",
+      "location": "Alwar",
+      "ugc_12b": "नहीं",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Suresh Gyan Vihar University",
+      "state": "Rajasthan",
+      "location": "जयपुर",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "General"
+    },
+    {
+      "university": "Eastern Institute for Integrated Learning in Management University",
+      "state": "Sikkim",
+      "location": "Jorethang",
+      "ugc_12b": "हाँ",
+      "established": "2006",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Institute of Chartered Financial Analysts of India University, Sikkim",
+      "state": "Sikkim",
+      "location": "Gangtok",
+      "ugc_12b": "हाँ",
+      "established": "2004",
+      "specialization": "Management"
+    },
+    {
+      "university": "Sikkim Manipal University",
+      "state": "Sikkim",
+      "location": "Gangtok",
+      "ugc_12b": "हाँ",
+      "established": "1995",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Vinayaka Missions Sikkim University",
+      "state": "Sikkim",
+      "location": "Gangtok",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Institute of Chartered Financial Analysts of India University, Tripura",
+      "state": "Tripura",
+      "location": "Agartala",
+      "ugc_12b": "हाँ",
+      "established": "2004",
+      "specialization": "Management"
+    },
+    {
+      "university": "Amity University, Noida",
+      "state": "Uttar Pradesh",
+      "location": "Noida",
+      "ugc_12b": "हाँ",
+      "established": "2005",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Era University",
+      "state": "Uttar Pradesh",
+      "location": "Lucknow",
+      "ugc_12b": "नहीं",
+      "established": "2016",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Babu Banarasi Das University",
+      "state": "Uttar Pradesh",
+      "location": "Lucknow",
+      "ugc_12b": "नहीं",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Amity University, Lucknow",
+      "state": "Uttar Pradesh",
+      "location": "Lucknow",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Galgotias University",
+      "state": "Uttar Pradesh",
+      "location": "Greater Noida",
+      "ugc_12b": "हाँ",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "GLA University",
+      "state": "Uttar Pradesh",
+      "location": "Mathura",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "IFTM University",
+      "state": "Uttar Pradesh",
+      "location": "Moradabad",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Integral University",
+      "state": "Uttar Pradesh",
+      "location": "Lucknow",
+      "ugc_12b": "हाँ",
+      "established": "2004",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Invertis University",
+      "state": "Uttar Pradesh",
+      "location": "Bareilly",
+      "ugc_12b": "हाँ",
+      "established": "2010",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Jagadguru Rambhadracharya Handicapped University",
+      "state": "Uttar Pradesh",
+      "location": "Chitrakoot",
+      "ugc_12b": "नहीं",
+      "established": "2001",
+      "specialization": "Special"
+    },
+    {
+      "university": "Mangalayatan University",
+      "state": "Uttar Pradesh",
+      "location": "Aligarh",
+      "ugc_12b": "हाँ",
+      "established": "2006",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Mohammad Ali Jauhar University",
+      "state": "Uttar Pradesh",
+      "location": "Rampur",
+      "ugc_12b": "हाँ",
+      "established": "2006",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Sharda University",
+      "state": "Uttar Pradesh",
+      "location": "Greater Noida",
+      "ugc_12b": "हाँ",
+      "established": "2009",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Shiv Nadar University",
+      "state": "Uttar Pradesh",
+      "location": "Greater Noida",
+      "ugc_12b": "नहीं",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Shri Venkateshwara University",
+      "state": "Uttar Pradesh",
+      "location": "Gajraula",
+      "ugc_12b": "नहीं",
+      "established": "2010",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Swami Vivekanand Subharti University",
+      "state": "Uttar Pradesh",
+      "location": "Meerut",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Shobhit University",
+      "state": "Uttar Pradesh",
+      "location": "Meerut",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Teerthanker Mahaveer University",
+      "state": "Uttar Pradesh",
+      "location": "Moradabad",
+      "ugc_12b": "हाँ",
+      "established": "2008",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "IIMT University",
+      "state": "Uttar Pradesh",
+      "location": "Meerut",
+      "ugc_12b": "नहीं",
+      "established": "1994",
+      "specialization": "General"
+    },
+    {
+      "university": "The Glocal University",
+      "state": "Uttar Pradesh",
+      "location": "Saharanpur",
+      "ugc_12b": "नहीं",
+      "established": "2012",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Dev Sanskriti Vishwavidyalaya",
+      "state": "उत्तराखण्ड",
+      "location": "Haridwar",
+      "ugc_12b": "हाँ",
+      "established": "2002",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "DIT University",
+      "state": "उत्तराखण्ड",
+      "location": "देहरादून",
+      "ugc_12b": "हाँ",
+      "established": "2013",
+      "specialization": "Technology"
+    },
+    {
+      "university": "Graphic Era Hill University",
+      "state": "उत्तराखण्ड",
+      "location": "देहरादून",
+      "ugc_12b": "नहीं",
+      "established": "2011",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "Himgiri Zee University",
+      "state": "उत्तराखण्ड",
+      "location": "देहरादून",
+      "ugc_12b": "हाँ",
+      "established": "2003",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "ICFAI University, Dehradun",
+      "state": "उत्तराखण्ड",
+      "location": "देहरादून",
+      "ugc_12b": "हाँ",
+      "established": "2003",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "पोट्रोलियम एवं ऊर्जा अध्ययन विश्वविद्यालय",
+      "state": "उत्तराखण्ड",
+      "location": "देहरादून",
+      "ugc_12b": "हाँ",
+      "established": "2003",
+      "specialization": "ऊर्जा"
+    },
+    {
+      "university": "पतंजलि विश्वविद्यालय",
+      "state": "उत्तराखण्ड",
+      "location": "हरिद्वार",
+      "ugc_12b": "हाँ",
+      "established": "2002",
+      "specialization": "योग"
+    },
+    {
+      "university": "Techno India University",
+      "state": "West Bengal",
+      "location": "New Town, Kolkata",
+      "ugc_12b": "नहीं",
+      "established": "2012",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Adamas University",
+      "state": "West Bengal",
+      "location": "Barasat",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "JIS University",
+      "state": "West Bengal",
+      "location": "Agarpara",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "Seacom Skills University",
+      "state": "West Bengal",
+      "location": "Birbhum",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "Technology"
+    },
+    {
+      "university": "University of Engineering & Management (UEM), Kolkata",
+      "state": "West Bengal",
+      "location": "New Town, Kolkata",
+      "ugc_12b": "नहीं",
+      "established": "2014",
+      "specialization": "Technology, Management"
+    },
+    {
+      "university": "नेवतिया विश्वविद्यालय",
+      "state": "West Bengal",
+      "location": "सरिशा",
+      "ugc_12b": "नहीं",
+      "established": "2015",
+      "specialization": "सामान्य"
+    },
+    {
+      "university": "एमिटी विश्वविद्यालय, कोलकाता",
+      "state": "West Bengal",
+      "location": "न्यू टाउन, कोलकाता",
+      "ugc_12b": "नहीं",
+      "established": "2015",
+      "specialization": "सामान्य"
+    }
+  ],
+  "meta": {
+    "title": "भारत के निजी विश्वविद्यालयों की सूची - Free Download",
+    "description": "भारत के निजी विश्वविद्यालयों की सूची, प्रदेश, स्थान, स्थापना तिथि और विशेषज्ञता सहित। Contains 197 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत के निजी विश्वविद्यालयों की सूची | ListBase",
+    "seo_description": "Download भारत के निजी विश्वविद्यालयों की सूची — 197 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 197 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%95%E0%A5%87_%E0%A4%A8%E0%A4%BF%E0%A4%9C%E0%A5%80_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80"
+    ]
+  }
+}

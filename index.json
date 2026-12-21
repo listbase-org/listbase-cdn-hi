@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-20T02:15:37.665Z",
-  "total_datasets": 583,
-  "total_records": 2020671,
+  "generated": "2026-12-21T02:27:41.301Z",
+  "total_datasets": 584,
+  "total_records": 2020868,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1123,6 +1123,33 @@
         "xlsx": {
           "name": "hi-ayurvigyan-mahavidyalaya_HI.xlsx",
           "size": 32360
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ke-niji-vishwavidyalaya",
+      "name": "भारत के निजी विश्वविद्यालयों की सूची",
+      "category": "education",
+      "record_count": 197,
+      "columns": [
+        "university",
+        "state",
+        "location",
+        "ugc_12b",
+        "established",
+        "specialization"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%95%E0%A5%87_%E0%A4%A8%E0%A4%BF%E0%A4%9C%E0%A5%80_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+      "updated": "2026-12",
+      "size": 49160,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ke-niji-vishwavidyalaya_HI.csv",
+          "size": 19947
+        },
+        "xlsx": {
+          "name": "hi-bharat-ke-niji-vishwavidyalaya_HI.xlsx",
+          "size": 15207
         }
       }
     },

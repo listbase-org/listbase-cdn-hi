@@ -1,0 +1,91 @@
+{
+  "id": "hi-rajyavar-matsya-utpadan",
+  "name": "भारत में राज्यवार मत्स्य उत्पादन",
+  "title": "भारत में राज्यवार मत्स्य उत्पादन",
+  "description": "भारत के प्रमुख मत्स्य उत्पादक राज्यों की सूची और उनका कुल मत्स्य उत्पादन (मीट्रिक टन में)।",
+  "category": "agriculture",
+  "source": "https://hi.wikipedia.org/wiki/भारत_में_मत्स्य_पालन",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_में_मत्स्य_पालन",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "production_tonnes",
+      "label": "Production Tonnes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "1",
+      "state": "पश्चिम बंगाल",
+      "production_tonnes": "1,447,260"
+    },
+    {
+      "rank": "2",
+      "state": "आंध्र प्रदेश",
+      "production_tonnes": "1,010,830"
+    },
+    {
+      "rank": "3",
+      "state": "गुजरात",
+      "production_tonnes": "721,910"
+    },
+    {
+      "rank": "4",
+      "state": "केरल",
+      "production_tonnes": "667,330"
+    },
+    {
+      "rank": "5",
+      "state": "तमिलनाडु",
+      "production_tonnes": "559,360"
+    },
+    {
+      "rank": "6",
+      "state": "महाराष्ट्र",
+      "production_tonnes": "556,450"
+    },
+    {
+      "rank": "7",
+      "state": "उत्तर प्रदेश",
+      "production_tonnes": "325,950"
+    },
+    {
+      "rank": "8",
+      "state": "बिहार",
+      "production_tonnes": "319,100"
+    },
+    {
+      "rank": "9",
+      "state": "कर्नाटक",
+      "production_tonnes": "297,690"
+    },
+    {
+      "rank": "10",
+      "state": "झारखंड",
+      "production_tonnes": "210,234"
+    }
+  ],
+  "meta": {
+    "title": "भारत में राज्यवार मत्स्य उत्पादन - Free Download",
+    "description": "भारत के प्रमुख मत्स्य उत्पादक राज्यों की सूची और उनका कुल मत्स्य उत्पादन (मीट्रिक टन में)। Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में राज्यवार मत्स्य उत्पादन | ListBase",
+    "seo_description": "Download भारत में राज्यवार मत्स्य उत्पादन — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_में_मत्स्य_पालन"
+    ]
+  }
+}

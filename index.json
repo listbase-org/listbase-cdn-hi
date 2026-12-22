@@ -1,12 +1,12 @@
 {
   "lang": "hi",
-  "generated": "2026-12-22T02:14:33.748Z",
-  "total_datasets": 588,
-  "total_records": 2021811,
+  "generated": "2026-12-22T02:14:37.287Z",
+  "total_datasets": 589,
+  "total_records": 2021821,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -455,6 +455,30 @@
         "xlsx": {
           "name": "hi-rajyavar-chawal-utpadan_HI.xlsx",
           "size": 7822
+        }
+      }
+    },
+    {
+      "id": "hi-rajyavar-matsya-utpadan",
+      "name": "भारत में राज्यवार मत्स्य उत्पादन",
+      "category": "agriculture",
+      "record_count": 10,
+      "columns": [
+        "rank",
+        "state",
+        "production_tonnes"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_में_मत्स्य_पालन",
+      "updated": "2026-12",
+      "size": 3211,
+      "files": {
+        "csv": {
+          "name": "hi-rajyavar-matsya-utpadan_HI.csv",
+          "size": 452
+        },
+        "xlsx": {
+          "name": "hi-rajyavar-matsya-utpadan_HI.xlsx",
+          "size": 7122
         }
       }
     },

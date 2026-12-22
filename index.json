@@ -1,12 +1,12 @@
 {
   "lang": "hi",
-  "generated": "2026-12-21T02:28:05.048Z",
-  "total_datasets": 586,
-  "total_records": 2021752,
+  "generated": "2026-12-22T02:14:29.752Z",
+  "total_datasets": 587,
+  "total_records": 2021800,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -173,6 +173,30 @@
         "xlsx": {
           "name": "hi-bharat-ke-bandh-jalashay_HI.xlsx",
           "size": 8615
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ki-pramukh-naharen",
+      "name": "भारत की प्रमुख नहरें (राज्यवार)",
+      "category": "agriculture",
+      "record_count": 48,
+      "columns": [
+        "state",
+        "canal",
+        "description"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_की_नहरें",
+      "updated": "2026-12",
+      "size": 13599,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ki-pramukh-naharen_HI.csv",
+          "size": 8443
+        },
+        "xlsx": {
+          "name": "hi-bharat-ki-pramukh-naharen_HI.xlsx",
+          "size": 9039
         }
       }
     },

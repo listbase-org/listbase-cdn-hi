@@ -1,0 +1,80 @@
+{
+  "id": "hi-krishi-sansthan-vishwavidyalaya",
+  "name": "भारत के प्रमुख कृषि संस्थान एवं कृषि विश्वविद्यालय",
+  "title": "भारत के प्रमुख कृषि संस्थान एवं कृषि विश्वविद्यालय",
+  "description": "भारत के प्रमुख कृषि अनुसंधान संस्थान और कृषि विश्वविद्यालयों की सूची उनके स्थान सहित।",
+  "category": "agriculture",
+  "source": "https://hi.wikipedia.org/wiki/भारत_में_कृषि",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_में_कृषि",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "institution",
+      "label": "Institution",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "institution": "भारतीय कृषि अनुसंधान परिषद",
+      "location": "नई दिल्ली"
+    },
+    {
+      "institution": "जवाहरलाल नेहरू कृषि विश्वविद्यालय",
+      "location": "जबलपुर"
+    },
+    {
+      "institution": "इंदिरा गांधी कृषि विश्वविद्यालय",
+      "location": "रायपुर"
+    },
+    {
+      "institution": "गोविन्द बल्लभ पन्त कृषि एवं प्रौद्योगिकी विश्वविद्यालय",
+      "location": "पन्तनगर"
+    },
+    {
+      "institution": "चन्द्र शेखर आजाद कृषि एवं प्रौद्योगिकी विश्वविद्यालय",
+      "location": "कानपुर"
+    },
+    {
+      "institution": "चौधरी चरण सिंह हरियाणा कृषि विश्वविद्यालय",
+      "location": "हिसार"
+    },
+    {
+      "institution": "लाला लाजपतराय पशुचिकित्सा एवं पशुविज्ञान विश्वविद्यालय",
+      "location": "हिसार"
+    },
+    {
+      "institution": "यशवन्त सिंह परमार औद्यानिकी एवं वानिकी विश्वविद्यालय",
+      "location": "सोलन"
+    },
+    {
+      "institution": "राजेन्द्र कृषि विश्वविद्यालय",
+      "location": "पूसा"
+    },
+    {
+      "institution": "बिरसा कृषि विश्वविद्यालय",
+      "location": "काँके"
+    },
+    {
+      "institution": "राजमाता विजयराजे सिंधिया कृषि विश्वविद्यालय",
+      "location": "ग्वालियर"
+    }
+  ],
+  "meta": {
+    "title": "भारत के प्रमुख कृषि संस्थान एवं कृषि विश्वविद्यालय - Free Download",
+    "description": "भारत के प्रमुख कृषि अनुसंधान संस्थान और कृषि विश्वविद्यालयों की सूची उनके स्थान सहित। Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत के प्रमुख कृषि संस्थान एवं कृषि विश्वविद्यालय | ListBase",
+    "seo_description": "Download भारत के प्रमुख कृषि संस्थान एवं कृषि विश्वविद्यालय — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_में_कृषि"
+    ]
+  }
+}

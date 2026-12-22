@@ -1,12 +1,12 @@
 {
   "lang": "hi",
-  "generated": "2026-12-22T02:14:29.752Z",
-  "total_datasets": 587,
-  "total_records": 2021800,
+  "generated": "2026-12-22T02:14:33.748Z",
+  "total_datasets": 588,
+  "total_records": 2021811,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -354,6 +354,29 @@
         "xlsx": {
           "name": "hi-kharif-utpadan-pratham-agrim-anuman-2026-27_HI.xlsx",
           "size": 7703
+        }
+      }
+    },
+    {
+      "id": "hi-krishi-sansthan-vishwavidyalaya",
+      "name": "भारत के प्रमुख कृषि संस्थान एवं कृषि विश्वविद्यालय",
+      "category": "agriculture",
+      "record_count": 11,
+      "columns": [
+        "institution",
+        "location"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_में_कृषि",
+      "updated": "2026-12",
+      "size": 4243,
+      "files": {
+        "csv": {
+          "name": "hi-krishi-sansthan-vishwavidyalaya_HI.csv",
+          "size": 1510
+        },
+        "xlsx": {
+          "name": "hi-krishi-sansthan-vishwavidyalaya_HI.xlsx",
+          "size": 7240
         }
       }
     },

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-23T02:22:11.140Z",
-  "total_datasets": 590,
-  "total_records": 2022068,
+  "generated": "2026-12-23T02:22:23.474Z",
+  "total_datasets": 591,
+  "total_records": 2022173,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -14114,6 +14114,30 @@
         "xlsx": {
           "name": "hi-bharatiya-shatranj-khiladi-samman_HI.xlsx",
           "size": 8237
+        }
+      }
+    },
+    {
+      "id": "hi-dronacharya-puraskar-vijeta",
+      "name": "द्रोणाचार्य पुरस्कार विजेता",
+      "category": "sports",
+      "record_count": 105,
+      "columns": [
+        "वर्ष",
+        "प्राप्तकर्ता",
+        "खेल विधा"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 21559,
+      "files": {
+        "csv": {
+          "name": "hi-dronacharya-puraskar-vijeta_HI.csv",
+          "size": 7644
+        },
+        "xlsx": {
+          "name": "hi-dronacharya-puraskar-vijeta_HI.xlsx",
+          "size": 9935
         }
       }
     },

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-22T02:14:37.287Z",
-  "total_datasets": 589,
-  "total_records": 2021821,
+  "generated": "2026-12-23T02:22:11.140Z",
+  "total_datasets": 590,
+  "total_records": 2022068,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -1109,6 +1109,35 @@
         "xlsx": {
           "name": "hi-rbi-governor_HI.xlsx",
           "size": 10172
+        }
+      }
+    },
+    {
+      "id": "hi-sarvajanik-kshetra-ke-upkram",
+      "name": "भारत के सार्वजनिक क्षेत्र के उपक्रम",
+      "category": "economy",
+      "record_count": 247,
+      "columns": [
+        "कंपनी",
+        "निगमित",
+        "मंत्रालय",
+        "शहर",
+        "राज्य",
+        "क्षेत्र",
+        "समूह",
+        "रत्न का दर्जा"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 139953,
+      "files": {
+        "csv": {
+          "name": "hi-sarvajanik-kshetra-ke-upkram_HI.csv",
+          "size": 75968
+        },
+        "xlsx": {
+          "name": "hi-sarvajanik-kshetra-ke-upkram_HI.xlsx",
+          "size": 20936
         }
       }
     },

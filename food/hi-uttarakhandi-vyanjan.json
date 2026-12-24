@@ -1,0 +1,85 @@
+{
+  "id": "hi-uttarakhandi-vyanjan",
+  "name": "उत्तराखंडी व्यंजन",
+  "title": "उत्तराखंडी व्यंजन",
+  "description": "उत्तराखंड के पारंपरिक व्यंजनों की सूची, स्रोत में दी गई तैयारी या सामग्री संबंधी टिप्पणियों सहित।",
+  "category": "food",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1%E0%A5%80_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%82%E0%A4%9C%E0%A4%A8",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1%E0%A5%80_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%82%E0%A4%9C%E0%A4%A8",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "dish",
+      "label": "Dish",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dish": "रबड़ी (जो झोंगोड़ा (श्यामा का चावल) से बनाई जाती है ) और छाछ (मक्खन वाला दूध) जिसमें मूली के पत्ते डाले जाते हैं।)"
+    },
+    {
+      "dish": "खड़ी या झवाई (दही या छाछ से बनी)"
+    },
+    {
+      "dish": "अरसा (चावल और गुड़ से बना)"
+    },
+    {
+      "dish": "गुलथिया (सामान्य आटे और शुद्ध देसी घी से बनी)"
+    },
+    {
+      "dish": "गढ़वाल का फ़नाह"
+    },
+    {
+      "dish": "मुसपानी (पिसी हुई उड़द)"
+    },
+    {
+      "dish": "धापडी (पालक का सूप)"
+    },
+    {
+      "dish": "भरवां गहत चपातियाँ"
+    },
+    {
+      "dish": "गहत (कुलथ)"
+    },
+    {
+      "dish": "रस्मी बड़ी (कोफ्ता)"
+    },
+    {
+      "dish": "भांग की चटनी"
+    },
+    {
+      "dish": "चेनसू"
+    },
+    {
+      "dish": "काफुली"
+    },
+    {
+      "dish": "कंडाली कु साग"
+    },
+    {
+      "dish": "उड़द के पकौड़े (वड़े)"
+    },
+    {
+      "dish": "आलू के गुटके"
+    },
+    {
+      "dish": "रोटना"
+    },
+    {
+      "dish": "झंगोरा की खीर"
+    }
+  ],
+  "meta": {
+    "title": "उत्तराखंडी व्यंजन - Free Download",
+    "description": "उत्तराखंड के पारंपरिक व्यंजनों की सूची, स्रोत में दी गई तैयारी या सामग्री संबंधी टिप्पणियों सहित। Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "उत्तराखंडी व्यंजन | ListBase",
+    "seo_description": "Download उत्तराखंडी व्यंजन — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1%E0%A5%80_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%82%E0%A4%9C%E0%A4%A8"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-24T02:39:10.863Z",
-  "total_datasets": 593,
-  "total_records": 2022242,
+  "generated": "2026-12-24T02:39:19.401Z",
+  "total_datasets": 594,
+  "total_records": 2022256,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -8543,6 +8543,29 @@
         "xlsx": {
           "name": "hi-hind-arya-bhashayen_HI.xlsx",
           "size": 10231
+        }
+      }
+    },
+    {
+      "id": "hi-hindi-ki-boliyan",
+      "name": "हिंदी की विभिन्न बोलियाँ",
+      "category": "language",
+      "record_count": 14,
+      "columns": [
+        "group",
+        "dialect"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%95%E0%A5%80_%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A8_%E0%A4%AC%E0%A5%8B%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81_%E0%A4%94%E0%A4%B0_%E0%A4%89%E0%A4%A8%E0%A4%95%E0%A4%BE_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF",
+      "updated": "2026-12",
+      "size": 6756,
+      "files": {
+        "csv": {
+          "name": "hi-hindi-ki-boliyan_HI.csv",
+          "size": 3258
+        },
+        "xlsx": {
+          "name": "hi-hindi-ki-boliyan_HI.xlsx",
+          "size": 7774
         }
       }
     },

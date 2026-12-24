@@ -1,0 +1,67 @@
+{
+  "id": "hi-sangeet-ke-gharane",
+  "name": "भारतीय संगीत के प्रमुख घराने",
+  "title": "भारतीय संगीत के प्रमुख घराने",
+  "description": "हिंदुस्तानी संगीत की प्रमुख घराना परंपराओं की सूची।",
+  "category": "music",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%98%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%BE-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%98%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%BE-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "gharana",
+      "label": "Gharana",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "gharana": "ग्वालियर घराना"
+    },
+    {
+      "gharana": "आगरा घराना"
+    },
+    {
+      "gharana": "किराना घराना"
+    },
+    {
+      "gharana": "बनारस घराना"
+    },
+    {
+      "gharana": "जयपुर-अतरौली घराना"
+    },
+    {
+      "gharana": "रामपुर-सहस्वान घराना"
+    },
+    {
+      "gharana": "मेवाती घराना"
+    },
+    {
+      "gharana": "पटियाला घराना"
+    },
+    {
+      "gharana": "दिल्ली घराना"
+    },
+    {
+      "gharana": "दर्शन बाज़ार घराना"
+    },
+    {
+      "gharana": "अंकित घराना"
+    },
+    {
+      "gharana": "दरभंगा घराना"
+    }
+  ],
+  "meta": {
+    "title": "भारतीय संगीत के प्रमुख घराने - Free Download",
+    "description": "हिंदुस्तानी संगीत की प्रमुख घराना परंपराओं की सूची। Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारतीय संगीत के प्रमुख घराने | ListBase",
+    "seo_description": "Download भारतीय संगीत के प्रमुख घराने — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%98%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%BE-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4"
+    ]
+  }
+}

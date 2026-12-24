@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-24T02:39:19.401Z",
-  "total_datasets": 594,
-  "total_records": 2022256,
+  "generated": "2026-12-24T02:39:28.404Z",
+  "total_datasets": 595,
+  "total_records": 2022268,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -9359,6 +9359,28 @@
         "xlsx": {
           "name": "hi-lata-mangeshkar-ke-hindi-geet_HI.xlsx",
           "size": 59419
+        }
+      }
+    },
+    {
+      "id": "hi-sangeet-ke-gharane",
+      "name": "भारतीय संगीत के प्रमुख घराने",
+      "category": "music",
+      "record_count": 12,
+      "columns": [
+        "gharana"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%98%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%BE-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4",
+      "updated": "2026-12",
+      "size": 2605,
+      "files": {
+        "csv": {
+          "name": "hi-sangeet-ke-gharane_HI.csv",
+          "size": 507
+        },
+        "xlsx": {
+          "name": "hi-sangeet-ke-gharane_HI.xlsx",
+          "size": 6915
         }
       }
     },

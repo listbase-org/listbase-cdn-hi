@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-25T02:28:11.986Z",
-  "total_datasets": 596,
-  "total_records": 2022311,
+  "generated": "2026-12-25T02:28:22.176Z",
+  "total_datasets": 597,
+  "total_records": 2022323,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -8748,6 +8748,30 @@
         "xlsx": {
           "name": "hi-vishwa-hindi-sammelan_HI.xlsx",
           "size": 8004
+        }
+      }
+    },
+    {
+      "id": "hi-aarakshan-sambandhi-nyayik-nirnay",
+      "name": "भारतीय न्यायपालिका के आरक्षण संबंधी निर्णय",
+      "category": "law",
+      "record_count": 12,
+      "columns": [
+        "year",
+        "judgment",
+        "implementation"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%95%E0%A4%BE_%E0%A4%95%E0%A5%87_%E0%A4%86%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3_%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%BF_%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%AF%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+      "updated": "2026-12",
+      "size": 31200,
+      "files": {
+        "csv": {
+          "name": "hi-aarakshan-sambandhi-nyayik-nirnay_HI.csv",
+          "size": 27061
+        },
+        "xlsx": {
+          "name": "hi-aarakshan-sambandhi-nyayik-nirnay_HI.xlsx",
+          "size": 12417
         }
       }
     },

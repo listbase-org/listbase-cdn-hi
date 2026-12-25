@@ -1,0 +1,496 @@
+{
+  "id": "hi-pslv-praakshepan",
+  "name": "ध्रुवीय उपग्रह प्रमोचन वाहन (PSLV) के प्रक्षेपण",
+  "title": "ध्रुवीय उपग्रह प्रमोचन वाहन (PSLV) के प्रक्षेपण",
+  "description": "भारत के ध्रुवीय उपग्रह प्रमोचन वाहन (PSLV) की उड़ानों की सूची: संस्करण, प्रक्षेपण तिथि, स्थान, पेलोड, द्रव्यमान और परिणाम।",
+  "category": "science",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%A7%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A5%80%E0%A4%AF_%E0%A4%89%E0%A4%AA%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8B%E0%A4%9A%E0%A4%A8_%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%A8",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%A7%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A5%80%E0%A4%AF_%E0%A4%89%E0%A4%AA%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8B%E0%A4%9A%E0%A4%A8_%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%A8",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "flight",
+      "label": "Flight",
+      "type": "string"
+    },
+    {
+      "key": "variant",
+      "label": "Variant",
+      "type": "string"
+    },
+    {
+      "key": "launch_datetime",
+      "label": "Launch Datetime",
+      "type": "string"
+    },
+    {
+      "key": "launch_site",
+      "label": "Launch Site",
+      "type": "string"
+    },
+    {
+      "key": "payload",
+      "label": "Payload",
+      "type": "string"
+    },
+    {
+      "key": "mass",
+      "label": "Mass",
+      "type": "string"
+    },
+    {
+      "key": "result",
+      "label": "Result",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "flight": "डी1",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "20 सितम्बर 1993 / 05:12",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय रिमोट सेंसिंग उपग्रह-1इ",
+      "mass": "846 किलो",
+      "result": "असफल",
+      "notes": "प्रथम विकास उड़ान। सॉफ्टवेयर त्रुटि बंगाल की खाड़ी में वाहन दुर्घटना का कारण बनता है (700 सेकंड के उड़ान भरने के बाद)"
+    },
+    {
+      "flight": "डी2",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "15 अक्टूबर 1994 / 05:05",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय रिमोट सेंसिंग उपग्रह-पी2",
+      "mass": "804 किलो",
+      "result": "सफल",
+      "notes": "पहली सफल उड़ान विकास"
+    },
+    {
+      "flight": "डी3",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "21 मार्च 1996 / 04:53",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय रिमोट सेंसिंग उपग्रह-पी3",
+      "mass": "920 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी1",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "29 सितंबर 1997 / 04:47",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय रिमोट सेंसिंग उपग्रह-1डी",
+      "mass": "1,250 किलो",
+      "result": "आंशिक विफलता",
+      "notes": "पहली परिचालन उड़ान। चौथे चरण की योजना बनाई कक्षा की तुलना में कम थी, जिसके परिणामस्वरूप कमजोर प्रदर्शन रहा। सैटेलाइट ने सही कक्षा प्राप्त करने के लिए खुद का ईधन इस्तेमाल किया।"
+    },
+    {
+      "flight": "सी2",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "26 मई 1999 / 06:22",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "ओशनसैट-1 / DLR-Tubsat / KitSat 3",
+      "mass": "1050 किलो / 45 किलो / 107 किलो",
+      "result": "सफल",
+      "notes": "पहली बार विदेशी उपग्रहों लांच और कई उपग्रहों ले जाने में समर्थ"
+    },
+    {
+      "flight": "सी3",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "22 अक्टूबर 2001 / 04:53",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "TES / Proba / BIRD",
+      "mass": "1108 किलो / 94 किलो / 92 किलो",
+      "result": "सफल",
+      "notes": "पहली बहु आर्बिटर मिशन।"
+    },
+    {
+      "flight": "सी4",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "12 सितंबर]] 2002 / 10:23",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "METSAT 1 (Kalpana 1)",
+      "mass": "1060 किलो",
+      "result": "सफल",
+      "notes": "भू-तुल्यकालिक स्थानांतरण कक्षा में भारत का पहला प्रक्षेपण"
+    },
+    {
+      "flight": "सी5",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "17 अक्टूबर 2003 / 04:52",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "रिसोर्ससैट 1",
+      "mass": "1,360 किलो",
+      "result": "सफल",
+      "notes": "पेलोड क्षमता पहले पीएसएलवी प्रक्षेपण के बाद से 600 से अधिक किलो बढ़ा दी गई है।"
+    },
+    {
+      "flight": "सी6",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "5 मई 2005 / 04:45",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "कार्टोसैट 1 / HAMSAT",
+      "mass": "1560 किलो / 42.5 किलो",
+      "result": "सफल",
+      "notes": "दूसरे लांच पैड से पहली बार पीएसएलवी लॉन्च किया गया।"
+    },
+    {
+      "flight": "सी7",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "10 जनवरी 2007 / 03:54",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "कार्टोसैट 2 / स्पेस कॅप्सुल रिकव्हरी प्रयोग / LAPAN-TUBSAT / PEHUENSAT-1",
+      "mass": "680 किलो / 500 किलो / 56 किलो / 6 किलो",
+      "result": "सफल",
+      "notes": "पहली बार चार उपग्रहों को प्रक्षेपित करने के लिए दोहरी लॉन्च एडाप्टर का प्रयोग किया गया।"
+    },
+    {
+      "flight": "सी8",
+      "variant": "पी.एस.एल.वी- CA",
+      "launch_datetime": "23 अप्रैल 2007",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "AGILE / AAM",
+      "mass": "537 किलो",
+      "result": "सफल",
+      "notes": "First flight of the 'core-alone' version"
+    },
+    {
+      "flight": "सी10",
+      "variant": "पी.एस.एल.वी- CA",
+      "launch_datetime": "21 जनवरी 2008",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "TECSAR",
+      "mass": "260 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी9",
+      "variant": "पी.एस.एल.वी- CA",
+      "launch_datetime": "28 अप्रैल 2008",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "Cartosat-2A / IMS-1/TWSAT / Cute 1.7+APD-2 / Seeds-2 / CanX-2 / CanX-6/NTS / Delfi-C3 / AAUSAT-II / Compass 1 / RUBIN",
+      "mass": "800 किलो",
+      "result": "सफल",
+      "notes": "The most satellites (10) launched at once by the PSLV."
+    },
+    {
+      "flight": "सी11",
+      "variant": "पी.एस.एल.वी- XL",
+      "launch_datetime": "22 अक्टूबर 2008",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "चंद्रयान-१",
+      "mass": "1380 किलो",
+      "result": "सफल",
+      "notes": "भारत का प्रथम चंद्र मिशन और पीएसएलवी-एक्सएल संस्करण की प्रथम उड़ान"
+    },
+    {
+      "flight": "सी12",
+      "variant": "पी.एस.एल.वी- CA",
+      "launch_datetime": "20 अप्रैल 2009",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "रडार इमेजिंग सेटेलाइट-2 / ANUSAT",
+      "mass": "300 Kg / 50 Kg",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी14",
+      "variant": "पी.एस.एल.वी- CA",
+      "launch_datetime": "23 सितंबर 2009",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "Oceansat - 2 and Six Nanosatellites",
+      "mass": "",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी15",
+      "variant": "पी.एस.एल.वी- CA",
+      "launch_datetime": "July 12, 2010",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "CARTOSAT-2B, ALSAT-2A, NLS 6.1 & 6.2 and STUDSAT",
+      "mass": "",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी15",
+      "variant": "पी.एस.एल.वी- CA",
+      "launch_datetime": "July 15, 2011",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "GSAT - 12",
+      "mass": "",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी18",
+      "variant": "पी.एस.एल.वी- CA",
+      "launch_datetime": "October 12, 2011",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "",
+      "mass": "",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी19",
+      "variant": "पी.एस.एल.वी-",
+      "launch_datetime": "अप्रैल 26, 2012",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "रडार इमेजिंग सेटेलाइट-1",
+      "mass": "1850 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी21",
+      "variant": "पी.एस.एल.वी-सीए",
+      "launch_datetime": "09 सितंबर 2012",
+      "launch_site": "श्रीहरिकोटा *",
+      "payload": "SPOT 6 तथा PROITERES",
+      "mass": "720 किलो / 50 किलो / 15 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी20",
+      "variant": "पी.एस.एल.वी-सीए",
+      "launch_datetime": "25 February 2013 / 12:31",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "SARAL Sapphire / NEOSSat / TUGSAT-1 / UniBRITE-1 / STRaND-1 / AAUSAT3",
+      "mass": "409 किलो / 148 किलो / 74 किलो / 14 किलो / 14 किलो / 6.5 किलो / 0.8 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी22",
+      "variant": "पी.एस.एल.वी-",
+      "launch_datetime": "1 July 2013 / 18:11",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय क्षेत्रीय नौवहन उपग्रह प्रणाली-1A",
+      "mass": "1425 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी25",
+      "variant": "पी.एस.एल.वी-",
+      "launch_datetime": "5 November 2013 / 09:08",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "मंगलयान",
+      "mass": "1350 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी24",
+      "variant": "पी.एस.एल.वी-सीए",
+      "launch_datetime": "4 April 2014 / 11:44",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय क्षेत्रीय नौवहन उपग्रह प्रणाली-1B",
+      "mass": "1432 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी23",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "30 जून 2014 / 04:22",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "SPOT-7 / AISAT / NLS7.1 (CAN-X4) / NLS7.2 (CAN-X5) / VELOX-1",
+      "mass": "714 किलो / 15 किलो / 15 किलो / 14 किलो / 7 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी26",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "16 October 2014 / 20:02",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय क्षेत्रीय नौवहन उपग्रह प्रणाली-1C",
+      "mass": "1425.4 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी27",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "28 March 2015 / 11:49",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय क्षेत्रीय नौवहन उपग्रह प्रणाली-1D",
+      "mass": "714 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी28",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "10 July 2015 / 16:28",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "UK-DMC3A / UK-DMC3B / UK-DMC3C / CBNT-1 / DeOrbitSail",
+      "mass": "447 किलो / 447 किलो / 447 किलो / 91 किलो / 7 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी30",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "28 सितंबर 2015 / 04:30",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "ऐस्ट्रोसैट / LAPAN-A2 / exactView 9 / Lemur-2 Joel / Lemur-2 Peter / Lemur-2 Jorean / Lemur-2 Chris",
+      "mass": "1650 किलो / 68 किलो / 5.5 किलो / 4 किलो / 4 किलो / 4 किलो / 4 किलो /",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी29",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "16 December 2015 / 12:30",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "TeLEOS-1 / VELOX-C1 VELOX-II / Kent Ridge-1 / Galassia / Athenoxat-1",
+      "mass": "400 किलो / 123 किलो / 13 किलो / 78 किलो / 3.4 किलो / - /",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी31",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "20 January 2016 / 04:01",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय क्षेत्रीय नौवहन उपग्रह प्रणाली-1E",
+      "mass": "1425 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी32",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "10 March 2016 / 10:31",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय क्षेत्रीय नौवहन उपग्रह प्रणाली-1F",
+      "mass": "1425 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी33",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "28 April 2016 / 07:20",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "भारतीय क्षेत्रीय नौवहन उपग्रह प्रणाली-1G",
+      "mass": "1425 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी34",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "22 June 2016 / 03:56",
+      "launch_site": "श्रीहरिकोटा",
+      "payload": "Cartosat-2C / LAPAN-A3 / BIROS / SkySat Gen2-1 / GHGSat-D / M3MSat / Swayam / SathyabamaSat / 12x Flock-2P Dove nanosatellites",
+      "mass": "727.5 किलो / 120 किलो / 130 किलो / 110 किलो / 25.5 किलो / 85 किलो / 1 किलो / 1.5 किलो / 12x 4.7 किलो /",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी35",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "26 सितंबर 2016 / 9:12 AM",
+      "launch_site": "प्रथम",
+      "payload": "एसकैटसैट-1 / ALSAT-2B / ALSAT-1B / ALSAT-1N / Pathfinder-1 / प्रथम (आईआईटी बॉम्बे) / PISat / CanX-7",
+      "mass": "371 किलो / 117 किलो / 103 किलो / 7 किलो / 50 किलो / 10 किलो / 7 किलो / 3.5 किलो",
+      "result": "सफल",
+      "notes": "इसरो का सबसे लंबे समय का पीएसएलवी उपग्रह प्रक्षेपण मिशन। पीएसएलवी का पहला ऐसा मिशन जिसमें यह दो अलग अलग कक्षाओं में पेलोड लॉन्च किया जायेगा।"
+    },
+    {
+      "flight": "सी36",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "7 दिसंबर 2016 / 4:55",
+      "launch_site": "प्रथम",
+      "payload": "रिसोर्ससैट-2ए",
+      "mass": "1235 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी37",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "जनवरी 2017",
+      "launch_site": "प्रथम",
+      "payload": "कार्टोसैट-2डी , आईएनएस-1ए , आईएनएस -1बी / व 101 अन्य",
+      "mass": "1500 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी38",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "23 जून 2017",
+      "launch_site": "प्रथम",
+      "payload": "कार्टोसैट-2ई , एनआईयूसैट / व 29 अन्य",
+      "mass": "1000 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "सी39",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "31 अगस्त 2017 13:30",
+      "launch_site": "द्वितीय लांच पैड",
+      "payload": "आईआरएनएसएस-1एच",
+      "mass": "1425 किलो",
+      "result": "असफल",
+      "notes": "रॉकेट का पेलोड फैरिंग (गर्मी ढाल) अलग नहीं हो सका, जिससे उपग्रह रॉकेट से अलग होने के बाद भी रॉकेट के पेलोड फैरिंग के अंदर बंद रहा। और मिशन असफल रहा।"
+    },
+    {
+      "flight": "सी40",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "12 जनवरी 2018 03:59",
+      "launch_site": "प्रथम लांच पैड",
+      "payload": "कार्टोसैट-2एफ व अन्य ३० उपग्रह",
+      "mass": "1323 किलो",
+      "result": "सफल",
+      "notes": ""
+    },
+    {
+      "flight": "भविष्य के प्रक्षेपण",
+      "variant": "भविष्य के प्रक्षेपण",
+      "launch_datetime": "भविष्य के प्रक्षेपण",
+      "launch_site": "भविष्य के प्रक्षेपण",
+      "payload": "भविष्य के प्रक्षेपण",
+      "mass": "भविष्य के प्रक्षेपण",
+      "result": "भविष्य के प्रक्षेपण",
+      "notes": "भविष्य के प्रक्षेपण"
+    },
+    {
+      "flight": "सी41",
+      "variant": "पी.एस.एल.वी",
+      "launch_datetime": "12 अप्रैल 2018 से पहले नहीं",
+      "launch_site": "प्रथम लांच पैड",
+      "payload": "आईआरएनएसएस-1आई",
+      "mass": "1425 किलो",
+      "result": "योजना",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "ध्रुवीय उपग्रह प्रमोचन वाहन (PSLV) के प्रक्षेपण - Free Download",
+    "description": "भारत के ध्रुवीय उपग्रह प्रमोचन वाहन (PSLV) की उड़ानों की सूची: संस्करण, प्रक्षेपण तिथि, स्थान, पेलोड, द्रव्यमान और परिणाम। Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "ध्रुवीय उपग्रह प्रमोचन वाहन (PSLV) के प्रक्षेपण | ListBase",
+    "seo_description": "Download ध्रुवीय उपग्रह प्रमोचन वाहन (PSLV) के प्रक्षेपण — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%A7%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A5%80%E0%A4%AF_%E0%A4%89%E0%A4%AA%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8B%E0%A4%9A%E0%A4%A8_%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%A8"
+    ]
+  }
+}

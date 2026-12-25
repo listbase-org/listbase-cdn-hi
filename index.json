@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-25T02:28:22.176Z",
-  "total_datasets": 597,
-  "total_records": 2022323,
+  "generated": "2026-12-25T02:28:30.979Z",
+  "total_datasets": 598,
+  "total_records": 2022339,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -16413,6 +16413,32 @@
         "xlsx": {
           "name": "hi-maharashtra-unesco-world-heritage-sites_HI.xlsx",
           "size": 7946
+        }
+      }
+    },
+    {
+      "id": "hi-paryatan-yatrayen-varshvar",
+      "name": "भारत में घरेलू और विदेशी पर्यटक यात्राएँ — वर्षवार",
+      "category": "tourism",
+      "record_count": 16,
+      "columns": [
+        "year",
+        "domestic_tourist_visits",
+        "foreign_tourist_visits",
+        "domestic_growth_pct",
+        "foreign_growth_pct"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%9F%E0%A4%A8",
+      "updated": "2026-12",
+      "size": 5995,
+      "files": {
+        "csv": {
+          "name": "hi-paryatan-yatrayen-varshvar_HI.csv",
+          "size": 920
+        },
+        "xlsx": {
+          "name": "hi-paryatan-yatrayen-varshvar_HI.xlsx",
+          "size": 7575
         }
       }
     },

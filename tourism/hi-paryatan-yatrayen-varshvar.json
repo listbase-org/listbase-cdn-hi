@@ -1,0 +1,163 @@
+{
+  "id": "hi-paryatan-yatrayen-varshvar",
+  "name": "भारत में घरेलू और विदेशी पर्यटक यात्राएँ — वर्षवार",
+  "title": "भारत में घरेलू और विदेशी पर्यटक यात्राएँ — वर्षवार",
+  "description": "भारत में घरेलू और विदेशी पर्यटक यात्राओं की वर्षवार संख्या और वार्षिक वृद्धि दर।",
+  "category": "tourism",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%9F%E0%A4%A8",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%9F%E0%A4%A8",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "domestic_tourist_visits",
+      "label": "Domestic Tourist Visits",
+      "type": "string"
+    },
+    {
+      "key": "foreign_tourist_visits",
+      "label": "Foreign Tourist Visits",
+      "type": "string"
+    },
+    {
+      "key": "domestic_growth_pct",
+      "label": "Domestic Growth Pct",
+      "type": "string"
+    },
+    {
+      "key": "foreign_growth_pct",
+      "label": "Foreign Growth Pct",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1991",
+      "domestic_tourist_visits": "66,670,303",
+      "foreign_tourist_visits": "3,146,652",
+      "domestic_growth_pct": "–",
+      "foreign_growth_pct": "–"
+    },
+    {
+      "year": "2001",
+      "domestic_tourist_visits": "236,469,599",
+      "foreign_tourist_visits": "5,436,261",
+      "domestic_growth_pct": "7.43",
+      "foreign_growth_pct": "−7.76"
+    },
+    {
+      "year": "2011",
+      "domestic_tourist_visits": "864,532,718",
+      "foreign_tourist_visits": "19,497,126",
+      "domestic_growth_pct": "15.63",
+      "foreign_growth_pct": "8.86"
+    },
+    {
+      "year": "2012",
+      "domestic_tourist_visits": "1,045,047,536",
+      "foreign_tourist_visits": "18,263,074",
+      "domestic_growth_pct": "20.88",
+      "foreign_growth_pct": "−6.33"
+    },
+    {
+      "year": "2013",
+      "domestic_tourist_visits": "1,142,529,465",
+      "foreign_tourist_visits": "19,951,026",
+      "domestic_growth_pct": "9.33",
+      "foreign_growth_pct": "9.24"
+    },
+    {
+      "year": "2014",
+      "domestic_tourist_visits": "1,282,801,629",
+      "foreign_tourist_visits": "22,334,031",
+      "domestic_growth_pct": "12.28",
+      "foreign_growth_pct": "11.94"
+    },
+    {
+      "year": "2015",
+      "domestic_tourist_visits": "1,431,973,794",
+      "foreign_tourist_visits": "23,326,163",
+      "domestic_growth_pct": "11.63",
+      "foreign_growth_pct": "4.44"
+    },
+    {
+      "year": "2016",
+      "domestic_tourist_visits": "1,615,388,619",
+      "foreign_tourist_visits": "24,714,503",
+      "domestic_growth_pct": "12.81",
+      "foreign_growth_pct": "5.95"
+    },
+    {
+      "year": "2017",
+      "domestic_tourist_visits": "1,657,546,152",
+      "foreign_tourist_visits": "26,886,684",
+      "domestic_growth_pct": "2.61",
+      "foreign_growth_pct": "8.79"
+    },
+    {
+      "year": "2018",
+      "domestic_tourist_visits": "1,853,787,719",
+      "foreign_tourist_visits": "28,851,130",
+      "domestic_growth_pct": "11.84",
+      "foreign_growth_pct": "7.31"
+    },
+    {
+      "year": "2019",
+      "domestic_tourist_visits": "2,321,982,663",
+      "foreign_tourist_visits": "31,408,666",
+      "domestic_growth_pct": "25.26",
+      "foreign_growth_pct": "8.86"
+    },
+    {
+      "year": "2020",
+      "domestic_tourist_visits": "610,216,157",
+      "foreign_tourist_visits": "7,171,769",
+      "domestic_growth_pct": "−73.72",
+      "foreign_growth_pct": "−77.17"
+    },
+    {
+      "year": "2021",
+      "domestic_tourist_visits": "677,632,981",
+      "foreign_tourist_visits": "1,054,642",
+      "domestic_growth_pct": "11.05",
+      "foreign_growth_pct": "−85.29"
+    },
+    {
+      "year": "2022",
+      "domestic_tourist_visits": "1,731,013,539",
+      "foreign_tourist_visits": "8,587,562",
+      "domestic_growth_pct": "155.45",
+      "foreign_growth_pct": "714.26"
+    },
+    {
+      "year": "2023",
+      "domestic_tourist_visits": "2,508,817,710",
+      "foreign_tourist_visits": "19,241,212",
+      "domestic_growth_pct": "44.93",
+      "foreign_growth_pct": "124.06"
+    },
+    {
+      "year": "2024",
+      "domestic_tourist_visits": "2,948,190,825",
+      "foreign_tourist_visits": "20,942,074",
+      "domestic_growth_pct": "17.51",
+      "foreign_growth_pct": "8.84"
+    }
+  ],
+  "meta": {
+    "title": "भारत में घरेलू और विदेशी पर्यटक यात्राएँ — वर्षवार - Free Download",
+    "description": "भारत में घरेलू और विदेशी पर्यटक यात्राओं की वर्षवार संख्या और वार्षिक वृद्धि दर। Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में घरेलू और विदेशी पर्यटक यात्राएँ — वर्षवार | ListBase",
+    "seo_description": "Download भारत में घरेलू और विदेशी पर्यटक यात्राएँ — वर्षवार — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%9F%E0%A4%A8"
+    ]
+  }
+}

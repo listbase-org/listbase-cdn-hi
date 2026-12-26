@@ -1,0 +1,163 @@
+{
+  "id": "hi-vaidik-ganit-solah-sutra",
+  "name": "वैदिक गणित के सोलह सूत्र एवं उपसूत्र",
+  "title": "वैदिक गणित के सोलह सूत्र एवं उपसूत्र",
+  "description": "वैदिक गणित के सोलह सूत्र, उनके उपसूत्र, शाब्दिक अर्थ और उपयोग के क्षेत्र।",
+  "category": "science",
+  "source": "https://hi.wikipedia.org/wiki/वैदिक_गणित_(पुस्तक)",
+  "source_url": "https://hi.wikipedia.org/wiki/वैदिक_गणित_(पुस्तक)",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "kramank",
+      "label": "Kramank",
+      "type": "number"
+    },
+    {
+      "key": "sutra",
+      "label": "Sutra",
+      "type": "string"
+    },
+    {
+      "key": "upsutra",
+      "label": "Upsutra",
+      "type": "string"
+    },
+    {
+      "key": "shabdik_arth",
+      "label": "Shabdik Arth",
+      "type": "string"
+    },
+    {
+      "key": "upyog",
+      "label": "Upyog",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kramank": 1,
+      "sutra": "एकाधिकेन पूर्वेण",
+      "upsutra": "आनुरूप्येण",
+      "shabdik_arth": "पहले वाले से एक अधिक के द्वारा",
+      "upyog": "५ से अन्त होने वाली संख्या का वर्ग निकालना ; 125 ⋅ 125 → 12 ⋅ ( 12 + 1 ) | 25 = 15625"
+    },
+    {
+      "kramank": 2,
+      "sutra": "निखिलं नवतश्चरमं दशतः",
+      "upsutra": "शिष्यते शेषसंज्ञः",
+      "shabdik_arth": "सभी को ९ से तथा अन्तिम वाले को १० से",
+      "upyog": "ऐसी संख्याओं क गुणन जो 10, 100, 1000 आदि के निकट हों"
+    },
+    {
+      "kramank": 3,
+      "sutra": "ऊर्ध्वतिर्यग्भ्याम्",
+      "upsutra": "आधमाधेनान्त्यमन्त्येन",
+      "shabdik_arth": "सीधे और तिरछे (Vertically and crosswise) दोनों विधियों से",
+      "upyog": "किन्ही भी दो बड़ी संख्याओं के गुणन के लिये"
+    },
+    {
+      "kramank": 4,
+      "sutra": "परावर्त्य योजयेत्",
+      "upsutra": "केवलैः सप्तकं गुण्यात्",
+      "shabdik_arth": "विपरीत उपयोग करें",
+      "upyog": "जब भाजक (divisor) 10 से बड़ा हो"
+    },
+    {
+      "kramank": 5,
+      "sutra": "शून्यं साम्यसमुच्चये",
+      "upsutra": "वेष्टनम्",
+      "shabdik_arth": "समुच्चय समान होने पर शून्य होता है।",
+      "upyog": "किसी रैखिक समीकरण में 'x' का मान निकालने के लिये"
+    },
+    {
+      "kramank": 6,
+      "sutra": "(आनुरूप्ये) शून्यमन्यत्",
+      "upsutra": "यावदूनं तावदूनं",
+      "shabdik_arth": "अनुरूपता होने पर दूसरा शून्य होता है",
+      "upyog": "To find out the product of two number when both are near the"
+    },
+    {
+      "kramank": 7,
+      "sutra": "संकलनव्यवकलनाभ्याम्",
+      "upsutra": "यावदूनं तावदूनीकृत्य वर्गं च योजयेत्",
+      "shabdik_arth": "जोड़कर और घटाकर",
+      "upyog": "𝑎𝑥 + 𝑏𝑦 = 𝑝 तथा 𝑐𝑥 + 𝑑𝑦 = 𝑞, में x और y का मान ज्ञात करने हेतु"
+    },
+    {
+      "kramank": 8,
+      "sutra": "पूरणापूरणाभ्याम्",
+      "upsutra": "अन्त्ययोर्द्दशकेऽपि",
+      "shabdik_arth": "पूरा करने और अपूर्ण करने की क्रिया द्वारा",
+      "upyog": "बहुपद को पूरा करके उसका गुणनखण्ड ज्ञात करना"
+    },
+    {
+      "kramank": 9,
+      "sutra": "चलनकलनाभ्याम्",
+      "upsutra": "अन्त्ययोरेव",
+      "shabdik_arth": "चलन-कलन की क्रियाओं द्वारा",
+      "upyog": "द्विघात समीकरण 7𝑥 2 – 11𝑥 – 7 =0 के मूल निकालने के लिये"
+    },
+    {
+      "kramank": 10,
+      "sutra": "यावदूनम्",
+      "upsutra": "समुच्चयगुणितः",
+      "shabdik_arth": "जितना कम है",
+      "upyog": "10 के किसी गुणक संख्या का वर्गमूल निकालने के लिये"
+    },
+    {
+      "kramank": 11,
+      "sutra": "व्यष्टिसमष्टिः",
+      "upsutra": "लोपनस्थापनाभ्यां",
+      "shabdik_arth": "एक को पूर्ण और पूर्ण को एक मानते हुए",
+      "upyog": "यह परावर्त्य सूत्र का उपयोग करके किसी बहुपदी समीकरण का हल निकालता है।"
+    },
+    {
+      "kramank": 12,
+      "sutra": "शेषाण्यंकेन चरमेण",
+      "upsutra": "विलोकनं",
+      "shabdik_arth": "अंतिम अंक के सभी शेषों को",
+      "upyog": "साधारण भिन्न को दशमलव भिन्न में बदलने के लिये"
+    },
+    {
+      "kramank": 13,
+      "sutra": "सोपान्त्यद्वयमन्त्च्यम्",
+      "upsutra": "गुणितसमुच्चयः समुच्चयगुणितः",
+      "shabdik_arth": "अंतिम तथा उपान्तिम का दुगुना",
+      "upyog": "एक विशिष्ट प्रकार के सरल बीजगणितीय समीकरण के सरलीकरण के प्रकरण में जिसमें हर समान्तर श्रेणी में होते हैं।"
+    },
+    {
+      "kramank": 14,
+      "sutra": "एकन्यूनेन पूर्वेण",
+      "upsutra": "ध्वजांक",
+      "shabdik_arth": "पहले वाली (सांख्या ) से एक कम के द्वारा",
+      "upyog": "जटिल गुणन और घटाव की समस्याओं को सरल बनाने के लिए ; ध्यातव्य है कि यह सूत्र सर्वत्र लागू नहीं किया जा सकता।"
+    },
+    {
+      "kramank": 15,
+      "sutra": "गुणितसमुच्चयः",
+      "upsutra": "द्वन्द्व योग",
+      "shabdik_arth": "गुणितों का समुच्चय",
+      "upyog": "For the quadratic equation, in order to verify the result, the product of the sum of the coefficients of x in the factors is equal to the sum of the coefficients of x in the product."
+    },
+    {
+      "kramank": 16,
+      "sutra": "गुणकसमुच्चयः",
+      "upsutra": "आद्यं अन्त्यं मध्यम्",
+      "shabdik_arth": "गुणकों का समुच्चय",
+      "upyog": "For quadratic equation, the factor of the sum of the coefficients of ‘x’ in the product is equal to the sum of the coefficients of ‘x’ in the factors."
+    }
+  ],
+  "meta": {
+    "title": "वैदिक गणित के सोलह सूत्र एवं उपसूत्र - Free Download",
+    "description": "वैदिक गणित के सोलह सूत्र, उनके उपसूत्र, शाब्दिक अर्थ और उपयोग के क्षेत्र। Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "वैदिक गणित के सोलह सूत्र एवं उपसूत्र | ListBase",
+    "seo_description": "Download वैदिक गणित के सोलह सूत्र एवं उपसूत्र — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/वैदिक_गणित_(पुस्तक)"
+    ]
+  }
+}

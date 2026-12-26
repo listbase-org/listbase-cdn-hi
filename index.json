@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-26T02:30:43.996Z",
-  "total_datasets": 600,
-  "total_records": 2022384,
+  "generated": "2026-12-26T02:30:52.925Z",
+  "total_datasets": 601,
+  "total_records": 2022406,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -1410,6 +1410,30 @@
         "xlsx": {
           "name": "hi-rajya-saksharta-dar_HI.xlsx",
           "size": 8909
+        }
+      }
+    },
+    {
+      "id": "hi-rajyavar-manit-vishwavidyalaya",
+      "name": "भारत में राज्यवार मानित विश्वविद्यालय (सम विश्वविद्यालय)",
+      "category": "education",
+      "record_count": 22,
+      "columns": [
+        "rajya",
+        "samvishwavidyalaya",
+        "manyata_sub_judice"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत_के_मानित_विश्वविद्यालय",
+      "updated": "2026-12",
+      "size": 5480,
+      "files": {
+        "csv": {
+          "name": "hi-rajyavar-manit-vishwavidyalaya_HI.csv",
+          "size": 826
+        },
+        "xlsx": {
+          "name": "hi-rajyavar-manit-vishwavidyalaya_HI.xlsx",
+          "size": 7421
         }
       }
     },

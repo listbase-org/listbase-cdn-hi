@@ -1,0 +1,151 @@
+{
+  "id": "hi-rajyavar-manit-vishwavidyalaya",
+  "name": "भारत में राज्यवार मानित विश्वविद्यालय (सम विश्वविद्यालय)",
+  "title": "भारत में राज्यवार मानित विश्वविद्यालय (सम विश्वविद्यालय)",
+  "description": "भारत के राज्यों एवं केंद्र शासित प्रदेशों में मानित विश्वविद्यालयों (डीम्ड यूनिवर्सिटी) की संख्या तथा न्यायाधीन मान्यता वाले संस्थानों की संख्या।",
+  "category": "education",
+  "source": "https://hi.wikipedia.org/wiki/भारत_के_मानित_विश्वविद्यालय",
+  "source_url": "https://hi.wikipedia.org/wiki/भारत_के_मानित_विश्वविद्यालय",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "rajya",
+      "label": "Rajya",
+      "type": "string"
+    },
+    {
+      "key": "samvishwavidyalaya",
+      "label": "Samvishwavidyalaya",
+      "type": "number"
+    },
+    {
+      "key": "manyata_sub_judice",
+      "label": "Manyata Sub Judice",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rajya": "आंध्र प्रदेश",
+      "samvishwavidyalaya": "7",
+      "manyata_sub_judice": "1"
+    },
+    {
+      "rajya": "अरुणाचल प्रदेश",
+      "samvishwavidyalaya": "1",
+      "manyata_sub_judice": "100"
+    },
+    {
+      "rajya": "बिहार",
+      "samvishwavidyalaya": "2",
+      "manyata_sub_judice": "1"
+    },
+    {
+      "rajya": "चण्डीगढ़",
+      "samvishwavidyalaya": "1",
+      "manyata_sub_judice": "0"
+    },
+    {
+      "rajya": "दिल्ली",
+      "samvishwavidyalaya": "11",
+      "manyata_sub_judice": "1"
+    },
+    {
+      "rajya": "गुजरात",
+      "samvishwavidyalaya": "2",
+      "manyata_sub_judice": "1"
+    },
+    {
+      "rajya": "हरियाणा",
+      "samvishwavidyalaya": "5",
+      "manyata_sub_judice": "3"
+    },
+    {
+      "rajya": "झारखण्ड",
+      "samvishwavidyalaya": "2",
+      "manyata_sub_judice": "0"
+    },
+    {
+      "rajya": "कर्नाटक",
+      "samvishwavidyalaya": "15",
+      "manyata_sub_judice": "6"
+    },
+    {
+      "rajya": "केरल",
+      "samvishwavidyalaya": "2",
+      "manyata_sub_judice": "0"
+    },
+    {
+      "rajya": "मध्य प्रदेश",
+      "samvishwavidyalaya": "3",
+      "manyata_sub_judice": "0"
+    },
+    {
+      "rajya": "महाराष्ट्र",
+      "samvishwavidyalaya": "21",
+      "manyata_sub_judice": "3"
+    },
+    {
+      "rajya": "ओडिशा",
+      "samvishwavidyalaya": "2",
+      "manyata_sub_judice": "1"
+    },
+    {
+      "rajya": "पुड्डुचेरी",
+      "samvishwavidyalaya": "1",
+      "manyata_sub_judice": "1"
+    },
+    {
+      "rajya": "पंजाब",
+      "samvishwavidyalaya": "3",
+      "manyata_sub_judice": "0"
+    },
+    {
+      "rajya": "राजस्थान",
+      "samvishwavidyalaya": "8",
+      "manyata_sub_judice": "3"
+    },
+    {
+      "rajya": "तमिल नाडु",
+      "samvishwavidyalaya": "29",
+      "manyata_sub_judice": "16"
+    },
+    {
+      "rajya": "उत्तर प्रदेश",
+      "samvishwavidyalaya": "10",
+      "manyata_sub_judice": "4"
+    },
+    {
+      "rajya": "उत्तराखण्ड",
+      "samvishwavidyalaya": "4",
+      "manyata_sub_judice": "3"
+    },
+    {
+      "rajya": "पश्चिम बंगाल",
+      "samvishwavidyalaya": "1",
+      "manyata_sub_judice": "0"
+    },
+    {
+      "rajya": "मेघालय",
+      "samvishwavidyalaya": "1",
+      "manyata_sub_judice": "1"
+    },
+    {
+      "rajya": "कुल",
+      "samvishwavidyalaya": "129 %",
+      "manyata_sub_judice": "44"
+    }
+  ],
+  "meta": {
+    "title": "भारत में राज्यवार मानित विश्वविद्यालय (सम विश्वविद्यालय) - Free Download",
+    "description": "भारत के राज्यों एवं केंद्र शासित प्रदेशों में मानित विश्वविद्यालयों (डीम्ड यूनिवर्सिटी) की संख्या तथा न्यायाधीन मान्यता वाले संस्थानों की संख्या। Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत में राज्यवार मानित विश्वविद्यालय (सम विश्वविद्यालय) | ListBase",
+    "seo_description": "Download भारत में राज्यवार मानित विश्वविद्यालय (सम विश्वविद्यालय) — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/भारत_के_मानित_विश्वविद्यालय"
+    ]
+  }
+}

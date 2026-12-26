@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-26T02:30:35.188Z",
-  "total_datasets": 599,
-  "total_records": 2022355,
+  "generated": "2026-12-26T02:30:43.996Z",
+  "total_datasets": 600,
+  "total_records": 2022384,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -8641,6 +8641,31 @@
         "xlsx": {
           "name": "hi-rajya-hindi-bhashi_HI.xlsx",
           "size": 8103
+        }
+      }
+    },
+    {
+      "id": "hi-rajyavar-adhikarik-bhashayen",
+      "name": "भारत के राज्यों की आधिकारिक भाषाएँ (राज्यवार)",
+      "category": "language",
+      "record_count": 29,
+      "columns": [
+        "kramank",
+        "rajya",
+        "adhikarik_bhasha",
+        "anya_manyata_prapt_bhashaen"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/भारत",
+      "updated": "2026-12",
+      "size": 9245,
+      "files": {
+        "csv": {
+          "name": "hi-rajyavar-adhikarik-bhashayen_HI.csv",
+          "size": 3880
+        },
+        "xlsx": {
+          "name": "hi-rajyavar-adhikarik-bhashayen_HI.xlsx",
+          "size": 8467
         }
       }
     },

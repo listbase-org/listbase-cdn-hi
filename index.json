@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-26T02:30:52.925Z",
-  "total_datasets": 601,
-  "total_records": 2022406,
+  "generated": "2026-12-27T02:22:20.229Z",
+  "total_datasets": 602,
+  "total_records": 2022476,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -5956,6 +5956,28 @@
         "xlsx": {
           "name": "hi-dakshin-asiyai-pak-pranali-ke-padap-bahubhashi-nam_HI.xlsx",
           "size": 35439
+        }
+      }
+    },
+    {
+      "id": "hi-gujarati-vyanjan",
+      "name": "गुजराती व्यंजन",
+      "category": "food",
+      "record_count": 70,
+      "columns": [
+        "vyanjan"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5378,
+      "files": {
+        "csv": {
+          "name": "hi-gujarati-vyanjan_HI.csv",
+          "size": 1921
+        },
+        "xlsx": {
+          "name": "hi-gujarati-vyanjan_HI.xlsx",
+          "size": 7920
         }
       }
     },

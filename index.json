@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-27T02:22:29.263Z",
-  "total_datasets": 603,
-  "total_records": 2022623,
+  "generated": "2026-12-27T02:22:37.529Z",
+  "total_datasets": 604,
+  "total_records": 2022642,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "transport",
@@ -16359,6 +16359,28 @@
         "xlsx": {
           "name": "hi-bihar-unesco-world-heritage-sites_HI.xlsx",
           "size": 7363
+        }
+      }
+    },
+    {
+      "id": "hi-delhi-paryatan-sthal",
+      "name": "दिल्ली के पर्यटन स्थलों की सूची",
+      "category": "tourism",
+      "record_count": 19,
+      "columns": [
+        "paryatan_sthal"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2898,
+      "files": {
+        "csv": {
+          "name": "hi-delhi-paryatan-sthal_HI.csv",
+          "size": 719
+        },
+        "xlsx": {
+          "name": "hi-delhi-paryatan-sthal_HI.xlsx",
+          "size": 7143
         }
       }
     },

@@ -1,0 +1,88 @@
+{
+  "id": "hi-delhi-paryatan-sthal",
+  "name": "दिल्ली के पर्यटन स्थलों की सूची",
+  "title": "दिल्ली के पर्यटन स्थलों की सूची",
+  "description": "दिल्ली के प्रमुख पर्यटन स्थलों और ऐतिहासिक स्मारकों की सूची।",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "paryatan_sthal",
+      "label": "Paryatan Sthal",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "paryatan_sthal": "इंडिया गेट"
+    },
+    {
+      "paryatan_sthal": "राजघाट"
+    },
+    {
+      "paryatan_sthal": "राष्ट्रपति भवन"
+    },
+    {
+      "paryatan_sthal": "संसद भवन"
+    },
+    {
+      "paryatan_sthal": "जन्तर-मन्तर"
+    },
+    {
+      "paryatan_sthal": "कनॉट प्लेस"
+    },
+    {
+      "paryatan_sthal": "लोदी गार्डेन"
+    },
+    {
+      "paryatan_sthal": "हुमायुं का मकबरा"
+    },
+    {
+      "paryatan_sthal": "पुराना किला"
+    },
+    {
+      "paryatan_sthal": "लाल किला"
+    },
+    {
+      "paryatan_sthal": "सलीमगढ़ किला"
+    },
+    {
+      "paryatan_sthal": "चाँदनी चौक"
+    },
+    {
+      "paryatan_sthal": "सफदरजंग मकबरा"
+    },
+    {
+      "paryatan_sthal": "कुतुब मिनार"
+    },
+    {
+      "paryatan_sthal": "तुगलकाबाद"
+    },
+    {
+      "paryatan_sthal": "अक्षरधाम"
+    },
+    {
+      "paryatan_sthal": "लक्ष्मी-नारायण मन्दिर"
+    },
+    {
+      "paryatan_sthal": "कैथिडरल गिरजाघर"
+    },
+    {
+      "paryatan_sthal": "गुरुद्वारा बंगला साहिब"
+    }
+  ],
+  "meta": {
+    "title": "दिल्ली के पर्यटन स्थलों की सूची - Free Download",
+    "description": "दिल्ली के प्रमुख पर्यटन स्थलों और ऐतिहासिक स्मारकों की सूची। Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "दिल्ली के पर्यटन स्थलों की सूची | ListBase",
+    "seo_description": "Download दिल्ली के पर्यटन स्थलों की सूची — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

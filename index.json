@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-27T02:22:20.229Z",
-  "total_datasets": 602,
-  "total_records": 2022476,
+  "generated": "2026-12-27T02:22:29.263Z",
+  "total_datasets": 603,
+  "total_records": 2022623,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "environment",
@@ -1739,6 +1739,30 @@
         "xlsx": {
           "name": "hi-oscar-bharat-adhikarik-pravishtiyan_HI.xlsx",
           "size": 10442
+        }
+      }
+    },
+    {
+      "id": "hi-rajasthani-bhasha-ki-filmen",
+      "name": "राजस्थानी भाषा की फ़िल्मों की सूची",
+      "category": "entertainment",
+      "record_count": 147,
+      "columns": [
+        "varsh",
+        "film",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 28541,
+      "files": {
+        "csv": {
+          "name": "hi-rajasthani-bhasha-ki-filmen_HI.csv",
+          "size": 18052
+        },
+        "xlsx": {
+          "name": "hi-rajasthani-bhasha-ki-filmen_HI.xlsx",
+          "size": 13069
         }
       }
     },

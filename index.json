@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-28T02:16:59.391Z",
-  "total_datasets": 606,
-  "total_records": 2022698,
+  "generated": "2026-12-28T02:17:07.761Z",
+  "total_datasets": 607,
+  "total_records": 2022712,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -8946,6 +8946,29 @@
         "xlsx": {
           "name": "hi-bharat-ke-mukhya-nyayadhish_HI.xlsx",
           "size": 10584
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ke-niyamak-abhikaran",
+      "name": "भारत के नियामक अभिकरण",
+      "category": "law",
+      "record_count": 14,
+      "columns": [
+        "name",
+        "sector"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3703,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ke-niyamak-abhikaran_HI.csv",
+          "size": 1607
+        },
+        "xlsx": {
+          "name": "hi-bharat-ke-niyamak-abhikaran_HI.xlsx",
+          "size": 7345
         }
       }
     },

@@ -1,0 +1,92 @@
+{
+  "id": "hi-bharat-ke-niyamak-abhikaran",
+  "name": "भारत के नियामक अभिकरण",
+  "title": "भारत के नियामक अभिकरण",
+  "description": "भारत के प्रमुख नियामक अभिकरणों और प्राधिकरणों की सूची, क्षेत्र के अनुसार।",
+  "category": "law",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "भारतीय रिजर्व बैंक",
+      "sector": "वित्तीय नियामक"
+    },
+    {
+      "name": "सेबी",
+      "sector": "वित्तीय नियामक"
+    },
+    {
+      "name": "फारवर्ड मार्केट कमीशन ( एफएमसी )",
+      "sector": "वित्तीय नियामक"
+    },
+    {
+      "name": "बीमा विनियामक और विकास प्राधिकरण ( इरडा )",
+      "sector": "वित्तीय नियामक"
+    },
+    {
+      "name": "निक्षेप बीमा और प्रत्यय गारंटी निगम",
+      "sector": "वित्तीय नियामक"
+    },
+    {
+      "name": "प्रवर्तन निदेशालय (Directorate of Enforcement)",
+      "sector": "वित्तीय नियामक"
+    },
+    {
+      "name": "ट्राई",
+      "sector": "दूरसंचार"
+    },
+    {
+      "name": "केन्द्रीय फिल्म प्रमाणन बोर्ड",
+      "sector": "मनोरंजन"
+    },
+    {
+      "name": "केंद्रीय प्रदूषण नियंत्रण बोर्ड",
+      "sector": "पर्यावरण"
+    },
+    {
+      "name": "परमाणु ऊर्जा नियामक बोर्ड (भारत)",
+      "sector": "परमाणु ऊर्जा"
+    },
+    {
+      "name": "केंद्रीय उत्पाद एवं सीमा शुल्क बोर्ड",
+      "sector": "व्यापार"
+    },
+    {
+      "name": "भारतीय विमानपत्तन प्राधिकरण",
+      "sector": "उड्डयन"
+    },
+    {
+      "name": "क्षेत्रीय परिवहन अधिकारी",
+      "sector": "यातायात"
+    },
+    {
+      "name": "स्वापक नियंत्रण ब्यूरो (नार्कोटिक्स कंट्रोल ब्यूरो)",
+      "sector": "मादक द्रव्य"
+    }
+  ],
+  "meta": {
+    "title": "भारत के नियामक अभिकरण - Free Download",
+    "description": "भारत के प्रमुख नियामक अभिकरणों और प्राधिकरणों की सूची, क्षेत्र के अनुसार। Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत के नियामक अभिकरण | ListBase",
+    "seo_description": "Download भारत के नियामक अभिकरण — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

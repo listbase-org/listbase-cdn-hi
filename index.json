@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-27T02:22:37.529Z",
-  "total_datasets": 604,
-  "total_records": 2022642,
+  "generated": "2026-12-28T02:16:49.826Z",
+  "total_datasets": 605,
+  "total_records": 2022663,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -9451,6 +9451,30 @@
         "xlsx": {
           "name": "hi-karnatak-sangeet-melakarta-rag_HI.xlsx",
           "size": 9574
+        }
+      }
+    },
+    {
+      "id": "hi-kumar-gandharv-samman-praptkarta",
+      "name": "राष्ट्रीय कुमार गंधर्व सम्मान प्राप्तकर्ता",
+      "category": "music",
+      "record_count": 21,
+      "columns": [
+        "number",
+        "recipient",
+        "year"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4753,
+      "files": {
+        "csv": {
+          "name": "hi-kumar-gandharv-samman-praptkarta_HI.csv",
+          "size": 1337
+        },
+        "xlsx": {
+          "name": "hi-kumar-gandharv-samman-praptkarta_HI.xlsx",
+          "size": 7661
         }
       }
     },

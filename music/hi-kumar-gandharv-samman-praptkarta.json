@@ -1,0 +1,146 @@
+{
+  "id": "hi-kumar-gandharv-samman-praptkarta",
+  "name": "राष्ट्रीय कुमार गंधर्व सम्मान प्राप्तकर्ता",
+  "title": "राष्ट्रीय कुमार गंधर्व सम्मान प्राप्तकर्ता",
+  "description": "मध्य प्रदेश शासन द्वारा 1992-93 से दिए जाने वाले राष्ट्रीय कुमार गंधर्व सम्मान के प्राप्तकर्ताओं की सूची, वर्ष सहित।",
+  "category": "music",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "recipient",
+      "label": "Recipient",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "recipient": "अजय चक्रवर्ती",
+      "year": "1992-93"
+    },
+    {
+      "number": "2",
+      "recipient": "बुद्धादित्य मुखर्जी",
+      "year": "1993-94"
+    },
+    {
+      "number": "3",
+      "recipient": "राजन-साजन मिश्र",
+      "year": "1994-95"
+    },
+    {
+      "number": "4",
+      "recipient": "रवि किरण",
+      "year": "1995-96"
+    },
+    {
+      "number": "5",
+      "recipient": "मुकुल शिवपुत्र",
+      "year": "1996-97"
+    },
+    {
+      "number": "6",
+      "recipient": "शाहिद परवेज",
+      "year": "1997-98"
+    },
+    {
+      "number": "7",
+      "recipient": "उमाकान्त-रमाकान्त गुन्देचा",
+      "year": "1998-99"
+    },
+    {
+      "number": "8",
+      "recipient": "सु ई. गायत्री",
+      "year": "1999-00"
+    },
+    {
+      "number": "9",
+      "recipient": "उदय भवालकर",
+      "year": "2000-01"
+    },
+    {
+      "number": "10",
+      "recipient": "शुजात हुसैन खाँ",
+      "year": "2001-02"
+    },
+    {
+      "number": "11",
+      "recipient": "उस्ताद राशिद खाँ",
+      "year": "2002-03"
+    },
+    {
+      "number": "12",
+      "recipient": "यू.ए. निवास",
+      "year": "2003-04"
+    },
+    {
+      "number": "13",
+      "recipient": "सु अश्विनी भिड़े देशपाण्डे",
+      "year": "2004-05"
+    },
+    {
+      "number": "14",
+      "recipient": "पण्डित रोनू मजूमदार",
+      "year": "2005-06"
+    },
+    {
+      "number": "15",
+      "recipient": "सु आरती अंकलीकर टिकेकर",
+      "year": "2006-07"
+    },
+    {
+      "number": "16",
+      "recipient": "सु कला रामनाथ",
+      "year": "2007-08"
+    },
+    {
+      "number": "17",
+      "recipient": "पण्डित संजीव अभ्यंकर",
+      "year": "2008-09"
+    },
+    {
+      "number": "18",
+      "recipient": "डॉ. कमला शंकर, वाराणसी",
+      "year": "2009-10"
+    },
+    {
+      "number": "19",
+      "recipient": "शून्य घोषित",
+      "year": "2010-11"
+    },
+    {
+      "number": "20",
+      "recipient": "शून्य घोषित",
+      "year": "2011-12"
+    },
+    {
+      "number": "21",
+      "recipient": "सु रमा वैद्यनाथन, नई दिल्ली",
+      "year": "2008-09"
+    }
+  ],
+  "meta": {
+    "title": "राष्ट्रीय कुमार गंधर्व सम्मान प्राप्तकर्ता - Free Download",
+    "description": "मध्य प्रदेश शासन द्वारा 1992-93 से दिए जाने वाले राष्ट्रीय कुमार गंधर्व सम्मान के प्राप्तकर्ताओं की सूची, वर्ष सहित। Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "राष्ट्रीय कुमार गंधर्व सम्मान प्राप्तकर्ता | ListBase",
+    "seo_description": "Download राष्ट्रीय कुमार गंधर्व सम्मान प्राप्तकर्ता — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

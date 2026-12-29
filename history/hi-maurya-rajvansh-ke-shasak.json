@@ -1,0 +1,72 @@
+{
+  "id": "hi-maurya-rajvansh-ke-shasak",
+  "name": "मौर्य राजवंश के शासक",
+  "title": "मौर्य राजवंश के शासक",
+  "description": "मौर्य राजवंश के शासकों और उनके शासनकाल की कालक्रमिक सूची।",
+  "category": "history",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%8C%E0%A4%B0%E0%A5%8D%E0%A4%AF_%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B5%E0%A4%82%E0%A4%B6",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%8C%E0%A4%B0%E0%A5%8D%E0%A4%AF_%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B5%E0%A4%82%E0%A4%B6",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "ruler",
+      "label": "Ruler",
+      "type": "string"
+    },
+    {
+      "key": "reign",
+      "label": "Reign",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ruler": "चंद्रगुप्त मौर्य",
+      "reign": "322–297 ईसा पूर्व"
+    },
+    {
+      "ruler": "बिन्दुसार",
+      "reign": "297–273 ईसा पूर्व"
+    },
+    {
+      "ruler": "अशोक महान",
+      "reign": "268–232 ईसा पूर्व"
+    },
+    {
+      "ruler": "दशरथ मौर्य",
+      "reign": "232–224 ईसा पूर्व"
+    },
+    {
+      "ruler": "सम्प्रति मौर्य",
+      "reign": "224–215 ईसा पूर्व"
+    },
+    {
+      "ruler": "शालिसुक",
+      "reign": "215–202 ईसा पूर्व"
+    },
+    {
+      "ruler": "देववर्मन मौर्य",
+      "reign": "202–195 ईसा पूर्व"
+    },
+    {
+      "ruler": "शतधन्वन मौर्य",
+      "reign": "195–187 ईसा पूर्व"
+    },
+    {
+      "ruler": "बृहद्रथ मौर्य",
+      "reign": "187–185 ईसा पूर्व"
+    }
+  ],
+  "meta": {
+    "title": "मौर्य राजवंश के शासक - Free Download",
+    "description": "मौर्य राजवंश के शासकों और उनके शासनकाल की कालक्रमिक सूची। Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "मौर्य राजवंश के शासक | ListBase",
+    "seo_description": "Download मौर्य राजवंश के शासक — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%8C%E0%A4%B0%E0%A5%8D%E0%A4%AF_%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B5%E0%A4%82%E0%A4%B6"
+    ]
+  }
+}

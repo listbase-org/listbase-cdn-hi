@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-29T02:27:02.462Z",
-  "total_datasets": 609,
-  "total_records": 2022764,
+  "generated": "2026-12-29T02:27:11.763Z",
+  "total_datasets": 610,
+  "total_records": 2022773,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "language",
@@ -8450,6 +8450,29 @@
         "xlsx": {
           "name": "hi-maratha-peshwa_HI.xlsx",
           "size": 7053
+        }
+      }
+    },
+    {
+      "id": "hi-maurya-rajvansh-ke-shasak",
+      "name": "मौर्य राजवंश के शासक",
+      "category": "history",
+      "record_count": 9,
+      "columns": [
+        "ruler",
+        "reign"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%8C%E0%A4%B0%E0%A5%8D%E0%A4%AF_%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B5%E0%A4%82%E0%A4%B6",
+      "updated": "2026-12",
+      "size": 2844,
+      "files": {
+        "csv": {
+          "name": "hi-maurya-rajvansh-ke-shasak_HI.csv",
+          "size": 688
+        },
+        "xlsx": {
+          "name": "hi-maurya-rajvansh-ke-shasak_HI.xlsx",
+          "size": 7006
         }
       }
     },

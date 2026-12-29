@@ -1,0 +1,146 @@
+{
+  "id": "hi-hindi-sahitya-puraskar-suchi",
+  "name": "हिंदी साहित्य के पुरस्कार",
+  "title": "हिंदी साहित्य के पुरस्कार",
+  "description": "हिंदी साहित्य को दिए जाने वाले प्रमुख पुरस्कारों की सूची, उनकी स्थापना वर्ष और पुरस्कार देने वाली संस्था के साथ।",
+  "category": "culture",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year_established",
+      "label": "Year Established",
+      "type": "number"
+    },
+    {
+      "key": "award",
+      "label": "Award",
+      "type": "string"
+    },
+    {
+      "key": "awarding_organization",
+      "label": "Awarding Organization",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year_established": "1922",
+      "award": "मंगलाप्रसाद पारितोषिक",
+      "awarding_organization": "अखिल भारतीय हिन्दी साहित्य सम्मेलन"
+    },
+    {
+      "year_established": "1935",
+      "award": "देव पुरस्कार",
+      "awarding_organization": "ओरछा का राजपरिवार"
+    },
+    {
+      "year_established": "1954",
+      "award": "साहित्य अकादमी पुरस्कार (हिंदी)",
+      "awarding_organization": "साहित्य अकादमी"
+    },
+    {
+      "year_established": "1965",
+      "award": "ज्ञानपीठ पुरस्कार",
+      "awarding_organization": "भारतीय ज्ञानपीठ"
+    },
+    {
+      "year_established": "1983",
+      "award": "मूर्ति देवी पुरस्कार",
+      "awarding_organization": "भारतीय ज्ञानपीठ"
+    },
+    {
+      "year_established": "1986",
+      "award": "राजभाषा कीर्ति पुरस्कार",
+      "awarding_organization": "राजभाषा विभाग, गृह मंत्रालय, भारत सरकार"
+    },
+    {
+      "year_established": "1982",
+      "award": "भारत भारती सम्मान",
+      "awarding_organization": "उत्तर प्रदेश हिन्दी संस्थान"
+    },
+    {
+      "year_established": "1986",
+      "award": "शलाका सम्मान",
+      "awarding_organization": "हिन्दी अकादमी, दिल्ली"
+    },
+    {
+      "year_established": "1989",
+      "award": "हिंदी सेवी सम्मान",
+      "awarding_organization": "केंद्रीय हिंदी संस्थान"
+    },
+    {
+      "year_established": "1991",
+      "award": "व्यास सम्मान",
+      "awarding_organization": "के के बिड़ला फाउंडेशन"
+    },
+    {
+      "year_established": "1991",
+      "award": "सरस्वती सम्मान",
+      "awarding_organization": "के के बिड़ला फाउंडेशन"
+    },
+    {
+      "year_established": "",
+      "award": "राजर्षि पुरुषोत्तमदास टण्डन सम्मान",
+      "awarding_organization": "उत्तर प्रदेश हिन्दी संस्थान"
+    },
+    {
+      "year_established": "",
+      "award": "लोहिया साहित्य सम्मान",
+      "awarding_organization": "उत्तर प्रदेश हिन्दी संस्थान"
+    },
+    {
+      "year_established": "",
+      "award": "महात्मा गांधी साहित्य सम्मान",
+      "awarding_organization": "उत्तर प्रदेश हिन्दी संस्थान"
+    },
+    {
+      "year_established": "",
+      "award": "हिन्दी गौरव सम्मान",
+      "awarding_organization": "उत्तर प्रदेश हिन्दी संस्थान"
+    },
+    {
+      "year_established": "",
+      "award": "पं0 दीनदयाल उपाध्याय सम्मान",
+      "awarding_organization": "उत्तर प्रदेश हिन्दी संस्थान"
+    },
+    {
+      "year_established": "",
+      "award": "अवन्तीबाई सम्मान",
+      "awarding_organization": "उत्तर प्रदेश हिन्दी संस्थान"
+    },
+    {
+      "year_established": "",
+      "award": "साहित्य भूषण",
+      "awarding_organization": "उत्तर प्रदेश हिन्दी संस्थान"
+    },
+    {
+      "year_established": "",
+      "award": "आजीवन साहित्य साधना पुरस्कार",
+      "awarding_organization": "हरियाणा साहित्य अकादमी"
+    },
+    {
+      "year_established": "",
+      "award": "माधव प्रसाद मिश्र सम्मान",
+      "awarding_organization": "हरियाणा साहित्य अकादमी"
+    },
+    {
+      "year_established": "",
+      "award": "महाकवि सूरदास सम्मान",
+      "awarding_organization": "हरियाणा साहित्य अकादमी"
+    }
+  ],
+  "meta": {
+    "title": "हिंदी साहित्य के पुरस्कार - Free Download",
+    "description": "हिंदी साहित्य को दिए जाने वाले प्रमुख पुरस्कारों की सूची, उनकी स्थापना वर्ष और पुरस्कार देने वाली संस्था के साथ। Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "हिंदी साहित्य के पुरस्कार | ListBase",
+    "seo_description": "Download हिंदी साहित्य के पुरस्कार — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF"
+    ]
+  }
+}

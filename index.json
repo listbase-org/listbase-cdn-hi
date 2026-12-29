@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-29T02:26:52.469Z",
-  "total_datasets": 608,
-  "total_records": 2022743,
+  "generated": "2026-12-29T02:27:02.462Z",
+  "total_datasets": 609,
+  "total_records": 2022764,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -577,6 +577,30 @@
         "xlsx": {
           "name": "hi-gyanpith-puraskar_HI.xlsx",
           "size": 9734
+        }
+      }
+    },
+    {
+      "id": "hi-hindi-sahitya-puraskar-suchi",
+      "name": "हिंदी साहित्य के पुरस्कार",
+      "category": "culture",
+      "record_count": 21,
+      "columns": [
+        "year_established",
+        "award",
+        "awarding_organization"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF",
+      "updated": "2026-12",
+      "size": 6944,
+      "files": {
+        "csv": {
+          "name": "hi-hindi-sahitya-puraskar-suchi_HI.csv",
+          "size": 2861
+        },
+        "xlsx": {
+          "name": "hi-hindi-sahitya-puraskar-suchi_HI.xlsx",
+          "size": 7644
         }
       }
     },

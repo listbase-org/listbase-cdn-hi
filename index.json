@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-28T02:17:07.761Z",
-  "total_datasets": 607,
-  "total_records": 2022712,
+  "generated": "2026-12-29T02:26:52.469Z",
+  "total_datasets": 608,
+  "total_records": 2022743,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -803,6 +803,31 @@
         "xlsx": {
           "name": "hi-vyas-samman-vijeta_HI.xlsx",
           "size": 8430
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-ke-ispat-sanyantr",
+      "name": "भारत के इस्पात संयंत्र",
+      "category": "economy",
+      "record_count": 31,
+      "columns": [
+        "plant",
+        "year_established",
+        "location",
+        "operator"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%B2%E0%A5%8C%E0%A4%B9_%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%A4_%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97",
+      "updated": "2026-12",
+      "size": 10947,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-ke-ispat-sanyantr_HI.csv",
+          "size": 5698
+        },
+        "xlsx": {
+          "name": "hi-bharat-ke-ispat-sanyantr_HI.xlsx",
+          "size": 8434
         }
       }
     },

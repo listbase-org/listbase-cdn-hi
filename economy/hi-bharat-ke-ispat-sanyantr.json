@@ -1,0 +1,232 @@
+{
+  "id": "hi-bharat-ke-ispat-sanyantr",
+  "name": "भारत के इस्पात संयंत्र",
+  "title": "भारत के इस्पात संयंत्र",
+  "description": "भारत के प्रमुख इस्पात संयंत्रों की सूची, स्थापना वर्ष, स्थान और संचालक के साथ।",
+  "category": "economy",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%B2%E0%A5%8C%E0%A4%B9_%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%A4_%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%B2%E0%A5%8C%E0%A4%B9_%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%A4_%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "plant",
+      "label": "Plant",
+      "type": "string"
+    },
+    {
+      "key": "year_established",
+      "label": "Year Established",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "operator",
+      "label": "Operator",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "plant": "अंकुर इंडस्ट्रीज इंटीग्रेटेड स्टील प्लांट",
+      "year_established": "2023",
+      "location": "गोरखपुर, उत्तर प्रदेश",
+      "operator": "अंकुर उद्योग लिमिटेड"
+    },
+    {
+      "plant": "मिश्र धातु इस्पात संयंत्र",
+      "year_established": "1965",
+      "location": "दुर्गापुर, पश्चिम बंगाल",
+      "operator": "सेल"
+    },
+    {
+      "plant": "भिलाई इस्पात संयंत्र",
+      "year_established": "1955",
+      "location": "भिलाई, छत्तीसगढ़",
+      "operator": "सेल"
+    },
+    {
+      "plant": "बोकारो स्टील प्लांट",
+      "year_established": "1964",
+      "location": "बोकारो स्टील सिटी, झारखंड",
+      "operator": "सेल"
+    },
+    {
+      "plant": "चंद्रपुर फेरो एलॉय प्लांट",
+      "year_established": "1974",
+      "location": "चंद्रपुर, महाराष्ट्र",
+      "operator": "सेल"
+    },
+    {
+      "plant": "दुर्गापुर इस्पात कारखाना",
+      "year_established": "1959",
+      "location": "दुर्गापुर, पश्चिम बंगाल",
+      "operator": "सेल"
+    },
+    {
+      "plant": "इलेक्ट्रोस्टील लिमिटेड (ईएसएल)",
+      "year_established": "2011",
+      "location": "बोकारो स्टील सिटी, झारखंड",
+      "operator": "वेदांत संसाधन"
+    },
+    {
+      "plant": "एस्सार स्टील इंडिया लिमिटेड",
+      "year_established": "2005",
+      "location": "हजीरा, गुजरात",
+      "operator": "आर्सेलर मित्तल"
+    },
+    {
+      "plant": "इस्को स्टील प्लांट",
+      "year_established": "2007",
+      "location": "आसनसोल, पश्चिम बंगाल",
+      "operator": "सेल"
+    },
+    {
+      "plant": "JSL स्टेनलेस",
+      "year_established": "1970",
+      "location": "जाजपुर, ओडिशा",
+      "operator": "जिंदल स्टेनलेस लिमिटेड"
+    },
+    {
+      "plant": "जिंदल स्टील एंड पावर लिमिटेड",
+      "year_established": "1990",
+      "location": "रायगढ़, छत्तीसगढ़",
+      "operator": "जिंदल स्टील एंड पावर"
+    },
+    {
+      "plant": "जिंदल स्टील एंड पावर लिमिटेड",
+      "year_established": "1979",
+      "location": "अंगुल, ओडिशा",
+      "operator": "जिंदल स्टील एंड पावर"
+    },
+    {
+      "plant": "जेएसडब्ल्यू स्टील",
+      "year_established": "1994",
+      "location": "होसपेट, बेल्लारी, कर्नाटक",
+      "operator": "जेएसडब्ल्यू स्टील लिमिटेड"
+    },
+    {
+      "plant": "जेएसडब्ल्यू स्टील",
+      "year_established": "1982",
+      "location": "तारापुर, बोइसर, महाराष्ट्र",
+      "operator": "जेएसडब्ल्यू स्टील"
+    },
+    {
+      "plant": "जेएसडब्ल्यू स्टील स्पेशल एलॉय स्टील प्लांट",
+      "year_established": "2004",
+      "location": "सलेम, तमिलनाडु",
+      "operator": "जेएसडब्ल्यू स्टील"
+    },
+    {
+      "plant": "जेएसडब्ल्यू इस्पात स्पेशल प्रोडक्ट्स लिमिटेड",
+      "year_established": "1990",
+      "location": "रायपुर, छत्तीसगढ़",
+      "operator": "जेएसडब्ल्यू इस्पात स्पेशल प्रोडक्ट्स लिमिटेड"
+    },
+    {
+      "plant": "जेएसडब्ल्यू इस्पात स्पेशल प्रोडक्ट्स लिमिटेड",
+      "year_established": "1994",
+      "location": "रायगढ़, छत्तीसगढ़",
+      "operator": "जेएसडब्ल्यू इस्पात स्पेशल प्रोडक्ट्स लिमिटेड"
+    },
+    {
+      "plant": "जेएसडब्ल्यू स्टील",
+      "year_established": "1994",
+      "location": "डोल्वी, धर्मतार, महाराष्ट्र",
+      "operator": "जेएसडब्ल्यू इस्पात स्टील"
+    },
+    {
+      "plant": "JSW भूषण पावर एंड स्टील लिमिटेड",
+      "year_established": "2005",
+      "location": "संबलपुर, उड़ीसा",
+      "operator": "जेएसडब्ल्यू स्टील लिमिटेड"
+    },
+    {
+      "plant": "मेकॉन (कंपनी)",
+      "year_established": "1959",
+      "location": "रांची, झारखंड",
+      "operator": "मेकॉन (कंपनी)"
+    },
+    {
+      "plant": "नगरनार इस्पात संयंत्र",
+      "year_established": "2019",
+      "location": "जगदलपुर, छत्तीसगढ़",
+      "operator": "नगरनार स्टील प्लांट"
+    },
+    {
+      "plant": "नीलाचल इस्पात निगम लिमिटेड",
+      "year_established": "1982",
+      "location": "कलिंगनगर, उड़ीसा",
+      "operator": "एमएमटीसी लिमिटेड"
+    },
+    {
+      "plant": "राउरकेला इस्पात कारखाना",
+      "year_established": "1959",
+      "location": "राउरकेला, ओडिशा",
+      "operator": "सेल"
+    },
+    {
+      "plant": "सलेम स्टील प्लांट",
+      "year_established": "1981",
+      "location": "सलेम, तमिलनाडु, तमिलनाडु",
+      "operator": "सेल"
+    },
+    {
+      "plant": "स्टील एक्सचेंज ऑफ इंडिया लिमिटेड",
+      "year_established": "1999",
+      "location": "श्रीरामपुरम गांव, आंध्र प्रदेश",
+      "operator": "स्टील एक्सचेंज ऑफ इंडिया लिमिटेड"
+    },
+    {
+      "plant": "टाटा स्टील लिमिटेड",
+      "year_established": "1912",
+      "location": "जमशेदपुर, झारखंड",
+      "operator": "टाटा स्टील"
+    },
+    {
+      "plant": "टाटा स्टील लिमिटेड",
+      "year_established": "2016",
+      "location": "कलिंगनगर, ओडिशा",
+      "operator": "टाटा इस्पात"
+    },
+    {
+      "plant": "टाटा स्टील लिमिटेड",
+      "year_established": "1987",
+      "location": "मेरामंडली,ढेंकानाल, ओडिशा",
+      "operator": "टाटा स्टील बीएसएल"
+    },
+    {
+      "plant": "वीसा स्टील प्लांट",
+      "year_established": "1996",
+      "location": "कलिंगनगर, ओडिशा",
+      "operator": "वीसा स्टील"
+    },
+    {
+      "plant": "विशाखापट्टनम इस्पात कारखाना",
+      "year_established": "1982",
+      "location": "विशाखापत्तनम, आंध्र प्रदेश",
+      "operator": "राष्ट्रीय इस्पात निगम लिमिटेड"
+    },
+    {
+      "plant": "विश्वेश्वरैया लौह एवं इस्पात कारखाना",
+      "year_established": "1923",
+      "location": "भद्रावती, कर्नाटक",
+      "operator": "सेल"
+    }
+  ],
+  "meta": {
+    "title": "भारत के इस्पात संयंत्र - Free Download",
+    "description": "भारत के प्रमुख इस्पात संयंत्रों की सूची, स्थापना वर्ष, स्थान और संचालक के साथ। Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "भारत के इस्पात संयंत्र | ListBase",
+    "seo_description": "Download भारत के इस्पात संयंत्र — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%B2%E0%A5%8C%E0%A4%B9_%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%A4_%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97"
+    ]
+  }
+}

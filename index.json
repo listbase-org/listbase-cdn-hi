@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-30T02:27:16.142Z",
-  "total_datasets": 611,
-  "total_records": 2022828,
+  "generated": "2026-12-30T02:27:28.777Z",
+  "total_datasets": 612,
+  "total_records": 2022838,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -8708,6 +8708,32 @@
         "xlsx": {
           "name": "hi-hindi-ki-boliyan_HI.xlsx",
           "size": 7774
+        }
+      }
+    },
+    {
+      "id": "hi-hindi-swar-uchcharan",
+      "name": "हिन्दी के स्वर और उनका उच्चारण",
+      "category": "language",
+      "record_count": 10,
+      "columns": [
+        "vowel",
+        "example_with_vowel_sign",
+        "ipa",
+        "iso_transliteration",
+        "description"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80",
+      "updated": "2026-12",
+      "size": 4714,
+      "files": {
+        "csv": {
+          "name": "hi-hindi-swar-uchcharan_HI.csv",
+          "size": 1194
+        },
+        "xlsx": {
+          "name": "hi-hindi-swar-uchcharan_HI.xlsx",
+          "size": 7292
         }
       }
     },

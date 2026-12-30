@@ -1,0 +1,121 @@
+{
+  "id": "hi-hindi-swar-uchcharan",
+  "name": "हिन्दी के स्वर और उनका उच्चारण",
+  "title": "हिन्दी के स्वर और उनका उच्चारण",
+  "description": "हिन्दी स्वरों की सूची, उनकी मात्राओं के उदाहरण, अंतरराष्ट्रीय ध्वन्यात्मक लिपि में उच्चारण और विवरण।",
+  "category": "language",
+  "source": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80",
+  "source_url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "vowel",
+      "label": "Vowel",
+      "type": "string"
+    },
+    {
+      "key": "example_with_vowel_sign",
+      "label": "Example With Vowel Sign",
+      "type": "string"
+    },
+    {
+      "key": "ipa",
+      "label": "Ipa",
+      "type": "string"
+    },
+    {
+      "key": "iso_transliteration",
+      "label": "Iso Transliteration",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "vowel": "अ",
+      "example_with_vowel_sign": "प",
+      "ipa": "/ ə /",
+      "iso_transliteration": "a",
+      "description": "बीच का मध्य प्रसृत स्वर"
+    },
+    {
+      "vowel": "आ",
+      "example_with_vowel_sign": "पा",
+      "ipa": "/ ɑ: /",
+      "iso_transliteration": "ā",
+      "description": "दीर्घ विवृत पश्व प्रसृत स्वर"
+    },
+    {
+      "vowel": "इ",
+      "example_with_vowel_sign": "पि",
+      "ipa": "/ ɪ /",
+      "iso_transliteration": "i",
+      "description": "ह्रस्व संवृत अग्र प्रसृत स्वर"
+    },
+    {
+      "vowel": "ई",
+      "example_with_vowel_sign": "पी",
+      "ipa": "/ i: /",
+      "iso_transliteration": "ī",
+      "description": "दीर्घ संवृत अग्र प्रसृत स्वर"
+    },
+    {
+      "vowel": "उ",
+      "example_with_vowel_sign": "पु",
+      "ipa": "/ ʊ /",
+      "iso_transliteration": "u",
+      "description": "ह्रस्व संवृत पश्व वर्तुल स्वर"
+    },
+    {
+      "vowel": "ऊ",
+      "example_with_vowel_sign": "पू",
+      "ipa": "/ u: /",
+      "iso_transliteration": "ū",
+      "description": "दीर्घ संवृत पश्व वर्तुल स्वर"
+    },
+    {
+      "vowel": "ए",
+      "example_with_vowel_sign": "पे",
+      "ipa": "/ e: /",
+      "iso_transliteration": "e",
+      "description": "दीर्घ अर्धसंवृत अग्र प्रसृत स्वर"
+    },
+    {
+      "vowel": "ऐ",
+      "example_with_vowel_sign": "पै",
+      "ipa": "/ ɛ: /",
+      "iso_transliteration": "ai",
+      "description": "दीर्घ लगभग-विवृत अग्र प्रसृत स्वर"
+    },
+    {
+      "vowel": "ओ",
+      "example_with_vowel_sign": "पो",
+      "ipa": "/ ο: /",
+      "iso_transliteration": "o",
+      "description": "दीर्घ अर्धसंवृत पश्व वर्तुल स्वर"
+    },
+    {
+      "vowel": "औ",
+      "example_with_vowel_sign": "पौ",
+      "ipa": "/ ɔ: /",
+      "iso_transliteration": "au",
+      "description": "दीर्घ अर्धविवृत पश्व वर्तुल स्वर"
+    }
+  ],
+  "meta": {
+    "title": "हिन्दी के स्वर और उनका उच्चारण - Free Download",
+    "description": "हिन्दी स्वरों की सूची, उनकी मात्राओं के उदाहरण, अंतरराष्ट्रीय ध्वन्यात्मक लिपि में उच्चारण और विवरण। Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "हिन्दी के स्वर और उनका उच्चारण | ListBase",
+    "seo_description": "Download हिन्दी के स्वर और उनका उच्चारण — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80"
+    ]
+  }
+}

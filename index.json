@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-30T02:27:28.777Z",
-  "total_datasets": 612,
-  "total_records": 2022838,
+  "generated": "2026-12-30T02:27:39.516Z",
+  "total_datasets": 613,
+  "total_records": 2022869,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "time",
@@ -14751,6 +14751,29 @@
         "xlsx": {
           "name": "hi-uefa-champions-league-muqable_HI.xlsx",
           "size": 146509
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-durasanchar-kampaniyan",
+      "name": "भारत की दूरसंचार और प्रसारण कंपनियाँ",
+      "category": "tech",
+      "record_count": 31,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%95%E0%A5%80_%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B0_%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81",
+      "updated": "2026-12",
+      "size": 17286,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-durasanchar-kampaniyan_HI.csv",
+          "size": 13090
+        },
+        "xlsx": {
+          "name": "hi-bharat-durasanchar-kampaniyan_HI.xlsx",
+          "size": 9962
         }
       }
     },

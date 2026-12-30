@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-29T02:27:11.763Z",
-  "total_datasets": 610,
-  "total_records": 2022773,
+  "generated": "2026-12-30T02:27:16.142Z",
+  "total_datasets": 611,
+  "total_records": 2022828,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "society",
@@ -13547,6 +13547,29 @@
         "xlsx": {
           "name": "hi-west-bengal-jile_HI.xlsx",
           "size": 8403
+        }
+      }
+    },
+    {
+      "id": "hi-bharat-anusandhan-sansthan",
+      "name": "भारत की अनुसंधान संस्थाएँ",
+      "category": "science",
+      "record_count": 55,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A4%82%E0%A4%A7%E0%A4%BE%E0%A4%A8_%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%8F%E0%A4%81",
+      "updated": "2026-12",
+      "size": 47396,
+      "files": {
+        "csv": {
+          "name": "hi-bharat-anusandhan-sansthan_HI.csv",
+          "size": 42313
+        },
+        "xlsx": {
+          "name": "hi-bharat-anusandhan-sansthan_HI.xlsx",
+          "size": 15411
         }
       }
     },

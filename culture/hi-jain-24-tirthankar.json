@@ -1,0 +1,306 @@
+{
+  "id": "hi-jain-24-tirthankar",
+  "name": "जैन धर्म के 24 तीर्थंकर",
+  "title": "जैन धर्म के 24 तीर्थंकर",
+  "description": "भारत में उत्पन्न जैन धर्म के चौबीस तीर्थंकरों के जन्म स्थान, जन्म नक्षत्र, माता-पिता और चिह्न।",
+  "category": "culture",
+  "source": "https://hi.wikipedia.org/wiki/तीर्थंकर",
+  "source_url": "https://hi.wikipedia.org/wiki/तीर्थंकर",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "birthplace",
+      "label": "Birthplace",
+      "type": "string"
+    },
+    {
+      "key": "birth_nakshatra",
+      "label": "Birth Nakshatra",
+      "type": "string"
+    },
+    {
+      "key": "mother",
+      "label": "Mother",
+      "type": "string"
+    },
+    {
+      "key": "father",
+      "label": "Father",
+      "type": "string"
+    },
+    {
+      "key": "detachment_tree",
+      "label": "Detachment Tree",
+      "type": "string"
+    },
+    {
+      "key": "symbol",
+      "label": "Symbol",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "order": "१",
+      "name": "ऋषभदेव जी",
+      "birthplace": "अयोध्या",
+      "birth_nakshatra": "उत्तराषाढ़ा",
+      "mother": "मरूदेवी",
+      "father": "नाभिराजा",
+      "detachment_tree": "वट वृक्ष",
+      "symbol": "बैल"
+    },
+    {
+      "order": "२",
+      "name": "अजितनाथ जी",
+      "birthplace": "अयोध्या",
+      "birth_nakshatra": "रोहिणी",
+      "mother": "विजया",
+      "father": "जितशत्रु",
+      "detachment_tree": "सर्पपर्ण वृक्ष",
+      "symbol": "हाथी"
+    },
+    {
+      "order": "३",
+      "name": "सम्भवनाथ जी",
+      "birthplace": "श्रावस्ती",
+      "birth_nakshatra": "पूर्वाषाढ़ा",
+      "mother": "सेना",
+      "father": "जितारी",
+      "detachment_tree": "शाल वृक्ष",
+      "symbol": "घोड़ा"
+    },
+    {
+      "order": "४",
+      "name": "अभिनन्दन जी",
+      "birthplace": "अयोध्या",
+      "birth_nakshatra": "पुनर्वसु",
+      "mother": "सिद्धार्था",
+      "father": "संवर",
+      "detachment_tree": "देवदार वृक्ष",
+      "symbol": "बन्दर"
+    },
+    {
+      "order": "५",
+      "name": "सुमतिनाथ जी",
+      "birthplace": "अयोध्या",
+      "birth_nakshatra": "मद्या",
+      "mother": "सुमंगला",
+      "father": "मेधप्रय",
+      "detachment_tree": "प्रियंगु वृक्ष",
+      "symbol": "चकवा"
+    },
+    {
+      "order": "६",
+      "name": "पद्मप्रभ",
+      "birthplace": "कौशाम्बीपुरी",
+      "birth_nakshatra": "चित्रा",
+      "mother": "सुसीमा",
+      "father": "धरण",
+      "detachment_tree": "प्रियंगु वृक्ष",
+      "symbol": "कमल"
+    },
+    {
+      "order": "७",
+      "name": "सुपार्श्वनाथ जी",
+      "birthplace": "काशीनगरी",
+      "birth_nakshatra": "विशाखा",
+      "mother": "पृथ्वी",
+      "father": "सुप्रतिष्ठ",
+      "detachment_tree": "शिरीष वृक्ष",
+      "symbol": "साथिया"
+    },
+    {
+      "order": "८",
+      "name": "चन्द्रप्रभु जी",
+      "birthplace": "चंद्रपुरी",
+      "birth_nakshatra": "अनुराधा",
+      "mother": "लक्ष्मण",
+      "father": "महासेन",
+      "detachment_tree": "नाग वृक्ष",
+      "symbol": "चन्द्रमा"
+    },
+    {
+      "order": "९",
+      "name": "सुविधिनाथ",
+      "birthplace": "काकन्दी",
+      "birth_nakshatra": "मूल",
+      "mother": "रामा",
+      "father": "सुग्रीव",
+      "detachment_tree": "साल वृक्ष",
+      "symbol": "मगर"
+    },
+    {
+      "order": "१०",
+      "name": "शीतलनाथ जी",
+      "birthplace": "भद्रिकापुरी",
+      "birth_nakshatra": "पूर्वाषाढ़ा",
+      "mother": "सुनन्दा",
+      "father": "दृढ़रथ",
+      "detachment_tree": "प्लक्ष वृक्ष",
+      "symbol": "कल्पवृक्ष"
+    },
+    {
+      "order": "११",
+      "name": "श्रेयांसनाथ",
+      "birthplace": "सिंहपुरी",
+      "birth_nakshatra": "वण",
+      "mother": "विष्णु",
+      "father": "विष्णुराज",
+      "detachment_tree": "तेंदुका वृक्ष",
+      "symbol": "गेंडा"
+    },
+    {
+      "order": "१२",
+      "name": "वासुपुज्य जी",
+      "birthplace": "चम्पापुरी",
+      "birth_nakshatra": "शतभिषा",
+      "mother": "जपा",
+      "father": "वासुपुज्य",
+      "detachment_tree": "पाटला वृक्ष",
+      "symbol": "भैंसा"
+    },
+    {
+      "order": "१३",
+      "name": "विमलनाथ जी",
+      "birthplace": "काम्पिल्य",
+      "birth_nakshatra": "उत्तराभाद्रपद",
+      "mother": "शमी",
+      "father": "कृतवर्मा",
+      "detachment_tree": "जम्बू वृक्ष",
+      "symbol": "शूकर"
+    },
+    {
+      "order": "१४",
+      "name": "अनन्तनाथ जी",
+      "birthplace": "विनीता",
+      "birth_nakshatra": "रेवती",
+      "mother": "सूर्वशया",
+      "father": "सिंहसेन",
+      "detachment_tree": "पीपल वृक्ष",
+      "symbol": "सेही"
+    },
+    {
+      "order": "१५",
+      "name": "धर्मनाथ जी",
+      "birthplace": "रत्नपुरी",
+      "birth_nakshatra": "पुष्य",
+      "mother": "सुव्रता",
+      "father": "भानुराजा",
+      "detachment_tree": "दधिपर्ण वृक्ष",
+      "symbol": "वज्रदण्ड"
+    },
+    {
+      "order": "१६",
+      "name": "शांतिनाथ जी",
+      "birthplace": "हस्तिनापुर",
+      "birth_nakshatra": "भरणी",
+      "mother": "ऐराणी",
+      "father": "विश्वसेन",
+      "detachment_tree": "नन्द वृक्ष",
+      "symbol": "हिरण"
+    },
+    {
+      "order": "१७",
+      "name": "कुन्थुनाथ जी",
+      "birthplace": "हस्तिनापुर",
+      "birth_nakshatra": "कृत्तिका",
+      "mother": "श्रीदेवी",
+      "father": "सूर्य",
+      "detachment_tree": "तिलक वृक्ष",
+      "symbol": "बकरा"
+    },
+    {
+      "order": "१८",
+      "name": "अरहनाथ जी",
+      "birthplace": "हस्तिनापुर",
+      "birth_nakshatra": "रोहिणी",
+      "mother": "मिया",
+      "father": "सुदर्शन",
+      "detachment_tree": "आम्र वृक्ष",
+      "symbol": "मछली"
+    },
+    {
+      "order": "१९",
+      "name": "मल्लिनाथ जी",
+      "birthplace": "मिथिला",
+      "birth_nakshatra": "अश्विनी",
+      "mother": "रक्षिता",
+      "father": "कुम्प",
+      "detachment_tree": "कुम्पअशोक वृक्ष",
+      "symbol": "कलश"
+    },
+    {
+      "order": "२०",
+      "name": "मुनिसुव्रतनाथ जी",
+      "birthplace": "कुशाक्रनगर",
+      "birth_nakshatra": "श्रवण",
+      "mother": "पद्मावती",
+      "father": "सुमित्र",
+      "detachment_tree": "चम्पक वृक्ष",
+      "symbol": "कछुआ"
+    },
+    {
+      "order": "२१",
+      "name": "नमिनाथ जी",
+      "birthplace": "मिथिला",
+      "birth_nakshatra": "अश्विनी",
+      "mother": "वप्रा",
+      "father": "विजय",
+      "detachment_tree": "वकुल वृक्ष",
+      "symbol": "नीलकमल"
+    },
+    {
+      "order": "२२",
+      "name": "नेमिनाथ जी",
+      "birthplace": "शोरिपुर",
+      "birth_nakshatra": "चित्रा",
+      "mother": "शिवा",
+      "father": "समुद्रविजय",
+      "detachment_tree": "मेषश्रृंग वृक्ष",
+      "symbol": "शंख"
+    },
+    {
+      "order": "२३",
+      "name": "पार्श्र्वनाथ जी",
+      "birthplace": "वाराणसी",
+      "birth_nakshatra": "विशाखा",
+      "mother": "वामादेवी",
+      "father": "अश्वसेन",
+      "detachment_tree": "घव वृक्ष",
+      "symbol": "सर्प"
+    },
+    {
+      "order": "२४",
+      "name": "महावीर जी",
+      "birthplace": "कुंडलपुर",
+      "birth_nakshatra": "उत्तराफाल्गुनी",
+      "mother": "त्रिशाला / (प्रियकारिणी)",
+      "father": "सिद्धार्थ",
+      "detachment_tree": "साल वृक्ष",
+      "symbol": "सिंह"
+    }
+  ],
+  "meta": {
+    "title": "जैन धर्म के 24 तीर्थंकर - Free Download",
+    "description": "भारत में उत्पन्न जैन धर्म के चौबीस तीर्थंकरों के जन्म स्थान, जन्म नक्षत्र, माता-पिता और चिह्न। Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "जैन धर्म के 24 तीर्थंकर | ListBase",
+    "seo_description": "Download जैन धर्म के 24 तीर्थंकर — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/तीर्थंकर"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-31T02:17:23.490Z",
-  "total_datasets": 615,
-  "total_records": 2022971,
+  "generated": "2026-12-31T02:17:35.552Z",
+  "total_datasets": 616,
+  "total_records": 2022995,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "economy",
@@ -601,6 +601,35 @@
         "xlsx": {
           "name": "hi-hindi-sahitya-puraskar-suchi_HI.xlsx",
           "size": 7644
+        }
+      }
+    },
+    {
+      "id": "hi-jain-24-tirthankar",
+      "name": "जैन धर्म के 24 तीर्थंकर",
+      "category": "culture",
+      "record_count": 24,
+      "columns": [
+        "order",
+        "name",
+        "birthplace",
+        "birth_nakshatra",
+        "mother",
+        "father",
+        "detachment_tree",
+        "symbol"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/तीर्थंकर",
+      "updated": "2026-12",
+      "size": 10918,
+      "files": {
+        "csv": {
+          "name": "hi-jain-24-tirthankar_HI.csv",
+          "size": 4709
+        },
+        "xlsx": {
+          "name": "hi-jain-24-tirthankar_HI.xlsx",
+          "size": 8954
         }
       }
     },

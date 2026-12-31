@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2026-12-31T02:17:11.548Z",
-  "total_datasets": 614,
-  "total_records": 2022889,
+  "generated": "2026-12-31T02:17:23.490Z",
+  "total_datasets": 615,
+  "total_records": 2022971,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "politics",
@@ -9366,6 +9366,29 @@
         "xlsx": {
           "name": "hi-arijit-singh-ke-geet_HI.xlsx",
           "size": 19558
+        }
+      }
+    },
+    {
+      "id": "hi-bharatiya-film-parshvagayak",
+      "name": "भारतीय फिल्म पार्श्वगायक",
+      "category": "music",
+      "record_count": 82,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/श्रेणी:भारतीय_फिल्म_पार्श्वगायक",
+      "updated": "2026-12",
+      "size": 30503,
+      "files": {
+        "csv": {
+          "name": "hi-bharatiya-film-parshvagayak_HI.csv",
+          "size": 24577
+        },
+        "xlsx": {
+          "name": "hi-bharatiya-film-parshvagayak_HI.xlsx",
+          "size": 12849
         }
       }
     },

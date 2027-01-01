@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2027-01-01T02:17:36.835Z",
-  "total_datasets": 617,
-  "total_records": 2023005,
+  "generated": "2027-01-01T02:17:46.184Z",
+  "total_datasets": 618,
+  "total_records": 2023048,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "environment",
@@ -1615,6 +1615,32 @@
         "xlsx": {
           "name": "hi-2026-ki-hindi-filmen_HI.xlsx",
           "size": 13298
+        }
+      }
+    },
+    {
+      "id": "hi-66va-rashtriya-film-puraskar-kamal",
+      "name": "66वें राष्ट्रीय फ़िल्म पुरस्कार – स्वर्ण कमल और रजत कमल",
+      "category": "entertainment",
+      "record_count": 43,
+      "columns": [
+        "award",
+        "film",
+        "language",
+        "recipients",
+        "cash_prize"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/66%E0%A4%B5%E0%A4%BE%E0%A4%82_%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF_%E0%A4%AB%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AE_%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0",
+      "updated": "2027-01",
+      "size": 17882,
+      "files": {
+        "csv": {
+          "name": "hi-66va-rashtriya-film-puraskar-kamal_HI.csv",
+          "size": 10212
+        },
+        "xlsx": {
+          "name": "hi-66va-rashtriya-film-puraskar-kamal_HI.xlsx",
+          "size": 9841
         }
       }
     },

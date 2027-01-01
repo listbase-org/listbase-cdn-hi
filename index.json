@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2027-01-01T02:17:46.184Z",
-  "total_datasets": 618,
-  "total_records": 2023048,
+  "generated": "2027-01-01T02:17:54.839Z",
+  "total_datasets": 619,
+  "total_records": 2023056,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "transport",
@@ -16627,6 +16627,29 @@
         "xlsx": {
           "name": "hi-west-bengal-rajya-avakash_HI.xlsx",
           "size": 84959
+        }
+      }
+    },
+    {
+      "id": "hi-ashtavinayak-mandir",
+      "name": "महाराष्ट्र के अष्टविनायक मंदिर",
+      "category": "tourism",
+      "record_count": 8,
+      "columns": [
+        "temple",
+        "location"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BE%E0%A4%AF%E0%A4%95",
+      "updated": "2027-01",
+      "size": 3145,
+      "files": {
+        "csv": {
+          "name": "hi-ashtavinayak-mandir_HI.csv",
+          "size": 749
+        },
+        "xlsx": {
+          "name": "hi-ashtavinayak-mandir_HI.xlsx",
+          "size": 7021
         }
       }
     },

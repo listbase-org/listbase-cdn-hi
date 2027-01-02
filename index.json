@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2027-01-01T02:17:54.839Z",
-  "total_datasets": 619,
-  "total_records": 2023056,
+  "generated": "2027-01-02T02:14:54.857Z",
+  "total_datasets": 620,
+  "total_records": 2023134,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "entertainment",
@@ -1434,6 +1434,30 @@
         "xlsx": {
           "name": "hi-bharatiya-vigyan-shiksha-anusandhan-sansthan_HI.xlsx",
           "size": 7262
+        }
+      }
+    },
+    {
+      "id": "hi-delhi-university-colleges",
+      "name": "दिल्ली विश्वविद्यालय के महाविद्यालय",
+      "category": "education",
+      "record_count": 78,
+      "columns": [
+        "name",
+        "established",
+        "location"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/दिल्ली_विश्वविद्यालय",
+      "updated": "2027-01",
+      "size": 17204,
+      "files": {
+        "csv": {
+          "name": "hi-delhi-university-colleges_HI.csv",
+          "size": 9741
+        },
+        "xlsx": {
+          "name": "hi-delhi-university-colleges_HI.xlsx",
+          "size": 9440
         }
       }
     },

@@ -1,0 +1,250 @@
+{
+  "id": "hi-uttari-hind-mahasagar-chakravat",
+  "name": "उत्तरी हिंद महासागर के चक्रवाती तूफान — राज्यवार",
+  "title": "उत्तरी हिंद महासागर के चक्रवाती तूफान — राज्यवार",
+  "description": "भारतीय राज्यों को प्रभावित करने वाले उत्तरी हिंद महासागर के चक्रवाती तूफानों के नाम, वर्ष और केंद्रीय दबाव।",
+  "category": "environment",
+  "source": "https://hi.wikipedia.org/wiki/उत्तरी_हिंद_महासागर_के_चक्रवाती_तूफान",
+  "source_url": "https://hi.wikipedia.org/wiki/उत्तरी_हिंद_महासागर_के_चक्रवाती_तूफान",
+  "updated": "2027-01",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "central_pressure_mb",
+      "label": "Central Pressure Mb",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "BOB 01",
+      "central_pressure_mb": "९२०",
+      "year": "१९९०",
+      "state": "आंध्र प्रदेश"
+    },
+    {
+      "name": "07B",
+      "central_pressure_mb": "९२७",
+      "year": "१९९६",
+      "state": "आंध्र प्रदेश"
+    },
+    {
+      "name": "BOB 05",
+      "central_pressure_mb": "९८२",
+      "year": "१९९८",
+      "state": "आंध्र प्रदेश"
+    },
+    {
+      "name": "03B",
+      "central_pressure_mb": "९९२",
+      "year": "२००३",
+      "state": "आंध्र प्रदेश"
+    },
+    {
+      "name": "येमयिन",
+      "central_pressure_mb": "९८६",
+      "year": "२००७",
+      "state": "आंध्र प्रदेश"
+    },
+    {
+      "name": "खाई - मुक",
+      "central_pressure_mb": "९९६",
+      "year": "२००८",
+      "state": "आंध्र प्रदेश"
+    },
+    {
+      "name": "लैला",
+      "central_pressure_mb": "९८६",
+      "year": "२०१०",
+      "state": "आंध्र प्रदेश"
+    },
+    {
+      "name": "ARB 01",
+      "central_pressure_mb": "९७६",
+      "year": "१९९६",
+      "state": "गुजरात"
+    },
+    {
+      "name": "ARB 02",
+      "central_pressure_mb": "९५८",
+      "year": "१९९८",
+      "state": "गुजरात"
+    },
+    {
+      "name": "ARB 05",
+      "central_pressure_mb": "९९६",
+      "year": "१९९८",
+      "state": "गुजरात"
+    },
+    {
+      "name": "ARB 01",
+      "central_pressure_mb": "९३२",
+      "year": "२००१",
+      "state": "गुजरात"
+    },
+    {
+      "name": "ओनिल",
+      "central_pressure_mb": "९९०",
+      "year": "२००४",
+      "state": "गुजरात"
+    },
+    {
+      "name": "येमयिन",
+      "central_pressure_mb": "९८६",
+      "year": "२००७",
+      "state": "गुजरात"
+    },
+    {
+      "name": "BOB 06",
+      "central_pressure_mb": "९९४",
+      "year": "१९९२",
+      "state": "कर्नाटक"
+    },
+    {
+      "name": "BOB 03",
+      "central_pressure_mb": "९६८",
+      "year": "१९९३",
+      "state": "कर्नाटक"
+    },
+    {
+      "name": "BOB 06",
+      "central_pressure_mb": "९९४",
+      "year": "१९९२",
+      "state": "केरल"
+    },
+    {
+      "name": "BOB 05",
+      "central_pressure_mb": "९६८",
+      "year": "१९९३",
+      "state": "केरल"
+    },
+    {
+      "name": "BOB 06",
+      "central_pressure_mb": "९७०",
+      "year": "२०००",
+      "state": "केरल"
+    },
+    {
+      "name": "फनूस",
+      "central_pressure_mb": "९९९",
+      "year": "२००५",
+      "state": "केरल"
+    },
+    {
+      "name": "ARB 02",
+      "central_pressure_mb": "९९४",
+      "year": "१९९४",
+      "state": "महाराष्ट्र"
+    },
+    {
+      "name": "फ्यान",
+      "central_pressure_mb": "९८८",
+      "year": "२००९",
+      "state": "महाराष्ट्र"
+    },
+    {
+      "name": "जल",
+      "central_pressure_mb": "९८८",
+      "year": "२०१०",
+      "state": "महाराष्ट्र"
+    },
+    {
+      "name": "BOB 05",
+      "central_pressure_mb": "९६८",
+      "year": "१९९९",
+      "state": "उड़ीसा"
+    },
+    {
+      "name": "BOB 06",
+      "central_pressure_mb": "९१२",
+      "year": "१९९९",
+      "state": "उड़ीसा"
+    },
+    {
+      "name": "लैला",
+      "central_pressure_mb": "९८६",
+      "year": "२०१०",
+      "state": "उड़ीसा"
+    },
+    {
+      "name": "BOB 08",
+      "central_pressure_mb": "९९८",
+      "year": "१९९१",
+      "state": "तमिल नाडू"
+    },
+    {
+      "name": "BOB 06",
+      "central_pressure_mb": "९९४",
+      "year": "१९९२",
+      "state": "तमिल नाडू"
+    },
+    {
+      "name": "BOB 03",
+      "central_pressure_mb": "९६८",
+      "year": "१९९३",
+      "state": "तमिल नाडू"
+    },
+    {
+      "name": "08B",
+      "central_pressure_mb": "९८६",
+      "year": "१९९६",
+      "state": "तमिल नाडू"
+    },
+    {
+      "name": "BOB 05",
+      "central_pressure_mb": "९५८",
+      "year": "२०००",
+      "state": "तमिल नाडू"
+    },
+    {
+      "name": "फनूस",
+      "central_pressure_mb": "९९८",
+      "year": "२००५",
+      "state": "तमिल नाडू"
+    },
+    {
+      "name": "निशा",
+      "central_pressure_mb": "९९६",
+      "year": "२००८",
+      "state": "तमिल नाडू"
+    },
+    {
+      "name": "जल",
+      "central_pressure_mb": "९८८",
+      "year": "२०१०",
+      "state": "तमिल नाडू"
+    },
+    {
+      "name": "थेन",
+      "central_pressure_mb": "९७२",
+      "year": "२०११",
+      "state": "तमिल नाडू"
+    }
+  ],
+  "meta": {
+    "title": "उत्तरी हिंद महासागर के चक्रवाती तूफान — राज्यवार - Free Download",
+    "description": "भारतीय राज्यों को प्रभावित करने वाले उत्तरी हिंद महासागर के चक्रवाती तूफानों के नाम, वर्ष और केंद्रीय दबाव। Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "उत्तरी हिंद महासागर के चक्रवाती तूफान — राज्यवार | ListBase",
+    "seo_description": "Download उत्तरी हिंद महासागर के चक्रवाती तूफान — राज्यवार — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/उत्तरी_हिंद_महासागर_के_चक्रवाती_तूफान"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2027-01-02T02:14:54.857Z",
-  "total_datasets": 620,
-  "total_records": 2023134,
+  "generated": "2027-01-02T02:15:08.059Z",
+  "total_datasets": 621,
+  "total_records": 2023168,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -2372,6 +2372,31 @@
         "xlsx": {
           "name": "hi-rashtriya-udyan-suchi_HI.xlsx",
           "size": 12990
+        }
+      }
+    },
+    {
+      "id": "hi-uttari-hind-mahasagar-chakravat",
+      "name": "उत्तरी हिंद महासागर के चक्रवाती तूफान — राज्यवार",
+      "category": "environment",
+      "record_count": 34,
+      "columns": [
+        "name",
+        "central_pressure_mb",
+        "year",
+        "state"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/उत्तरी_हिंद_महासागर_के_चक्रवाती_तूफान",
+      "updated": "2027-01",
+      "size": 7828,
+      "files": {
+        "csv": {
+          "name": "hi-uttari-hind-mahasagar-chakravat_HI.csv",
+          "size": 2255
+        },
+        "xlsx": {
+          "name": "hi-uttari-hind-mahasagar-chakravat_HI.xlsx",
+          "size": 7777
         }
       }
     },

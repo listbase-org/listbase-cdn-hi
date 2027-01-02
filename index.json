@@ -1,8 +1,8 @@
 {
   "lang": "hi",
-  "generated": "2027-01-02T02:15:08.059Z",
-  "total_datasets": 621,
-  "total_records": 2023168,
+  "generated": "2027-01-02T02:15:19.909Z",
+  "total_datasets": 622,
+  "total_records": 2023179,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tech",
@@ -14719,6 +14719,33 @@
         "xlsx": {
           "name": "hi-bharatiya-shatranj-khiladi-samman_HI.xlsx",
           "size": 8237
+        }
+      }
+    },
+    {
+      "id": "hi-cricket-vishwa-kap-bharat",
+      "name": "क्रिकेट विश्व कप में भारत का प्रदर्शन",
+      "category": "sports",
+      "record_count": 11,
+      "columns": [
+        "year",
+        "round",
+        "matches",
+        "wins",
+        "ties_or_canceled",
+        "losses"
+      ],
+      "source": "https://hi.wikipedia.org/wiki/क्रिकेट_विश्व_कप_में_भारत",
+      "updated": "2027-01",
+      "size": 4321,
+      "files": {
+        "csv": {
+          "name": "hi-cricket-vishwa-kap-bharat_HI.csv",
+          "size": 650
+        },
+        "xlsx": {
+          "name": "hi-cricket-vishwa-kap-bharat_HI.xlsx",
+          "size": 7248
         }
       }
     },

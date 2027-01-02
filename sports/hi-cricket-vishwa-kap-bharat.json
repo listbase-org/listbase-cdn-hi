@@ -1,0 +1,144 @@
+{
+  "id": "hi-cricket-vishwa-kap-bharat",
+  "name": "क्रिकेट विश्व कप में भारत का प्रदर्शन",
+  "title": "क्रिकेट विश्व कप में भारत का प्रदर्शन",
+  "description": "पुरुष क्रिकेट विश्व कप के प्रत्येक संस्करण में भारतीय टीम के मैच, जीत और हार का रिकॉर्ड।",
+  "category": "sports",
+  "source": "https://hi.wikipedia.org/wiki/क्रिकेट_विश्व_कप_में_भारत",
+  "source_url": "https://hi.wikipedia.org/wiki/क्रिकेट_विश्व_कप_में_भारत",
+  "updated": "2027-01",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "round",
+      "label": "Round",
+      "type": "string"
+    },
+    {
+      "key": "matches",
+      "label": "Matches",
+      "type": "number"
+    },
+    {
+      "key": "wins",
+      "label": "Wins",
+      "type": "number"
+    },
+    {
+      "key": "ties_or_canceled",
+      "label": "Ties Or Canceled",
+      "type": "number"
+    },
+    {
+      "key": "losses",
+      "label": "Losses",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1975",
+      "round": "ग्रुप स्टेज",
+      "matches": "3",
+      "wins": "1",
+      "ties_or_canceled": "0",
+      "losses": "2"
+    },
+    {
+      "year": "1979",
+      "round": "ग्रुप स्टेज",
+      "matches": "3",
+      "wins": "0",
+      "ties_or_canceled": "0",
+      "losses": "3"
+    },
+    {
+      "year": "1983",
+      "round": "विजेता",
+      "matches": "8",
+      "wins": "6",
+      "ties_or_canceled": "0",
+      "losses": "2"
+    },
+    {
+      "year": "1987",
+      "round": "सेमीफाइनल",
+      "matches": "7",
+      "wins": "5",
+      "ties_or_canceled": "0",
+      "losses": "2"
+    },
+    {
+      "year": "1992",
+      "round": "राउंड-रॉबिन स्टेज",
+      "matches": "8",
+      "wins": "2",
+      "ties_or_canceled": "1",
+      "losses": "5"
+    },
+    {
+      "year": "1996",
+      "round": "सेमीफाइनल",
+      "matches": "7",
+      "wins": "4",
+      "ties_or_canceled": "0",
+      "losses": "3"
+    },
+    {
+      "year": "1999",
+      "round": "सुपर सिक्स",
+      "matches": "8",
+      "wins": "4",
+      "ties_or_canceled": "0",
+      "losses": "4"
+    },
+    {
+      "year": "2003",
+      "round": "रनर आप",
+      "matches": "11",
+      "wins": "9",
+      "ties_or_canceled": "0",
+      "losses": "2"
+    },
+    {
+      "year": "2007",
+      "round": "ग्रुप स्टेज",
+      "matches": "3",
+      "wins": "1",
+      "ties_or_canceled": "0",
+      "losses": "2"
+    },
+    {
+      "year": "2011",
+      "round": "विजेता",
+      "matches": "9",
+      "wins": "7",
+      "ties_or_canceled": "1",
+      "losses": "1"
+    },
+    {
+      "year": "2015",
+      "round": "सेमीफाइनल",
+      "matches": "8",
+      "wins": "7",
+      "ties_or_canceled": "0",
+      "losses": "1"
+    }
+  ],
+  "meta": {
+    "title": "क्रिकेट विश्व कप में भारत का प्रदर्शन - Free Download",
+    "description": "पुरुष क्रिकेट विश्व कप के प्रत्येक संस्करण में भारतीय टीम के मैच, जीत और हार का रिकॉर्ड। Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "क्रिकेट विश्व कप में भारत का प्रदर्शन | ListBase",
+    "seo_description": "Download क्रिकेट विश्व कप में भारत का प्रदर्शन — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hi.wikipedia.org/wiki/क्रिकेट_विश्व_कप_में_भारत"
+    ]
+  }
+}
